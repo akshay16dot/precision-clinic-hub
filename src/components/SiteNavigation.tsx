@@ -246,7 +246,6 @@ const SiteNavigation = () => {
           <Link
             to="/"
             className="flex justify-center transition-opacity duration-300 hover:opacity-80 lg:justify-start"
-            aria-label="Dr. Akshay Parmar, home"
           >
             <BrandLockup inverted={!showSolid} />
           </Link>

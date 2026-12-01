@@ -67,7 +67,7 @@ const BrandLockup = ({
         {!isFooter && (
           <span
             className={`mt-0.5 font-body text-[6.5px] uppercase leading-[1.5] tracking-[0.12em] sm:text-[7px] sm:tracking-[0.14em] ${
-              inverted ? "text-primary-foreground/70" : "text-charcoal-light/70"
+              inverted ? "text-primary-foreground/85" : "text-navy"
             }`}
           >
             <span className="block whitespace-nowrap">Prosthodontics <span aria-hidden="true">·</span> Implants</span>

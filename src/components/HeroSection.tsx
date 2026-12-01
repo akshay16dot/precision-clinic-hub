@@ -1,12 +1,13 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import heroPortrait from "@/assets/dr-parmar-hero.jpg";
+import fullArchFeature from "@/assets/full-arch-restoration-feature.webp";
 
 const HeroSection = () => {
   return (
     <section className="relative bg-background overflow-hidden">
       {/* ── Mobile: warm portrait band that melts into the page ── */}
-      <div className="lg:hidden relative w-full h-[36vh] min-h-[260px] mt-[78px] sm:mt-[86px]">
+      <div className="lg:hidden relative w-full h-[36vh] min-h-[260px] mt-[120px] sm:mt-[130px]">
         <img
           src={heroPortrait}
           alt="Dr. Akshay Parmar, board-certified prosthodontist in Hamilton Township, NJ"
@@ -34,26 +35,13 @@ const HeroSection = () => {
             </p>
 
             <h1 className="font-display font-light text-navy tracking-tight leading-[1.04] text-[38px] sm:text-[50px] lg:text-[58px] xl:text-[68px] mb-5 sm:mb-6">
-              Dr. Akshay<br />
+              Dr. Akshay{" "}<br />
               <span className="italic">Parmar.</span>
             </h1>
 
-            <div className="flex flex-wrap justify-center lg:justify-start gap-5 mb-6 font-body text-xs text-navy"><Link to="/locations/hamilton" className="underline underline-offset-4">See me in Hamilton</Link><Link to="/locations/jersey-city" className="underline underline-offset-4">See me in Jersey City</Link></div>
-
-            <p className="font-display text-2xl text-navy mb-6">Rebuilding smiles that feel like your own.</p>
-
-            <p className="font-body text-[9.5px] sm:text-[10.5px] tracking-[0.2em] sm:tracking-[0.24em] uppercase text-navy/60 font-medium leading-loose mb-6 sm:mb-8">
-              <span className="block sm:inline">Prosthodontics &nbsp;·&nbsp; Implants</span>
-              <span className="hidden sm:inline"> &nbsp;·&nbsp; </span>
-              <span className="block sm:inline">All-on-4 &nbsp;·&nbsp; Aesthetics</span>
-              <span className="hidden sm:inline"> &nbsp;·&nbsp; </span>
-              <span className="block sm:inline">Smile Reconstruction &nbsp;·&nbsp; Maxillofacial</span>
-            </p>
-
-            <p className="font-body text-[14px] sm:text-[15px] text-charcoal-light font-light leading-relaxed max-w-md mx-auto lg:mx-0 mb-9 sm:mb-11">
-              Dental implants, All-on-4 and All-on-X full-arch care, veneers, full-mouth
-              reconstruction and maxillofacial prosthetics. Personal, specialist-led
-              care with Dr. Akshay Parmar, seeing patients in Hamilton and Jersey City, New Jersey.
+            <p className="font-body text-base text-charcoal-light leading-relaxed max-w-md mx-auto lg:mx-0 mb-8">
+              Dental implants, veneers, and care for worn or missing teeth.
+              See Dr. Parmar in Hamilton or Jersey City, New Jersey.
             </p>
 
             <div className="flex flex-col items-center lg:items-start gap-5">
@@ -66,18 +54,15 @@ const HeroSection = () => {
 
               <Link
                 to="/clinical-assessment"
-                className="font-body text-[11px] tracking-[0.14em] uppercase text-charcoal-light/75 hover:text-navy transition-colors duration-300 border-b border-charcoal-light/25 hover:border-navy/40 pb-0.5"
+                className="font-body text-sm text-navy underline underline-offset-4"
               >
-                Not ready? Start with a 2-minute online assessment
+                Take a 2-minute online assessment
               </Link>
             </div>
-
-            <div className="mt-10 sm:mt-12 pt-6 border-t border-divider max-w-md mx-auto lg:mx-0">
-              <p className="font-body text-[9.5px] sm:text-[10px] tracking-[0.22em] uppercase text-charcoal-light/60 leading-loose">
-                Trained at Memorial Sloan Kettering &nbsp;·&nbsp; Former NYU Faculty
-                &nbsp;·&nbsp; Hamilton &amp; Jersey City
-              </p>
-            </div>
+            <Link to="/full-arch-implants-new-jersey" className="mt-8 block max-w-xs overflow-hidden rounded-sm border border-divider text-left text-navy hover:border-navy mx-auto lg:mx-0">
+              <img src={fullArchFeature} alt="" width="1440" height="960" className="aspect-[2/1] w-full bg-black object-cover object-top" />
+              <span className="block px-4 py-3 text-sm font-medium">Explore All-on-4 and full-arch implants</span>
+            </Link>
           </motion.div>
         </div>
 

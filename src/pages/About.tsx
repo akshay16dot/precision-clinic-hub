@@ -65,18 +65,13 @@ const About = () => {
               </p>
 
               <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[0.93] mb-8">
-                Precision. Biology.
-                <br />
-                <span className="italic font-light">Longevity.</span>
+                Meet <span className="italic font-light">Dr. Akshay Parmar</span>
               </h1>
 
               <div className="w-10 h-px bg-navy mb-8" />
 
-              <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mb-4">
-                Dr. Akshay Parmar is a board-certified prosthodontist whose practice is defined by the intersection of advanced implant dentistry, full-arch rehabilitation, aesthetic reconstruction, and maxillofacial prosthodontics.
-              </p>
-              <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mb-10">
-                His clinical work reflects a philosophy grounded in biological respect, structural precision, and long-term predictability. Every treatment is approached as an engineering challenge, restoring function, aesthetics, and stability through carefully sequenced, individualized planning.
+              <p className="font-body text-base text-charcoal-light leading-relaxed mb-8">
+                Dr. Parmar is a board-certified prosthodontist who helps patients replace missing teeth, rebuild their bite, and restore their smile. He sees patients as an associate in Hamilton and Jersey City.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -110,30 +105,13 @@ const About = () => {
         </div>
       </section>
 
-      {/* ═══════ SPECIALIST BIO ═══════ */}
-      <section className="section-padding px-6 md:px-8">
+      <section className="py-12 md:py-16 px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
-          <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
-              Specialist Profile
-            </p>
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
-              Clinical Identity &amp;{" "}
-              <span className="italic">Philosophy</span>
-            </h2>
-          </motion.div>
-
-          <motion.div {...fadeUp} transition={{ duration: 0.6 }} className="max-w-2xl mx-auto space-y-5">
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85]">
-              Dr. Parmar's expertise spans the full scope of prosthodontic care, from single-tooth implant restorations and veneer-based smile reconstruction to complex full-arch rehabilitation and maxillofacial prosthetics for oncology patients. His training across multiple institutions, including UCSF, the University of Connecticut, and Memorial Sloan Kettering Cancer Center, has shaped an approach that prioritizes biological outcomes over cosmetic shortcuts.
-            </p>
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85]">
-              He founded the STABLE IMPLANT Protocol™ to bring structure and predictability to implant treatment planning, emphasizing tissue preservation, prosthetic-driven positioning, and occlusal stability. His work with the Floxient digital dentistry platform reflects a commitment to advancing collaborative, 3D-guided workflows that improve clinical precision and patient outcomes.
-            </p>
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85]">
-              As a Fellow of both the American College of Prosthodontists and the American Academy of Maxillofacial Prosthetics, Dr. Parmar holds board-level distinctions that reflect depth across restorative, implant, and oncological disciplines. His clinical philosophy is direct: understand the biology, respect the structure, and plan for longevity.
-            </p>
-          </motion.div>
+          <h2 className="font-display text-3xl md:text-4xl text-navy mb-5">What Dr. Parmar treats</h2>
+          <p className="font-body text-sm md:text-base text-charcoal-light leading-relaxed">
+            Dr. Parmar provides single-tooth implant restorations, porcelain veneers, and full-arch rehabilitation.
+            He also provides maxillofacial prosthetics for patients affected by cancer or other conditions.
+          </p>
         </div>
       </section>
 
@@ -200,7 +178,7 @@ const About = () => {
               { title: "Gold Medalist", detail: "BDS, India" },
               { title: "Dental Training", detail: "UCSF, USA" },
               { title: "Advanced Prosthodontic Training", detail: "University of Connecticut (UConn), USA" },
-              { title: "Fellowship Training", detail: "Maxillofacial Prosthetics & Oncology Rehabilitation, MSKCC, USA" },
+              { title: "Fellowship Training", detail: "Maxillofacial Prosthetics & Oncology Rehabilitation, Memorial Sloan Kettering Cancer Center, USA" },
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -306,26 +284,6 @@ const About = () => {
 
       {/* ═══════ PRACTICE & AFFILIATIONS ═══════ */}
       <PracticeAffiliations />
-
-      {/* ═══════ CLINICAL PHILOSOPHY ═══════ */}
-      <section className="section-padding px-6 md:px-8">
-        <div className="luxury-container max-w-3xl">
-          <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
-              Philosophy
-            </p>
-            <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-10">
-              Clinical <span className="italic">Philosophy</span>
-            </h2>
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mb-4">
-              Modern dentistry is not simply about replacing teeth. It is about rebuilding biology, mechanics, and aesthetics in harmony.
-            </p>
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85]">
-              Every treatment decision is guided by structural integrity, tissue preservation, and long-term predictability.
-            </p>
-          </motion.div>
-        </div>
-      </section>
 
       {/* ═══════ TESTIMONIALS ═══════ */}
       <TestimonialsSection />

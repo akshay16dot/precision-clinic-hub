@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { ChevronDown } from "lucide-react";
-import { useState } from "react";
+import ReadingDisclosure from "@/components/ReadingDisclosure";
 import SiteNavigation from "@/components/SiteNavigation";
 import FooterSection from "@/components/FooterSection";
 import { usePageSEO } from "@/hooks/usePageSEO";
@@ -227,40 +226,6 @@ const sections: EducationSection[] = [
   },
 ];
 
-const FAQItem = ({ faq, index, sectionId }: { faq: FAQ; index: number; sectionId: string }) => {
-  const [isOpen, setIsOpen] = useState(false);
-
-  return (
-    <div className="border-b border-divider last:border-b-0">
-      <button
-        onClick={() => setIsOpen(!isOpen)}
-        className="w-full flex items-start justify-between py-5 text-left group"
-        aria-expanded={isOpen}
-        aria-controls={`${sectionId}-faq-${index}`}
-      >
-        <span className="font-display text-base md:text-lg font-light text-charcoal group-hover:text-navy transition-colors pr-4 leading-snug">
-          {faq.q}
-        </span>
-        <ChevronDown
-          className={`w-4 h-4 text-charcoal-light mt-1.5 shrink-0 transition-transform duration-300 ${
-            isOpen ? "rotate-180" : ""
-          }`}
-        />
-      </button>
-      <div
-        id={`${sectionId}-faq-${index}`}
-        className={`overflow-hidden transition-all duration-300 ease-out ${
-          isOpen ? "max-h-[500px] opacity-100 pb-5" : "max-h-0 opacity-0"
-        }`}
-      >
-        <p className="font-body text-sm text-charcoal-light font-light leading-relaxed pr-8">
-          {faq.a}
-        </p>
-      </div>
-    </div>
-  );
-};
-
 const EducationBlock = ({
   section,
   isAlt,
@@ -268,12 +233,10 @@ const EducationBlock = ({
   section: EducationSection;
   isAlt: boolean;
 }) => {
-  const [showFaqs, setShowFaqs] = useState(false);
-
   return (
     <section
       id={section.id}
-      className="py-16 md:py-20 px-6 md:px-8"
+      className="py-9 md:py-14 px-6 md:px-8 scroll-mt-36"
       style={
         isAlt
           ? {
@@ -308,32 +271,15 @@ const EducationBlock = ({
             >
               {section.linkLabel || "Learn More"}
             </Link>
-            <button
-              onClick={() => setShowFaqs(!showFaqs)}
-              className="inline-flex items-center gap-2 px-4 py-3 text-charcoal-light font-body text-[10px] tracking-[0.25em] uppercase transition-colors duration-300 hover:text-navy"
-              aria-expanded={showFaqs}
-            >
-              Common Questions
-              <ChevronDown
-                className={`w-3.5 h-3.5 transition-transform duration-300 ${
-                  showFaqs ? "rotate-180" : ""
-                }`}
-              />
-            </button>
           </div>
-
-          {/* FAQ panel */}
-          <div
-            className={`overflow-hidden transition-all duration-500 ease-out ${
-              showFaqs ? "max-h-[2000px] opacity-100 mt-6" : "max-h-0 opacity-0 mt-0"
-            }`}
-          >
-            <div className="border-t border-divider pt-2">
-              {section.faqs.map((faq, i) => (
-                <FAQItem key={i} faq={faq} index={i} sectionId={section.id} />
-              ))}
-            </div>
-          </div>
+          <ReadingDisclosure title="Common questions">
+            {section.faqs.map((faq, index) => (
+              <div key={faq.q} id={`${section.id}-faq-${index}`}>
+                <h4 className="font-display text-lg text-navy">{faq.q}</h4>
+                <p className="mt-1 font-body text-sm text-charcoal-light leading-relaxed">{faq.a}</p>
+              </div>
+            ))}
+          </ReadingDisclosure>
         </motion.div>
       </div>
     </section>
@@ -353,7 +299,7 @@ const PatientEducation = () => {
       <SiteNavigation />
 
       {/* Hero */}
-      <section className="pt-36 pb-16 md:pt-44 md:pb-20 px-6 md:px-8">
+      <section className="pt-28 pb-9 md:pt-40 md:pb-12 px-6 md:px-8">
         <div className="luxury-container max-w-3xl text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -369,9 +315,7 @@ const PatientEducation = () => {
             </h1>
             <div className="w-10 h-px bg-navy mx-auto mb-8" />
             <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] max-w-lg mx-auto">
-              Understand your options. Know what to expect.
-              <br />
-              Make decisions with confidence.
+              Explore dental treatments and get answers to common questions.
             </p>
           </motion.div>
         </div>
@@ -405,7 +349,7 @@ const PatientEducation = () => {
 
       {/* Soft CTA */}
       <section
-        className="py-16 md:py-20 px-6 md:px-8"
+        className="py-9 md:py-14 px-6 md:px-8 scroll-mt-24"
         style={{
           background:
             "linear-gradient(180deg, hsl(40 10% 95%) 0%, hsl(40 12% 93%) 100%)",
@@ -414,13 +358,10 @@ const PatientEducation = () => {
         <div className="luxury-container max-w-3xl text-center">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-5">
-              Every Journey Begins with{" "}
-              <span className="italic">Understanding</span>
+              Have questions about treatment?
             </h2>
             <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] max-w-xl mx-auto mb-8">
-              If you have questions about your treatment options, candidacy, or
-              what to expect, we welcome the conversation. Clarity replaces
-              uncertainty.
+              At a consultation, you can ask which treatments may suit you and what to expect.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -428,12 +369,6 @@ const PatientEducation = () => {
                 className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
               >
                 Schedule Consultation
-              </Link>
-              <Link
-                to="/contact"
-                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy/50"
-              >
-                Am I a Candidate?
               </Link>
             </div>
           </motion.div>

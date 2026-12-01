@@ -89,7 +89,7 @@ const VeneersAesthetic = () => {
       <SiteNavigation />
 
       {/* ═══════ HERO ═══════ */}
-      <section className="relative pt-24 md:pt-0 hero-min-h overflow-hidden">
+      <section className="relative pt-36 lg:pt-0 hero-min-h overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 hero-min-h">
           {/* Left: Compare slider */}
           <div className="relative lg:col-span-5 min-h-[50vh] lg:min-h-full flex items-center justify-center p-8 lg:p-12">
@@ -104,7 +104,7 @@ const VeneersAesthetic = () => {
           </div>
 
           {/* Right: Text */}
-          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-14 lg:py-0">
+          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-14 lg:pt-36 lg:pb-10">
             <motion.div
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
@@ -115,16 +115,16 @@ const VeneersAesthetic = () => {
                 Veneers &amp; Aesthetic Reconstruction
               </p>
 
-              <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[0.93] mb-8">
-                Refining Smiles.
+              <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[1.08] mb-8">
+                Porcelain Veneers
                 <br />
-                <span className="italic font-light">Preserving Biology.</span>
+                <span className="italic font-light">and Smile Design</span>
               </h1>
 
               <div className="w-10 h-px bg-navy mb-8" />
 
               <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mb-4">
-                Veneers are not simply about making teeth look whiter. They are about reshaping form, proportion, symmetry, and harmony while protecting long-term tooth structure.
+                Custom porcelain veneers can change the shape, size, or color of teeth. Dr. Parmar checks your bite and tooth condition before recommending treatment.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mt-10">
@@ -157,7 +157,7 @@ const VeneersAesthetic = () => {
               ))}
             </div>
             <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] max-w-xl mx-auto">
-              Unlike aggressive crowns, veneers allow a highly conservative approach focused on preserving natural tooth biology whenever possible.
+              Veneers cover the front of a tooth. A crown covers more of it.
             </p>
           </motion.div>
         </div>
@@ -204,29 +204,6 @@ const VeneersAesthetic = () => {
             </div>
             <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mt-12 max-w-xl mx-auto">
               This philosophy ensures veneers are not only aesthetic, but biologically and mechanically stable.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* ═══════ STABLE PROTOCOL™ ═══════ */}
-      <section className="py-24 md:py-32 px-6 md:px-8">
-        <div className="luxury-container max-w-3xl">
-          <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <SectionLabel>Methodology</SectionLabel>
-            <SectionTitle>Precision Through the <span className="italic">STABLE Protocol™</span></SectionTitle>
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mb-10 max-w-xl mx-auto">
-              Smile reconstruction requires more than artistic judgment. Dr. Parmar applies principles from the STABLE Protocol™, a biologically driven treatment philosophy emphasizing:
-            </p>
-            <div className="max-w-sm mx-auto space-y-8">
-              {["Structural integrity", "Occlusal stability", "Tissue preservation", "Predictable longevity"].map((item, i) => (
-                <motion.div key={i} {...fadeUp} transition={{ duration: 0.5, delay: i * 0.07 }} className="text-center">
-                  <p className="font-display text-lg md:text-xl font-light text-charcoal tracking-tight">{item}</p>
-                </motion.div>
-              ))}
-            </div>
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mt-12 max-w-xl mx-auto">
-              This structured approach minimizes future complications while optimizing aesthetic outcomes.
             </p>
           </motion.div>
         </div>

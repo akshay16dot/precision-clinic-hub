@@ -1,0 +1,34 @@
+name: Website quality
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build:static
+      - name: Check internal links with Lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          args: >-
+            --offline --root-dir "${{ github.workspace }}/dist"
+            --index-files index.html --include-fragments=anchor-only 'dist/**/index.html'
+          fail: true
+      - name: Audit SEO and accessibility with Lighthouse CI
+        run: npx --yes --package=@lhci/cli@0.16.1 lhci autorun

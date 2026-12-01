@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import FeaturedClinicalCases from "@/components/FeaturedClinicalCases";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import FooterSection from "@/components/FooterSection";
@@ -185,7 +186,7 @@ const ClinicalCases = () => {
       <SiteNavigation />
 
       {/* SECTION 1: HERO */}
-      <section className="relative hero-min-h hero-navy-fallback flex items-center justify-center overflow-hidden">
+      <section className="relative hero-min-h hero-navy-fallback flex items-center justify-center overflow-hidden pt-36 pb-12">
         <div className="absolute inset-0">
           <img
             src={case1After}
@@ -199,41 +200,21 @@ const ClinicalCases = () => {
             <p className="font-body text-[10px] tracking-[0.4em] uppercase text-white/50 mb-6">
               Dr. Akshay Parmar · Prosthodontist
             </p>
-            <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-white leading-[0.95] mb-8">
+            <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-white leading-[1.08] mb-8">
               Selected Clinical <span className="italic">Work</span>
             </h1>
             <div className="w-10 h-px bg-white/25 mx-auto mb-8" />
             <p className="font-body text-sm md:text-[15px] text-white/65 font-light leading-[1.85] max-w-lg mx-auto mb-10">
-              Precision-driven dentistry.<br />
-              Biologically guided reconstruction.<br />
-              Predictable aesthetic and functional outcomes.
+              See before-and-after photos and learn what each treatment involved.
             </p>
-            <a href="#gallery" className="inline-block px-10 py-4 border border-white/25 text-white/85 font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-white/10 hover:border-white/40">
-              Explore Clinical Transformations
+            <a href="#featured-cases" className="inline-block px-10 py-4 border border-white/25 text-white/85 font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-white/10 hover:border-white/40">
+              View Before and After Photos
             </a>
           </motion.div>
         </div>
       </section>
 
-      {/* SECTION 2: AUTHORITY FRAMING */}
-      <section className="py-20 md:py-28 px-6 md:px-8">
-        <div className="luxury-container max-w-2xl text-center">
-          <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
-            <h2 className="font-display text-3xl md:text-4xl font-light text-navy leading-[0.95] mb-8">
-              Real Dentistry. Real Patients.{" "}
-              <span className="italic">Real Outcomes.</span>
-            </h2>
-            <div className="w-10 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85]">
-              Each case presented here reflects a structured clinical process,
-              from comprehensive diagnosis and digital planning through
-              biologically guided execution. These outcomes are the result of
-              precision engineering, respect for biological principles, and a
-              commitment to long-term functional and aesthetic stability.
-            </p>
-          </motion.div>
-        </div>
-      </section>
+      <FeaturedClinicalCases />
 
       {/* SECTION 3: PRIMARY CLINICAL GALLERY */}
       <section

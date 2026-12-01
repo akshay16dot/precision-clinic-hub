@@ -5,17 +5,17 @@ const steps = [
   {
     num: "01",
     title: "Consult",
-    body: "An unhurried hour. Photographs, a 3D scan, and every reasonable option explained with its honest trade-offs, including the ones we don't offer.",
+    body: "Talk through your goals and review your options with Dr. Parmar.",
   },
   {
     num: "02",
     title: "Plan",
-    body: "You receive a written treatment plan: staged, priced and signed. No surprises mid-treatment, no decisions made in the chair.",
+    body: "Review the treatment steps and costs before deciding how to proceed.",
   },
   {
     num: "03",
     title: "Rebuild",
-    body: "Dr. Parmar works with the team at your treating practice to coordinate surgery, provisional and final restorations, and maintenance as appropriate for your case.",
+    body: "Dr. Parmar coordinates your care and follow-up with the team at your chosen office.",
   },
 ];
 

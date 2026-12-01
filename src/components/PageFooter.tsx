@@ -34,7 +34,7 @@ const PageFooter = () => {
             <Link to="/" className="inline-flex mb-6">
               <BrandLockup inverted size="footer" />
             </Link>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-3">
+            <p className="font-body text-xs tracking-widest uppercase text-primary-foreground/70 mb-3">
               Board-Certified Prosthodontist
             </p>
             <a
@@ -51,7 +51,7 @@ const PageFooter = () => {
 
           {/* Navigation */}
           <div className="space-y-2.5">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+            <p className="font-body text-xs tracking-widest uppercase text-primary-foreground/70 mb-4">
               Explore
             </p>
             <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Dental Implants</Link>
@@ -66,14 +66,14 @@ const PageFooter = () => {
 
           {/* Professional Links */}
           <div>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+            <p className="font-body text-xs tracking-widest uppercase text-primary-foreground/70 mb-4">
               Professional Platforms
             </p>
             <div className="space-y-4">
               {professionalLinks.map((link, i) => (
                 <a key={i} href={link.url} target="_blank" rel="noopener noreferrer" className="block group">
                   <p className="font-body text-xs text-primary-foreground/60 group-hover:text-primary-foreground/80 tracking-wide transition-colors">{link.name}</p>
-                  <p className="font-body text-[10px] text-primary-foreground/40 mt-0.5">{link.description}</p>
+                  <p className="font-body text-xs text-primary-foreground/70 mt-0.5">{link.description}</p>
                 </a>
               ))}
             </div>
@@ -82,8 +82,8 @@ const PageFooter = () => {
 
         <div className="mt-12 pt-6 border-t border-primary-foreground/15">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
-            <p className="font-body text-xs text-primary-foreground/40 tracking-wide">© {new Date().getFullYear()} Dr. Akshay Parmar</p>
-            <p className="font-body text-xs text-primary-foreground/30">All rights reserved.</p>
+            <p className="font-body text-xs text-primary-foreground/70 tracking-wide">© {new Date().getFullYear()} Dr. Akshay Parmar</p>
+            <p className="font-body text-xs text-primary-foreground/70">All rights reserved.</p>
           </div>
         </div>
       </div>

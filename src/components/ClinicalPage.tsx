@@ -3,13 +3,13 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
+import ReadingDisclosure from "@/components/ReadingDisclosure";
 
 /**
  * Shared layout for the long-form clinical content pages.
  *
  * These pages exist to rank and to be cited by AI search, so the structure is
- * deliberate: server-rendered prose (no content behind interaction), question-led
- * H2s, self-contained answers, and real specifics rather than marketing copy.
+ * deliberate: a visible introduction and detailed answers in the initial HTML.
  */
 
 export const fade = {
@@ -35,7 +35,7 @@ export const ClinicalPage = ({
   <main className="bg-background">
     <SiteNavigation />
 
-    <section className="pt-32 md:pt-40 pb-14 md:pb-20 bg-background">
+    <section className="pt-32 md:pt-40 pb-8 md:pb-12 bg-background">
       <div className="luxury-container px-6 md:px-8">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -84,7 +84,7 @@ export const Section = ({
   children: ReactNode;
 }) => (
   <section
-    className="py-14 md:py-20"
+    className={heading ? "py-2" : "pb-8 pt-4 md:pb-10"}
     style={{
       background: alt
         ? "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96.5%) 100%)"
@@ -93,23 +93,18 @@ export const Section = ({
   >
     <div className="luxury-container px-6 md:px-8">
       <motion.div {...fade} transition={{ duration: 0.7 }} className="max-w-2xl mx-auto">
-        {eyebrow && (
-          <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+        {eyebrow && !heading && (
+          <p className="font-body text-sm font-medium text-navy mb-4">
             {eyebrow}
           </p>
         )}
-        {heading && (
-          <h2 className="font-display text-2xl md:text-[32px] font-light text-navy leading-[1.2] mb-6">
-            {heading}
-            {headingItalic && (
-              <>
-                {" "}
-                <em className="italic">{headingItalic}</em>
-              </>
-            )}
-          </h2>
+        {heading ? (
+          <ReadingDisclosure level={2} title={<>{heading}{headingItalic && <> <em>{headingItalic}</em></>}</>}>
+            {children}
+          </ReadingDisclosure>
+        ) : (
+          <div className="space-y-4">{children}</div>
         )}
-        <div className="space-y-4">{children}</div>
       </motion.div>
     </div>
   </section>

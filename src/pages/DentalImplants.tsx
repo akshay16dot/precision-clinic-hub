@@ -72,9 +72,7 @@ const DentalImplants = () => {
         title="Advanced Dental Implant"
         titleItalic="Rehabilitation"
         paragraphs={[
-          "Dental implant treatment requires precision, planning, and a biologically driven approach.",
-          "Dr. Akshay Parmar provides advanced dental implant rehabilitation across New Jersey, focusing on long-term stability, functional integration, and aesthetic harmony.",
-          "From a single front tooth to All-on-4 full-arch care, planning, implant placement, restoration and maintenance can be coordinated by one specialist-led team in the Hamilton office when clinically appropriate.",
+          "Dental implants can replace one missing tooth or support a full row of teeth. When appropriate, Dr. Akshay Parmar and the Hamilton team coordinate planning, implant placement, and restoration.",
         ]}
       />
 
@@ -113,27 +111,6 @@ const DentalImplants = () => {
               </motion.div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Clinical Approach */}
-      <section className="section-padding bg-warm-gray">
-        <div className="luxury-container">
-          <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-3xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
-              Treatment Philosophy
-            </p>
-            <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-12">
-              Clinical Approach
-            </h2>
-            <div className="w-12 h-px bg-navy mx-auto mb-12" />
-            <p className="font-display text-xl md:text-2xl font-light text-charcoal leading-relaxed mb-8">
-              Implant rehabilitation is guided by precision-driven planning, prosthodontic principles, and biologically respectful treatment protocols.
-            </p>
-            <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto">
-              Treatment philosophy reflects principles incorporated within the STABLE IMPLANT Protocol™, emphasizing soft tissue stability, bone preservation, and long-term functional integration.
-            </p>
-          </motion.div>
         </div>
       </section>
 

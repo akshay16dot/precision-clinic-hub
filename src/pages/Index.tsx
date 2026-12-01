@@ -4,15 +4,11 @@ import HeroSection from "@/components/HeroSection";
 import CredentialStrip from "@/components/CredentialStrip";
 import HowItWorks from "@/components/HowItWorks";
 import MaxfacStrip from "@/components/MaxfacStrip";
-import IntroSection from "@/components/IntroSection";
 import AuthoritySection from "@/components/AuthoritySection";
 import ServicesSection from "@/components/ServicesSection";
-import PhilosophySection from "@/components/PhilosophySection";
 import GallerySection from "@/components/GallerySection";
 import CTASection from "@/components/CTASection";
-import EducationSection from "@/components/EducationSection";
 import FooterSection from "@/components/FooterSection";
-import OneRoofCare from "@/components/OneRoofCare";
 import RegionalReach from "@/components/RegionalReach";
 import LocationsSection from "@/components/LocationsSection";
 import { usePageSEO } from "@/hooks/usePageSEO";
@@ -29,19 +25,14 @@ const Index = () => {
       <HeroSection />
       <CredentialStrip />
       <LocationsSection />
-      <GallerySection />
-      <IntroSection />
-
-      <OneRoofCare />
-      <RegionalReach />
       <ServicesSection />
-      <PhilosophySection />
+      <GallerySection />
       <MaxfacStrip />
       <AuthoritySection />
       <HowItWorks />
       <GoogleReviewSection />
       <CTASection />
-      <EducationSection />
+      <RegionalReach />
       <FooterSection />
     </main>
   );

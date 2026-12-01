@@ -1,0 +1,126 @@
+import { Link } from "react-router-dom";
+import smileBefore from "@/assets/all-on-four-smile-before.webp";
+import smileAfter from "@/assets/all-on-four-smile-after.webp";
+import dentureBefore from "@/assets/all-on-four-dentures-before.webp";
+import intraoralAfter from "@/assets/all-on-four-intraoral-after.webp";
+import bridgeHealing from "@/assets/lower-front-bridge-healing.webp";
+import bridgeFinal from "@/assets/lower-front-bridge-final.webp";
+import zirconiaBefore from "@/assets/dual-arch-zirconia-before.webp";
+import zirconiaFinal from "@/assets/dual-arch-zirconia-final.webp";
+import overdenture from "@/assets/fibula-overdenture-detail.webp";
+import overdentureVideo from "@/assets/lower-jaw-overdenture-demonstration.mp4";
+
+interface ClinicalCase {
+  id: string;
+  title: string;
+  summary: string;
+  treatment: string;
+  linkLabel: string;
+  photos: { src: string; caption: string }[];
+  video?: { src: string; description: string };
+}
+
+const cases: ClinicalCase[] = [
+  {
+    id: "all-on-4-from-dentures",
+    title: "From dentures to fixed All-on-4 teeth",
+    summary: "Smile and close-up views show the existing dentures and the final implant-supported teeth.",
+    treatment: "/full-arch-implants-new-jersey",
+    linkLabel: "Explore full-arch implants",
+    photos: [
+      { src: smileBefore, caption: "Smile with the existing dentures" },
+      { src: smileAfter, caption: "Smile with the final All-on-4 teeth" },
+      { src: dentureBefore, caption: "Close-up of the existing dentures" },
+      { src: intraoralAfter, caption: "Close-up of the final implant-supported teeth" },
+    ],
+  },
+  {
+    id: "lower-front-dental-bridge",
+    title: "A bridge for missing lower front teeth",
+    summary: "After extraction, temporary teeth and a gum tissue graft were part of healing. The final bridge replaced four missing teeth and was supported by the two canines.",
+    treatment: "/full-mouth-reconstruction-new-jersey",
+    linkLabel: "Explore restorative treatment",
+    photos: [
+      { src: bridgeHealing, caption: "Healing stage before the final bridge" },
+      { src: bridgeFinal, caption: "Final lower front bridge in place" },
+    ],
+  },
+  {
+    id: "lower-jaw-resection-overdenture",
+    title: "Removable teeth after lower jaw reconstruction",
+    summary: "After reconstruction using bone from the lower leg (a fibula flap), dental implants and a titanium framework supported a removable denture designed for daily cleaning.",
+    treatment: "/maxillofacial-rehabilitation",
+    linkLabel: "Explore maxillofacial care",
+    photos: [{ src: overdenture, caption: "Underside of the removable implant overdenture" }],
+    video: {
+      src: overdentureVideo,
+      description: "The clip shows the lower-jaw implant attachments and how the removable denture looks from both sides.",
+    },
+  },
+  {
+    id: "dual-arch-zirconia",
+    title: "All-on-X zirconia teeth for both jaws",
+    summary: "Missing, broken, and loose teeth affected by gum disease were replaced with fixed zirconia teeth. A thin layer of pink porcelain was used at the gumline.",
+    treatment: "/full-arch-implants-new-jersey",
+    linkLabel: "Explore All-on-X treatment",
+    photos: [
+      { src: zirconiaBefore, caption: "Before treatment with missing and damaged teeth" },
+      { src: zirconiaFinal, caption: "Final upper and lower zirconia teeth in place" },
+    ],
+  },
+];
+
+const FeaturedClinicalCases = () => (
+  <section id="featured-cases" aria-labelledby="featured-cases-heading" className="scroll-mt-36 bg-background px-6 py-14 md:py-20">
+    <div className="mx-auto max-w-5xl">
+      <h2 id="featured-cases-heading" className="font-display text-3xl text-navy md:text-4xl">Featured treatment cases</h2>
+      <p className="mt-3 max-w-2xl text-base leading-relaxed text-charcoal-light">
+        Open a case to see clinical photos and what treatment involved. Individual results vary.
+      </p>
+      <div className="mt-7 divide-y divide-divider border-y border-divider">
+        {cases.map((clinicalCase) => (
+          <details key={clinicalCase.id} id={clinicalCase.id} className="scroll-mt-28">
+            <summary className="cursor-pointer px-2 py-5 font-display text-xl text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-navy md:text-2xl">
+              {clinicalCase.title}
+            </summary>
+            <div className="px-2 pb-7">
+              <p className="mb-5 max-w-2xl text-base leading-relaxed text-charcoal-light">{clinicalCase.summary}</p>
+              <div className="grid gap-4 sm:grid-cols-2">
+                {clinicalCase.photos.map(({ src, caption }) => (
+                  <figure key={src} className="overflow-hidden border border-divider">
+                    <img src={src} alt={caption} loading="lazy" decoding="async" className="aspect-[3/2] w-full bg-navy object-contain" />
+                    <figcaption className="px-4 py-3 text-sm text-navy">{caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+              {clinicalCase.video && (
+                <figure className="mt-6 max-w-xs">
+                  <video
+                    controls
+                    playsInline
+                    preload="none"
+                    poster={overdenture}
+                    aria-label="Lower jaw implant overdenture demonstration"
+                    aria-describedby="overdenture-video-description"
+                    width="540"
+                    height="960"
+                    className="aspect-[9/16] w-full rounded-sm bg-navy object-contain"
+                  >
+                    <source src={clinicalCase.video.src} type="video/mp4" />
+                    <a href={clinicalCase.video.src}>Open the overdenture demonstration video</a>
+                  </video>
+                  <figcaption id="overdenture-video-description" className="mt-3 text-sm leading-relaxed text-charcoal-light">
+                    {clinicalCase.video.description}
+                  </figcaption>
+                </figure>
+              )}
+              <Link to={clinicalCase.treatment} className="mt-5 inline-block py-2 text-sm text-navy underline underline-offset-4">{clinicalCase.linkLabel}</Link>
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+);
+
+export default FeaturedClinicalCases;

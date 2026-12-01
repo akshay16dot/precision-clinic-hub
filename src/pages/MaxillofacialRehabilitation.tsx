@@ -125,7 +125,7 @@ const MaxillofacialRehabilitation = () => {
         />
 
         {/* Content */}
-        <div className="relative z-10 hero-min-h flex flex-col justify-end px-6 md:px-12 lg:px-24 pb-16 md:pb-24">
+        <div className="relative z-10 hero-min-h flex flex-col justify-end px-6 md:px-12 lg:px-24 pt-36 pb-16 md:pb-24">
           <div className="max-w-3xl">
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -156,7 +156,7 @@ const MaxillofacialRehabilitation = () => {
               className="font-display text-lg md:text-xl font-light leading-relaxed mb-12 max-w-2xl"
               style={{ color: "hsl(40 15% 90% / 0.6)" }}
             >
-              Restoring function, comfort, and quality of life following cancer treatment.
+              Custom oral and facial prostheses after cancer treatment, injury, or jaw surgery.
             </motion.p>
 
             <motion.a
@@ -196,22 +196,13 @@ const MaxillofacialRehabilitation = () => {
               Understanding Rehabilitation
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy text-center mb-14 leading-[0.95]">
-              Beyond Teeth Alone
+              What maxillofacial care can help with
             </h2>
             <div className="w-12 h-px bg-navy mx-auto mb-14" />
 
             <div className="space-y-6">
               <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Cancer treatment often creates complex oral and facial challenges that extend far beyond teeth alone.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Surgical resection, radiation therapy, and chemotherapy may affect speech, chewing, swallowing, comfort, facial support, and long-term oral stability.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Rehabilitation requires a highly individualized, medically informed approach designed around biology, function, and structural integrity.
-              </p>
-              <p className="font-display text-lg md:text-xl font-light text-charcoal leading-relaxed mt-10">
-                Care is never standardized. It is engineered.
+                Surgery and cancer treatment can affect speaking, chewing, swallowing, and facial support. Dr. Parmar works with your care team to plan a prosthesis around your needs.
               </p>
             </div>
           </motion.div>
@@ -278,32 +269,6 @@ const MaxillofacialRehabilitation = () => {
               style={{ color: "hsl(40 15% 90% / 0.2)" }}
             >
               Patients referred by hospitals, specialists, and surgeons throughout New Jersey and neighboring states
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* ═══════ REASSURANCE NARRATIVE ═══════ */}
-      <section
-        className="py-28 md:py-36 px-6 md:px-8"
-        style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 97%) 100%)" }}
-      >
-        <div className="max-w-2xl mx-auto text-center">
-          <motion.div {...fadeUp} transition={{ duration: 1 }}>
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-8">
-              Your Journey
-            </p>
-            <h2 className="font-display text-3xl md:text-5xl font-light text-navy mb-14 leading-[0.95]">
-              Every Journey Is Different
-            </h2>
-            <div className="w-12 h-px bg-navy mx-auto mb-14" />
-
-            <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed mb-6">
-              Treatment decisions are guided by diagnosis, biology, structural needs, and long-term functional goals, never speed or templates.
-            </p>
-
-            <p className="font-display text-lg md:text-xl font-light text-charcoal leading-relaxed mt-10 mb-10">
-              Precision rehabilitation. Individualized design. Long-term stability.
             </p>
           </motion.div>
         </div>
@@ -379,27 +344,6 @@ const MaxillofacialRehabilitation = () => {
         </div>
       </section>
 
-      {/* ═══════ PHILOSOPHY ═══════ */}
-      <section className="section-padding bg-warm-gray">
-        <div className="luxury-container">
-          <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-3xl mx-auto text-center">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
-              Rehabilitation Philosophy
-            </p>
-            <h2 className="font-display text-3xl md:text-5xl font-light text-navy mb-12 leading-[0.95]">
-              Restoring More Than Function
-            </h2>
-            <div className="w-12 h-px bg-navy mx-auto mb-12" />
-            <p className="font-display text-xl md:text-2xl font-light text-charcoal leading-relaxed mb-8">
-              Maxillofacial rehabilitation is not simply about replacing what was lost. It is about restoring confidence, comfort, and connection to the world.
-            </p>
-            <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto">
-              Treatment is guided by a deep understanding of the physical and emotional dimensions of recovery, ensuring that every prosthetic solution serves the whole patient.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
       {/* ═══════ APPROACH ═══════ */}
       <section className="section-padding" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 97%) 100%)" }}>
         <div className="luxury-container">
@@ -455,6 +399,9 @@ const MaxillofacialRehabilitation = () => {
                 </Link>
               ))}
             </div>
+            <a href="/clinical-cases/#lower-jaw-resection-overdenture" className="mt-7 inline-block text-sm text-navy underline underline-offset-4">
+              See the lower jaw reconstruction case
+            </a>
           </motion.div>
         </div>
       </section>

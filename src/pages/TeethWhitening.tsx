@@ -25,7 +25,7 @@ const TeethWhitening = () => {
       <SiteNavigation />
 
       {/* ═══════ HERO ═══════ */}
-      <section className="relative pt-24 md:pt-0 hero-min-h overflow-hidden">
+      <section className="relative pt-36 lg:pt-0 hero-min-h overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 hero-min-h">
           <div className="relative lg:col-span-5 min-h-[300px] sm:min-h-[400px] lg:min-h-full overflow-hidden">
             <motion.img
@@ -39,7 +39,7 @@ const TeethWhitening = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-transparent to-background/20 lg:to-background/40" />
           </div>
 
-          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-20 lg:py-0 lg:pt-16">
+          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-12 lg:pt-36 lg:pb-10">
             <motion.div
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
@@ -50,7 +50,7 @@ const TeethWhitening = () => {
                 Aesthetic Dentistry
               </p>
 
-              <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[0.93] mb-8">
+              <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[1.08] mb-8">
                 Teeth
                 <br />
                 <span className="italic font-light">Whitening</span>

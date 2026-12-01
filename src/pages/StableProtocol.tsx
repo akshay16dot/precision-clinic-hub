@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
+import ReadingDisclosure from "@/components/ReadingDisclosure";
 import { usePageSEO } from "@/hooks/usePageSEO";
 
 /**
@@ -100,51 +101,23 @@ const StableProtocol = () => {
               className="font-body text-[15px] md:text-base font-light leading-[1.8] max-w-2xl mx-auto"
               style={{ color: "hsl(220 12% 72%)" }}
             >
-              A treatment system built on a single premise: the soft tissue and the bone
-              decide the outcome, so every decision is planned and sequenced around them.
-              It guides Dr. Parmar’s approach to implants, immediate placement,
-              full-arch rehabilitation, veneers and crowns, and it is taught to clinicians
-              in the United States and India.
+              Dr. Parmar plans implants, full-arch rehabilitation, veneers, and crowns around the health of the gums and bone.
+              He teaches the protocol to clinicians in the United States and India.
             </p>
           </motion.div>
         </div>
       </section>
 
-      {/* ── Why it exists ── */}
-      <section className="py-16 md:py-24" style={{ background: "hsl(40 20% 98%)" }}>
-        <div className="luxury-container px-6 md:px-8">
-          <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
-              Why it exists
-            </p>
-            <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.2] mb-7">
-              Most implant failures are not <em className="italic">surgical accidents</em>
-            </h2>
-            <div className="space-y-4">
-              <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-[1.78]">
-                They are planning decisions that only reveal themselves years later. An
-                implant placed where the bone was convenient rather than where the tooth
-                needed to emerge. A gap left unfilled because it seemed inconsequential. A
-                soft tissue graft skipped because the tissue looked adequate on the day.
-              </p>
-              <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-[1.78]">
-                Each of those cases looks acceptable at six months. The problem appears at
-                three to five years, as recession, a grey shadow through thin tissue, or a
-                facial plate that has quietly resorbed. By then the correction costs more
-                than the original treatment.
-              </p>
-              <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-[1.78]">
-                The STABLE Protocol exists to move those decisions to the front of the
-                sequence, where they are still reversible, and to make them explicit rather
-                than intuitive. It is a structure for thinking about the case before the
-                first irreversible step, not a technique.
-              </p>
-            </div>
-          </motion.div>
+      <section className="py-10 md:py-16 bg-background">
+        <div className="luxury-container max-w-2xl px-6 md:px-8">
+          <h2 className="font-display text-3xl text-navy mb-4">Why gums and bone matter</h2>
+          <p className="font-body text-sm md:text-base text-charcoal-light leading-relaxed">
+            Before treatment, Dr. Parmar assesses your gums, bone, and where the replacement tooth needs to sit.
+            This helps him plan for issues such as gum recession or changes in the bone around an implant.
+          </p>
         </div>
       </section>
 
-      {/* ── The three principles ── */}
       <section
         className="py-16 md:py-24"
         style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96.5%) 100%)" }}
@@ -185,7 +158,7 @@ const StableProtocol = () => {
               The Immediate Implant Sequence
             </p>
             <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.2] mb-6">
-              Nine stages, <em className="italic">none of them optional</em>
+              Nine stages of immediate implant planning
             </h2>
             <p className="font-body text-[14.5px] text-charcoal-light font-light leading-[1.75]">
               The sequence below is the structure taught in the clinical programme. Each
@@ -195,25 +168,10 @@ const StableProtocol = () => {
           </motion.div>
 
           <div className="max-w-2xl mx-auto">
-            {sequence.map((s, i) => (
-              <motion.div
-                key={i}
-                {...fade}
-                transition={{ duration: 0.55, delay: Math.min(i, 5) * 0.05 }}
-                className={`flex gap-5 md:gap-7 py-6 ${i < sequence.length - 1 ? "border-b border-divider" : ""}`}
-              >
-                <span className="font-display text-xl md:text-2xl font-light text-navy/25 shrink-0 pt-0.5 tabular-nums">
-                  {s.n}
-                </span>
-                <div>
-                  <h3 className="font-display text-lg md:text-xl font-light text-navy mb-2 leading-snug">
-                    {s.title}
-                  </h3>
-                  <p className="font-body text-[14.5px] text-charcoal-light font-light leading-[1.72]">
-                    {s.text}
-                  </p>
-                </div>
-              </motion.div>
+            {sequence.map((stage) => (
+              <ReadingDisclosure key={stage.n} title={stage.title}>
+                <p className="font-body text-sm text-charcoal-light leading-relaxed">{stage.text}</p>
+              </ReadingDisclosure>
             ))}
           </div>
         </div>

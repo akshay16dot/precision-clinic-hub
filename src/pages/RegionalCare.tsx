@@ -5,6 +5,7 @@ import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
 import OneRoofCare from "@/components/OneRoofCare";
 import JsonLd from "@/components/JsonLd";
+import ReadingDisclosure from "@/components/ReadingDisclosure";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import { REGIONAL_CARE, type RegionKey } from "@/data/regionalCare";
 import drParmarHero from "@/assets/dr-parmar-hero.jpg";
@@ -187,10 +188,9 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
           </motion.div>
           <div className="divide-y divide-divider">
             {data.faqs.map((faq) => (
-              <div key={faq.question} className="py-8">
-                <h3 className="font-display text-xl md:text-2xl font-light text-navy mb-3">{faq.question}</h3>
-                <p className="font-body text-sm text-charcoal-light font-light leading-[1.8]">{faq.answer}</p>
-              </div>
+              <ReadingDisclosure key={faq.question} title={faq.question}>
+                <p className="font-body text-sm text-charcoal-light leading-relaxed">{faq.answer}</p>
+              </ReadingDisclosure>
             ))}
           </div>
         </div>

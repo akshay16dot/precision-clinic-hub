@@ -3,17 +3,15 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
+import ReadingDisclosure from "@/components/ReadingDisclosure";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import { QUESTIONS, CATEGORIES, STAGES, type Stage } from "@/data/patientQuestions";
 
 /**
  * Patient questions hub.
  *
- * Search and filters are progressive enhancement only: the default state
- * renders every question and answer into the DOM. That matters because no
- * major AI crawler executes JavaScript, so anything hidden behind an
- * interaction would not exist to ChatGPT, Claude or Perplexity. Filtering
- * narrows what is shown; it never gates what is served.
+ * The default page groups questions by topic and includes every answer in
+ * the initial HTML. Searching shows a focused list of matching answers.
  */
 
 /* ── Search plumbing ──────────────────────────────────────────────────────
@@ -349,23 +347,9 @@ const PatientQuestions = () => {
               </div>
             )}
 
-            {grouped.map((group, gi) => (
-              <motion.div
-                key={group.id}
-                initial={{ opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
-                transition={{ duration: 0.5, delay: Math.min(gi, 3) * 0.05 }}
-                className="mb-14 md:mb-18 last:mb-0"
-              >
-                <h2 className="font-display text-xl md:text-2xl font-light text-navy pb-3 mb-7 border-b border-divider">
-                  {group.label}
-                  <span className="font-body text-[11px] tracking-[0.14em] uppercase text-charcoal-light/50 ml-3">
-                    {group.items.length}
-                  </span>
-                </h2>
-
-                <div className="space-y-8">
+            {grouped.map((group) => {
+              const answers = (
+                <div className="space-y-6">
                   {group.items.map((item, i) => (
                     <div key={i}>
                       {hasQuery && (
@@ -382,8 +366,16 @@ const PatientQuestions = () => {
                     </div>
                   ))}
                 </div>
-              </motion.div>
-            ))}
+              );
+              return hasQuery ? (
+                <section key={group.id}>
+                  <h2 className="mb-6 font-display text-2xl text-navy">{group.label}</h2>
+                  {answers}
+                </section>
+              ) : (
+                <ReadingDisclosure key={group.id} level={2} title={group.label}>{answers}</ReadingDisclosure>
+              );
+            })}
           </div>
         </div>
       </section>

@@ -35,7 +35,7 @@ const GoogleReviewSection = () => (
             <figcaption className="font-body text-xs text-charcoal-light mt-6 leading-relaxed">
               <span className="block font-medium text-navy">{review.name}</span>
               <span className="block">{review.source} · {review.location}</span>
-              <a href={review.url} target="_blank" rel="noopener noreferrer" className="inline-block py-3 text-navy underline underline-offset-4" aria-label={`Read ${review.name}'s full review on ${review.source}`}>Read full review on {review.source}</a>
+              <a href={review.url} target="_blank" rel="noopener noreferrer" className="inline-block py-3 text-navy underline underline-offset-4" aria-label={`Read full review on ${review.source} by ${review.name}`}>Read full review on {review.source}</a>
             </figcaption>
           </figure>
         ))}

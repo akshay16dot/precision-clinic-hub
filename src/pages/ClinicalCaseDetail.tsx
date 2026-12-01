@@ -5,6 +5,7 @@ import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
 import OneRoofCare from "@/components/OneRoofCare";
 import JsonLd from "@/components/JsonLd";
+import ReadingDisclosure from "@/components/ReadingDisclosure";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import { CLINICAL_CASE_DETAILS, type ClinicalCaseSlug } from "@/data/clinicalCaseDetails";
 
@@ -62,7 +63,7 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
       <SiteNavigation />
       <JsonLd id={`clinical-case-${slug}`} data={structuredData} />
 
-      <section className="pt-36 md:pt-44 pb-16 md:pb-24 px-6 md:px-8">
+      <section className="pt-28 md:pt-40 pb-9 md:pb-14 px-6 md:px-8">
         <div className="luxury-container max-w-5xl">
           <motion.div initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85 }} className="max-w-3xl">
             <Link to="/clinical-cases" className="font-body text-[9px] tracking-[0.24em] uppercase text-charcoal-light/60 hover:text-navy transition-colors">Clinical Cases</Link>
@@ -95,21 +96,14 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 px-6 md:px-8 bg-warm-gray">
-        <div className="luxury-container max-w-5xl">
-          <div className="space-y-16 md:space-y-20">
-            {clinicalCase.sections.map((section, index) => (
-              <motion.div key={section.label} {...fadeUp} transition={{ duration: 0.7 }} className="grid grid-cols-1 md:grid-cols-[0.7fr_1.3fr] gap-5 md:gap-16 border-t border-divider pt-8 md:pt-10">
-                <div>
-                  <p className="font-body text-[9px] tracking-[0.28em] uppercase text-charcoal-light/60">{section.label}</p>
-                </div>
-                <div>
-                  <h2 className="font-display text-2xl md:text-4xl font-light text-navy leading-[1.08] mb-5">{section.title}</h2>
-                  <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-[1.85]">{section.text}</p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
+      <section className="py-10 md:py-16 px-6 md:px-8 bg-warm-gray">
+        <div className="luxury-container max-w-3xl">
+          <h2 className="font-display text-3xl text-navy mb-4">About this case</h2>
+          {clinicalCase.sections.map((section) => (
+            <ReadingDisclosure key={section.label} title={section.title}>
+              <p className="font-body text-sm md:text-base text-charcoal-light leading-relaxed">{section.text}</p>
+            </ReadingDisclosure>
+          ))}
         </div>
       </section>
 
@@ -118,8 +112,7 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
       <section className="py-20 md:py-28 px-6 md:px-8">
         <div className="luxury-container max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-14 md:gap-20">
           <motion.div {...fadeUp} transition={{ duration: 0.75 }}>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light mb-6">Treatment Sequence</p>
-            <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-8">A staged path to the <span className="italic">final result</span></h2>
+            <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-8">Treatment steps</h2>
             <ol className="space-y-0">
               {clinicalCase.sequence.map((step, index) => (
                 <li key={step} className="flex gap-5 items-baseline border-b border-divider py-4 first:pt-0">
@@ -130,8 +123,7 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
             </ol>
           </motion.div>
           <motion.div {...fadeUp} transition={{ duration: 0.75, delay: 0.08 }}>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light mb-6">Long-Term Care</p>
-            <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-8">The case continues after <span className="italic">delivery</span></h2>
+            <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-8">Care after treatment</h2>
             <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-[1.85] mb-9">{clinicalCase.maintenance}</p>
             <div className="flex flex-wrap gap-x-7 gap-y-3">
               {clinicalCase.related.map((item) => (
@@ -144,9 +136,8 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
 
       <section className="py-20 md:py-28 px-6 md:px-8 bg-navy text-center">
         <div className="luxury-container max-w-2xl">
-          <p className="font-body text-[10px] tracking-[0.3em] uppercase text-white/45 mb-6">Your diagnosis will be your own</p>
-          <h2 className="font-display text-3xl md:text-5xl font-light text-white mb-7">Begin with a <span className="italic">comprehensive evaluation</span></h2>
-          <p className="font-body text-sm md:text-base text-white/60 font-light leading-relaxed mb-9">Clinical photographs can show what is possible in one case. An examination determines what is appropriate and predictable for you.</p>
+          <h2 className="font-display text-3xl md:text-5xl font-light text-white mb-7">Discuss your treatment options</h2>
+          <p className="font-body text-sm md:text-base text-white/60 font-light leading-relaxed mb-9">An exam helps Dr. Parmar recommend care for your teeth and goals.</p>
           <Link to="/contact" className="cta-tactile inline-block px-10 py-4 bg-white text-navy font-body text-[10px] tracking-[0.22em] uppercase">Request a Consultation</Link>
         </div>
       </section>

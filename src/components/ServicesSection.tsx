@@ -11,7 +11,7 @@ import imgMaxfac from "@/assets/obturator-prosthesis.png";
 const coreServices = [
   {
     title: "Dental Implants",
-    description: "Permanent replacements for missing teeth that look, feel, and function like your own. Single tooth or multiple, planned for long-term stability.",
+    description: "Replace one or more missing teeth with implant-supported teeth.",
     link: "/dental-implants-new-jersey",
     icon: "01",
     img: imgImplants,
@@ -19,35 +19,35 @@ const coreServices = [
   },
   {
     title: "Same-Day Implants",
-    description: "When possible, your implant is placed the same day a tooth is removed, fewer visits, less bone loss, and a faster path back to a complete smile.",
+    description: "For eligible patients, an implant can be placed the day a tooth is removed.",
     link: "/immediate-implant-rehabilitation",
     icon: "02",
     img: imgImmediate,
   },
   {
     title: "All-on-4 / Full-Arch",
-    description: "All-on-4 and All-on-X fixed teeth for failing teeth or long-term dentures, planned from surgery through the final prosthesis and maintenance.",
+    description: "Fixed teeth supported by implants for an entire upper or lower arch, including All-on-X options.",
     link: "/full-arch-implants-new-jersey",
     icon: "03",
     img: imgFullArch,
   },
   {
     title: "Porcelain Veneers",
-    description: "Custom-made veneers designed for your face, not a template. Natural shape, natural color, and a smile that still looks like you.",
+    description: "Custom porcelain veneers to change the shape or color of teeth.",
     link: "/veneers-aesthetic-reconstruction",
     icon: "04",
     img: imgVeneers,
   },
   {
     title: "Full-Mouth Reconstruction",
-    description: "For worn, broken, or failing teeth, a coordinated plan that rebuilds bite, function, and appearance, all in the right order.",
+    description: "Rebuild your bite and smile when several teeth are worn, broken, or missing.",
     link: "/full-mouth-reconstruction-new-jersey",
     icon: "05",
     img: imgFullMouth,
   },
   {
     title: "Complex & Maxillofacial Cases",
-    description: "Specialist care for patients with significant bone loss, congenital differences, or jaw and facial reconstruction needs.",
+    description: "Jaw and facial prosthetics for patients affected by surgery, injury, or congenital differences.",
     link: "/maxillofacial-rehabilitation",
     icon: "06",
     img: imgMaxfac,
@@ -111,13 +111,18 @@ const ServicesSection = () => {
                   <h3 className="font-display text-xl md:text-2xl font-medium text-navy mb-4 group-hover:text-charcoal transition-colors duration-300">
                     {service.title}
                   </h3>
-                  <p className="font-body text-xs text-charcoal-light font-light leading-relaxed">
+                  <p className="font-body text-sm text-charcoal-light leading-relaxed">
                     {service.description}
                   </p>
                 </div>
               </Link>
             </motion.div>
           ))}
+        </div>
+        <div className="mt-8 text-center">
+          <Link to="/smile-design" className="font-body text-sm text-navy underline underline-offset-4">
+            Explore smile design
+          </Link>
         </div>
       </div>
     </section>
