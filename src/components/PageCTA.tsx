@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import ConsultationLink from "@/components/ConsultationLink";
 
 interface PageCTAProps {
   title?: string;
@@ -17,8 +17,8 @@ const fadeUp = {
 const PageCTA = ({
   title = "Schedule a Consultation",
   description = "Begin with a comprehensive evaluation to determine the most appropriate treatment pathway for your clinical needs.",
-  buttonText = "Request Appointment",
-  buttonLink = "/contact",
+  buttonText,
+  buttonLink,
 }: PageCTAProps) => {
   return (
     <section className="section-padding-lg bg-navy">
@@ -30,12 +30,7 @@ const PageCTA = ({
           <p className="font-body text-sm md:text-base text-primary-foreground/70 font-light max-w-xl mx-auto mb-14">
             {description}
           </p>
-          <Link
-            to={buttonLink}
-            className="inline-block px-14 py-[18px] border border-primary-foreground/30 text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-primary-foreground hover:text-navy"
-          >
-            {buttonText}
-          </Link>
+          <ConsultationLink onDark label={buttonText} to={buttonLink} />
         </motion.div>
       </div>
     </section>

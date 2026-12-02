@@ -1,3 +1,7 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import veneersBefore from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-before.webp";
+import veneersAfter from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-after.webp";
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { useState, useRef } from "react";
 import { Link } from "react-router-dom";
@@ -91,20 +95,8 @@ const VeneersAesthetic = () => {
       {/* ═══════ HERO ═══════ */}
       <section className="relative hero-min-h overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 hero-min-h">
-          {/* Left: Compare slider */}
-          <div className="relative lg:col-span-5 min-h-[50vh] lg:min-h-full flex items-center justify-center p-8 lg:p-12">
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 1.2, delay: 0.1 }}
-              className="w-full max-w-md"
-            >
-              <CompareSlider before={case1Before} after={case1After} label="Conservative veneer reconstruction" />
-            </motion.div>
-          </div>
-
           {/* Right: Text */}
-          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-14 lg:py-12">
+          <div className="flex items-center px-5 py-8 sm:px-8 md:px-12 lg:col-span-7 lg:px-14 lg:py-12 xl:px-20">
             <motion.div
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
@@ -127,16 +119,34 @@ const VeneersAesthetic = () => {
                 Custom porcelain veneers can change the shape, size, or color of teeth. Dr. Parmar checks your bite and tooth condition before recommending treatment.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 mt-10">
-                <a href="/contact" className="inline-block px-9 py-4 bg-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90" style={{ color: "hsl(40 20% 98%)" }}>
-                  Schedule a Consultation
-                </a>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                <ConsultationLink />
                 <a href="#transformations" className="inline-block px-9 py-4 border border-divider text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy">
                   View Smile Transformations
                 </a>
               </div>
             </motion.div>
           </div>
+          {/* Patient case */}
+          <div className="relative flex items-center justify-center lg:order-first lg:col-span-5 lg:min-h-full lg:px-4">
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 1.2, delay: 0.1 }}
+              className="w-full max-w-md"
+            >
+              <TreatmentCasePreview
+                title="Veneers and crowns on the front teeth"
+                photos={[
+                  { src: veneersBefore, alt: "Front teeth before veneers and crowns", label: "Before" },
+                  { src: veneersAfter, alt: "Front teeth after veneers and crowns", label: "After" },
+                ]}
+                caption="Veneers and crowns were used together to address tooth discoloration and alignment."
+                to="/clinical-cases#veneers-crowns-intrinsic-staining"
+              />
+            </motion.div>
+          </div>
+
         </div>
       </section>
 

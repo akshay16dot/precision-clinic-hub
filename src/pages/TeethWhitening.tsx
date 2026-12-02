@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -75,9 +76,7 @@ const TeethWhitening = () => {
               </p>
 
               <div className="mt-10">
-                <a href="/contact" className="inline-block px-9 py-4 bg-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90" style={{ color: "hsl(40 20% 98%)" }}>
-                  Schedule a Consultation
-                </a>
+                <ConsultationLink />
               </div>
             </motion.div>
           </div>

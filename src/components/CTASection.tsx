@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
@@ -31,12 +32,7 @@ const CTASection = () => {
 
           {/* Three clear patient paths */}
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 max-w-xl mx-auto mb-6">
-            <Link
-              to="/contact"
-              className="cta-tactile flex-1 px-6 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase font-medium transition-all duration-300 hover:opacity-90 text-center shadow-[0_8px_24px_-8px_hsl(220_30%_8%/0.4)]"
-            >
-              Choose Your Location
-            </Link>
+            <ConsultationLink className="flex-1" />
             <Link
               to="/clinical-assessment"
               className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"

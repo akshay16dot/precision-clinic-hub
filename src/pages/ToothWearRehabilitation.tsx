@@ -1,3 +1,6 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import biteBefore from "@/assets/case2-before-left.png";
+import biteAfter from "@/assets/case2-after-left.png";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import {
   ClinicalPage,
@@ -29,6 +32,16 @@ const ToothWearRehabilitation = () => {
       titleItalic="a cosmetic problem"
       standfirst="Teeth that have worn short are usually the visible end of a process that has also changed your bite, your jaw position and the load on everything still standing. Treating the appearance without addressing the cause guarantees it happens again."
     >
+      <TreatmentCasePreview
+        title="Rebuilding a bite affected by severe tooth wear"
+        photos={[
+          { src: biteBefore, alt: "Side view of severe tooth wear before bite reconstruction", label: "Before" },
+          { src: biteAfter, alt: "Side view after the bite was rebuilt", label: "After" },
+        ]}
+        caption="Implants and restorations helped rebuild support across a worn bite."
+        to="/clinical-case/bite-reconstruction"
+      />
+
       <Section eyebrow="What is actually happening">
         <P>
           Enamel does not grow back. Once it is gone, the softer dentine underneath wears

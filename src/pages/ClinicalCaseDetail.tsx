@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { useMemo } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -138,7 +139,7 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
         <div className="luxury-container max-w-2xl">
           <h2 className="font-display text-3xl md:text-5xl font-light text-white mb-7">Discuss your treatment options</h2>
           <p className="font-body text-sm md:text-base text-white/60 font-light leading-relaxed mb-9">An exam helps Dr. Parmar recommend care for your teeth and goals.</p>
-          <Link to="/contact" className="cta-tactile inline-block px-10 py-4 bg-white text-navy font-body text-[10px] tracking-[0.22em] uppercase">Request a Consultation</Link>
+          <ConsultationLink onDark />
         </div>
       </section>
 

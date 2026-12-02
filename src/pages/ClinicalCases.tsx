@@ -1,6 +1,6 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import FeaturedClinicalCases from "@/components/FeaturedClinicalCases";
-import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import FooterSection from "@/components/FooterSection";
 import ClinicalCaseCard from "@/components/ClinicalCaseCard";
@@ -306,13 +306,7 @@ const ClinicalCases = () => {
               diagnosis, and digital planning. A comprehensive consultation
               establishes the clinical foundation for predictable outcomes.
             </p>
-            <Link
-              to="/contact"
-              className="inline-block px-12 py-[18px] bg-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
-              style={{ color: "hsl(40 20% 98%)" }}
-            >
-              Schedule Consultation
-            </Link>
+            <ConsultationLink />
           </motion.div>
         </div>
       </section>

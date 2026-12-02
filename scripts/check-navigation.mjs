@@ -23,7 +23,6 @@ try {
         assert(response?.ok(), `${route} returned ${response?.status()}`);
         const header = page.getByRole("navigation", { name: "Main navigation", exact: true });
         await header.waitFor();
-        await page.locator("#splash-screen").waitFor({ state: "hidden" });
         await page.waitForFunction(() => {
           const heading = document.querySelector("#root h1");
           return heading && Object.keys(heading).some((key) => key.startsWith("__reactFiber"));

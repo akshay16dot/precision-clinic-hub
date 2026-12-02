@@ -29,7 +29,7 @@ const PageHero = ({ subtitle, title, titleItalic, paragraphs, children }: PageHe
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="font-body text-xs tracking-[0.35em] uppercase text-charcoal-light mb-10"
+          className="font-body text-xs tracking-[0.35em] uppercase text-charcoal-light mb-4 md:mb-8"
         >
           {subtitle}
         </motion.p>
@@ -38,7 +38,7 @@ const PageHero = ({ subtitle, title, titleItalic, paragraphs, children }: PageHe
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.4 }}
-          className="font-display text-4xl md:text-6xl lg:text-7xl font-light tracking-tight text-navy leading-[0.95] mb-12"
+          className="font-display text-4xl md:text-6xl lg:text-7xl font-light tracking-tight text-navy leading-[1.05] mb-5 md:mb-9"
         >
           {title}
           <br />

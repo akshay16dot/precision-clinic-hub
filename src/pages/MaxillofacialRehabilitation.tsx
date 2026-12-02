@@ -1,3 +1,6 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import overdenture from "@/assets/fibula-overdenture-detail.webp";
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -159,31 +162,19 @@ const MaxillofacialRehabilitation = () => {
               Custom oral and facial prostheses after cancer treatment, injury, or jaw surgery.
             </motion.p>
 
-            <motion.a
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.8 }}
-              href="/contact"
-              className="inline-block px-10 py-4 border font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-transparent"
-              style={{
-                borderColor: "hsl(40 15% 90% / 0.25)",
-                backgroundColor: "hsl(40 15% 92%)",
-                color: "hsl(220 20% 10%)",
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = "transparent";
-                e.currentTarget.style.color = "hsl(40 15% 92%)";
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = "hsl(40 15% 92%)";
-                e.currentTarget.style.color = "hsl(220 20% 10%)";
-              }}
-            >
-              Request a Consultation
-            </motion.a>
+            <ConsultationLink onDark />
           </div>
         </div>
       </section>
+
+      <TreatmentCasePreview
+        title="Removable teeth after lower jaw reconstruction"
+        photos={[
+          { src: overdenture, alt: "Underside of the removable lower-jaw implant overdenture", label: "Implant overdenture" },
+        ]}
+        caption="See the underside of a removable denture supported by implants and a titanium framework, plus a video of the attachments."
+        to="/clinical-cases#lower-jaw-resection-overdenture"
+      />
 
       {/* ═══════ TREATMENT EXPLANATION ═══════ */}
       <section
@@ -425,7 +416,6 @@ const MaxillofacialRehabilitation = () => {
       <PageCTA
         title="Begin the Conversation"
         description="If you or a loved one requires maxillofacial or oncologic rehabilitation, we welcome the opportunity to discuss how we can help. Every recommendation is diagnosis-driven."
-        buttonText="Request a Consultation"
       />
       <PageFooter />
     </main>

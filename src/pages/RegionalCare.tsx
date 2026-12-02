@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { useMemo } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -201,7 +202,7 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
           <p className="font-body text-[10px] tracking-[0.32em] uppercase text-white/45 mb-6">1544 Kuser Road, Suite C3, Hamilton, NJ</p>
           <h2 className="font-display text-3xl md:text-5xl font-light text-white mb-7">Begin with a <span className="italic">clear diagnosis</span></h2>
           <p className="font-body text-sm md:text-base text-white/60 font-light leading-relaxed mb-9">A comprehensive evaluation establishes what can be retained, what should be rebuilt and whether specialist treatment is appropriate.</p>
-          <Link to="/contact" className="cta-tactile inline-block px-10 py-4 bg-white text-navy font-body text-[10px] tracking-[0.22em] uppercase">Request a Consultation</Link>
+          <ConsultationLink onDark />
         </div>
       </section>
 

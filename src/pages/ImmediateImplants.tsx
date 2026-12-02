@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -74,16 +75,7 @@ const ImmediateImplants = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-            <Link
-              to="/contact"
-              className="inline-block font-body text-xs tracking-[0.3em] uppercase px-10 py-4 border transition-all duration-500 hover:bg-[hsl(40_15%_92%)] hover:text-[hsl(30_8%_10%)]"
-              style={{
-                color: "hsl(40 15% 85%)",
-                borderColor: "hsl(40 15% 85% / 0.25)",
-              }}
-            >
-              Request a Private Consultation
-            </Link>
+            <ConsultationLink onDark />
             <a
               href="#same-day-outcomes"
               className="font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:opacity-70"
@@ -97,144 +89,6 @@ const ImmediateImplants = () => {
             </a>
           </div>
         </motion.div>
-      </section>
-
-      {/* ─── SECTION 1: WHAT IT IS ─── */}
-      <section
-        className="py-24 md:py-36"
-        style={{
-          background:
-            "linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 15% 96%) 100%)",
-        }}
-      >
-        <div className="luxury-container">
-          <motion.div
-            {...fadeUp}
-            transition={{ duration: 1 }}
-            className="max-w-2xl mx-auto text-center"
-          >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
-              Treatment Overview
-            </p>
-            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
-              What This Means,{" "}
-              <span className="italic">in Plain Language</span>
-            </h2>
-            <div className="space-y-6 mb-12">
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Immediate implant rehabilitation means replacing a tooth at the
-                same appointment it is removed, when stability can be
-                predictably achieved.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Instead of leaving a space and returning months later to restart
-                the process, treatment can often begin immediately with a
-                carefully designed temporary restoration.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                The objective is simple: preserve biology, restore function, and
-                maintain a natural appearance from day one.
-              </p>
-            </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
-              Modern planning makes the process more controlled than most
-              patients expect.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* ─── SECTION 2: WHY PREFERRED ─── */}
-      <section
-        className="py-24 md:py-36"
-        style={{
-          background:
-            "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 18% 97%) 100%)",
-        }}
-      >
-        <div className="luxury-container">
-          <motion.div
-            {...fadeUp}
-            transition={{ duration: 1 }}
-            className="max-w-2xl mx-auto text-center"
-          >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
-              Patient Perspective
-            </p>
-            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
-              Why Many Patients Prefer{" "}
-              <span className="italic">Immediate Treatment</span>
-            </h2>
-            <div className="space-y-6 mb-12">
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                When performed with a stability-first plan, immediate
-                rehabilitation can make the overall journey feel simpler and
-                more efficient.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                It can reduce the number of separate surgical phases, shorten
-                the total timeline, and help preserve existing bone and gum
-                contours.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Just as importantly, starting with a well-designed provisional
-                restoration often makes the final result easier to refine and
-                less complex later.
-              </p>
-            </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
-              Less interruption. More continuity. Better long-term control.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* ─── SECTION 3: DO YOU QUALIFY ─── */}
-      <section
-        className="py-24 md:py-36"
-        style={{
-          background:
-            "linear-gradient(180deg, hsl(40 15% 96%) 0%, hsl(40 20% 98%) 100%)",
-        }}
-      >
-        <div className="luxury-container">
-          <motion.div
-            {...fadeUp}
-            transition={{ duration: 1 }}
-            className="max-w-2xl mx-auto text-center"
-          >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
-              Patient Candidacy
-            </p>
-            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
-              Do You Likely <span className="italic">Qualify?</span>
-            </h2>
-            <div className="space-y-6 mb-12">
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                In the majority of situations, immediate rehabilitation is
-                possible with proper diagnosis, planning, and surgical
-                execution.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                The key is not where the tooth is located, but whether stable
-                support and healthy tissue conditions can be created and
-                maintained.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                A comprehensive evaluation confirms the safest path, but most
-                patients are surprised to learn how often immediate treatment
-                can be done predictably.
-              </p>
-            </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
-              If stability can be achieved, immediate treatment is usually the
-              preferred strategy.
-            </p>
-          </motion.div>
-        </div>
       </section>
 
       {/* ─── SECTION 4: SAME-DAY OUTCOMES ─── */}
@@ -414,6 +268,144 @@ const ImmediateImplants = () => {
         </div>
       </section>
 
+      {/* ─── SECTION 1: WHAT IT IS ─── */}
+      <section
+        className="py-24 md:py-36"
+        style={{
+          background:
+            "linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 15% 96%) 100%)",
+        }}
+      >
+        <div className="luxury-container">
+          <motion.div
+            {...fadeUp}
+            transition={{ duration: 1 }}
+            className="max-w-2xl mx-auto text-center"
+          >
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+              Treatment Overview
+            </p>
+            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
+              What This Means,{" "}
+              <span className="italic">in Plain Language</span>
+            </h2>
+            <div className="space-y-6 mb-12">
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                Immediate implant rehabilitation means replacing a tooth at the
+                same appointment it is removed, when stability can be
+                predictably achieved.
+              </p>
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                Instead of leaving a space and returning months later to restart
+                the process, treatment can often begin immediately with a
+                carefully designed temporary restoration.
+              </p>
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                The objective is simple: preserve biology, restore function, and
+                maintain a natural appearance from day one.
+              </p>
+            </div>
+            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+              Modern planning makes the process more controlled than most
+              patients expect.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ─── SECTION 2: WHY PREFERRED ─── */}
+      <section
+        className="py-24 md:py-36"
+        style={{
+          background:
+            "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 18% 97%) 100%)",
+        }}
+      >
+        <div className="luxury-container">
+          <motion.div
+            {...fadeUp}
+            transition={{ duration: 1 }}
+            className="max-w-2xl mx-auto text-center"
+          >
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+              Patient Perspective
+            </p>
+            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
+              Why Many Patients Prefer{" "}
+              <span className="italic">Immediate Treatment</span>
+            </h2>
+            <div className="space-y-6 mb-12">
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                When performed with a stability-first plan, immediate
+                rehabilitation can make the overall journey feel simpler and
+                more efficient.
+              </p>
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                It can reduce the number of separate surgical phases, shorten
+                the total timeline, and help preserve existing bone and gum
+                contours.
+              </p>
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                Just as importantly, starting with a well-designed provisional
+                restoration often makes the final result easier to refine and
+                less complex later.
+              </p>
+            </div>
+            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+              Less interruption. More continuity. Better long-term control.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ─── SECTION 3: DO YOU QUALIFY ─── */}
+      <section
+        className="py-24 md:py-36"
+        style={{
+          background:
+            "linear-gradient(180deg, hsl(40 15% 96%) 0%, hsl(40 20% 98%) 100%)",
+        }}
+      >
+        <div className="luxury-container">
+          <motion.div
+            {...fadeUp}
+            transition={{ duration: 1 }}
+            className="max-w-2xl mx-auto text-center"
+          >
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+              Patient Candidacy
+            </p>
+            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
+              Do You Likely <span className="italic">Qualify?</span>
+            </h2>
+            <div className="space-y-6 mb-12">
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                In the majority of situations, immediate rehabilitation is
+                possible with proper diagnosis, planning, and surgical
+                execution.
+              </p>
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                The key is not where the tooth is located, but whether stable
+                support and healthy tissue conditions can be created and
+                maintained.
+              </p>
+              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
+                A comprehensive evaluation confirms the safest path, but most
+                patients are surprised to learn how often immediate treatment
+                can be done predictably.
+              </p>
+            </div>
+            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+              If stability can be achieved, immediate treatment is usually the
+              preferred strategy.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Related reading */}
       <section className="py-14 md:py-20 px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 15% 96%) 0%, hsl(40 18% 97%) 100%)" }}>
         <div className="luxury-container">
@@ -476,12 +468,7 @@ const ImmediateImplants = () => {
             <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-14">
               Every recommendation is diagnosis-driven.
             </p>
-            <Link
-              to="/contact"
-              className="inline-block px-12 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:opacity-90 mb-6"
-            >
-              Request a Private Consultation
-            </Link>
+            <ConsultationLink className="mb-6" />
             <p className="font-body text-[11px] text-charcoal-light/50 font-light tracking-wide">
               Private, structured, and focused on long-term outcomes.
             </p>

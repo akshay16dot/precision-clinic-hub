@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -276,12 +277,7 @@ const StableProtocol = () => {
               </p>
             </div>
             <div className="mt-10">
-              <Link
-                to="/contact"
-                className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[11.5px] tracking-[0.22em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
-              >
-                Request a Consultation
-              </Link>
+              <ConsultationLink />
             </div>
           </motion.div>
         </div>

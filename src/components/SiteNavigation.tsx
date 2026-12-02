@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import BrandLockup from "@/components/BrandLockup";
 
@@ -17,7 +17,7 @@ interface NavItem {
   links?: NavLink[];
 }
 
-const navItems: NavItem[] = [
+const navItems = [
   {
     label: "Implants",
     links: [
@@ -84,97 +84,36 @@ const navItems: NavItem[] = [
     label: "Locations",
     to: "/contact",
   },
+] satisfies NavItem[];
+
+const [implants, aesthetics, maxillofacial, patients] = navItems;
+
+const mobileTreatmentGroups = [
+  { title: "Implants and full-arch treatment", links: implants.links?.filter(({ to }) => to !== "/clinical-cases") ?? [] },
+  { title: "Smile and bite restoration", links: aesthetics.links ?? [] },
+  { title: "Oral and facial prosthetics", links: maxillofacial.links ?? [] },
 ];
 
-const megaMenuSections: { title: string; links: NavLink[] }[] = [
-  {
-    title: "Implants",
-    links: [
-      { to: "/dental-implants-new-jersey", label: "Dental Implants" },
-      { to: "/immediate-implant-rehabilitation", label: "Immediate & Same-Day Implants" },
-      { to: "/front-tooth-implant-new-jersey", label: "Front Tooth Implants" },
-      { to: "/failed-dental-implant-revision", label: "Failed Implants & Revision" },
-      { to: "/prosthodontist-vs-oral-surgeon", label: "Which Specialist Do I Need?" },
-    ],
-  },
-  {
-    title: "Full Arch",
-    links: [
-      { to: "/full-arch-implants-new-jersey", label: "All-on-4 & Full-Arch Implants" },
-      { to: "/all-on-4-cost-new-jersey", label: "All-on-4 Cost in New Jersey" },
-      { to: "/all-on-4-vs-all-on-6", label: "All-on-4 vs All-on-6" },
-    ],
-  },
-  {
-    title: "Aesthetics",
-    links: [
-      { to: "/veneers-aesthetic-reconstruction", label: "Porcelain Veneers" },
-      { to: "/smile-design", label: "Digital Smile Design" },
-      { to: "/front-tooth-implant-new-jersey", label: "Front Tooth Aesthetics" },
-      { to: "/teeth-whitening", label: "Teeth Whitening" },
-    ],
-  },
-  {
-    title: "Reconstruction",
-    links: [
-      { to: "/full-mouth-reconstruction-new-jersey", label: "Full Mouth Reconstruction" },
-      { to: "/tooth-wear-rehabilitation", label: "Worn Teeth & Bite Reconstruction" },
-      { to: "/clinical-cases", label: "Before & After Cases" },
-    ],
-  },
-  {
-    title: "Maxillofacial",
-    links: [
-      { to: "/maxillofacial-rehabilitation", label: "Maxillofacial Prosthodontics" },
-      { to: "/nasal-prosthesis", label: "Nasal Prosthesis" },
-      { to: "/auricular-prosthesis", label: "Auricular (Ear) Prosthesis" },
-      { to: "/orbital-prosthesis", label: "Orbital (Eye) Prosthesis" },
-      { to: "/facial-prosthesis-insurance-coverage", label: "Insurance & Medicare Coverage" },
-    ],
-  },
-  {
-    title: "Patients",
-    links: [
-      { to: "/clinical-assessment", label: "Clinical Self-Assessment" },
-      { to: "/virtual-consultation", label: "Virtual Consultation" },
-      { to: "/traveling-for-care", label: "Travel from NJ, NYC & Philadelphia" },
-      { to: "/patients-traveling-to-hamilton", label: "Hamilton Travel Guide" },
-      { to: "/testimonials", label: "Patient Testimonials" },
-      { to: "/leave-review", label: "Leave a Review" },
-      { to: "/patient-questions", label: "Questions Answered" },
-      { to: "/contact", label: "Locations & Appointments" },
-    ],
-  },
-  {
-    title: "For Dentists",
-    links: [
-      { to: "/professional-education", label: "STABLE Academy" },
-      { to: "/stable-protocol", label: "The STABLE Protocol™" },
-      { to: "/professional-testimonials", label: "Peer Feedback" },
-      { to: "/prosthodontist-vs-oral-surgeon", label: "Referral Guidance" },
-    ],
-  },
-  {
-    title: "About & Contact",
-    links: [
-      { to: "/about", label: "About Dr. Parmar" },
-      { to: "/about", label: "Treatment Philosophy", hash: "#philosophy" },
-      { to: "/contact", label: "Locations" },
-    ],
-  },
+const mobileQuickLinks = [
+  { to: "/clinical-cases/#featured-cases", label: "Before & After" },
+  { to: "/patient-questions", label: "Patient Questions" },
+  { to: "/contact", label: "Locations" },
 ];
+
+const mobileResources = patients.links?.filter(({ to }) => to !== "/patient-questions" && to !== "/contact") ?? [];
 
 const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const dropdownTimeout = useRef<NodeJS.Timeout | null>(null);
   const location = useLocation();
+  const mobileMenu = useRef<HTMLDialogElement>(null);
 
   const navText = dark ? "text-white/85 hover:text-white" : "text-navy/80 hover:text-navy";
   const monogramFilter = dark ? "brightness(0) invert(1)" : "brightness(0) saturate(100%) invert(16%) sepia(18%) saturate(1704%) hue-rotate(178deg) brightness(88%) contrast(91%)";
 
   useEffect(() => {
-    setMenuOpen(false);
+    mobileMenu.current?.close();
     setActiveDropdown(null);
   }, [location.pathname]);
 
@@ -239,7 +178,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
 
           {/* Desktop nav items */}
           <div className="hidden items-center justify-center xl:flex">
-            {navItems.map((item) => (
+            {navItems.map((item: NavItem) => (
               <div
                 key={item.label}
                 className="relative"
@@ -322,92 +261,96 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
 
           {/* Mobile menu toggle */}
           <button
-            onClick={() => setMenuOpen(!menuOpen)}
+            type="button"
+            onClick={() => {
+              mobileMenu.current?.showModal();
+              setMenuOpen(true);
+            }}
             className={`justify-self-end grid h-11 w-11 place-items-center rounded-sm xl:hidden ${navText}`}
             aria-expanded={menuOpen}
             aria-label="Toggle menu"
+            aria-controls="mobile-site-menu"
           >
-            {menuOpen ? <X size={24} strokeWidth={1.2} /> : <Menu size={24} strokeWidth={1.2} />}
+            <Menu size={24} strokeWidth={1.6} />
           </button>
         </div>
       </nav>
 
-      {/* Full overlay mega menu with brighter navy */}
-      <AnimatePresence>
-        {menuOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.35, ease: "easeInOut" }}
-            className="fixed inset-x-0 top-0 z-[60] flex h-[100dvh] flex-col pt-[env(safe-area-inset-top)]"
-            style={{ backgroundColor: "hsl(220 36% 26% / 0.98)" }}
-          >
-            {/* Close button */}
-            <div className="luxury-container flex w-full shrink-0 justify-end pt-3 px-6 md:px-10">
-              <button
-                onClick={() => setMenuOpen(false)}
-                className="p-3 -mr-3 text-primary-foreground/60 hover:text-primary-foreground transition-all duration-300 hover:bg-primary-foreground/8 rounded-sm"
-                aria-label="Close menu"
-              >
-                <X size={24} strokeWidth={1.2} />
-              </button>
-            </div>
+      <dialog
+        ref={mobileMenu}
+        id="mobile-site-menu"
+        aria-labelledby="mobile-menu-heading"
+        onClose={(event) => {
+          event.currentTarget.querySelectorAll<HTMLDetailsElement>("details[open]").forEach((group) => { group.open = false; });
+          setMenuOpen(false);
+        }}
+        className="fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none overflow-hidden bg-navy p-0 text-white"
+      >
+        <div className="flex h-full flex-col pt-[env(safe-area-inset-top)]">
+          <div className="flex shrink-0 items-center justify-between border-b border-white/15 px-5 py-3 sm:px-8">
+            <h2 id="mobile-menu-heading" className="font-display text-2xl">Menu</h2>
+            <button
+              type="button"
+              onClick={() => mobileMenu.current?.close()}
+              className="grid h-11 w-11 place-items-center rounded-sm hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"
+              aria-label="Close menu"
+            >
+              <X size={24} strokeWidth={1.6} />
+            </button>
+          </div>
 
-            {/* Menu content */}
-            <div className="luxury-container w-full min-h-0 flex-1 overflow-y-auto px-6 md:px-10 pt-6 pb-[max(2rem,env(safe-area-inset-bottom))]">
-              <div className="grid grid-cols-1 min-[360px]:grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
-                {megaMenuSections.map((section, si) => (
-                  <motion.div
-                    key={section.title}
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.12 + si * 0.06, duration: 0.5, ease: "easeOut" }}
-                  >
-                    <p className="font-body text-[10px] tracking-[0.25em] uppercase text-primary-foreground/45 mb-7">
-                      {section.title}
-                    </p>
-                    <div className="space-y-4 sm:space-y-5">
-                      {section.links.map((link) =>
-                        link.isAnchor ? (
-                          <button
-                            key={link.label}
-                            onClick={() => handleAnchorClick(link.to.replace("/", ""))}
-                            className="block font-body text-[12px] sm:text-[13px] tracking-[0.02em] text-primary-foreground/75 hover:text-primary-foreground transition-colors duration-300 min-h-[44px] flex items-center"
-                          >
-                            {link.label}
-                          </button>
-                        ) : (
-                          <Link
-                            key={link.label}
-                            to={link.to + (link.hash || "")}
-                            onClick={() => setMenuOpen(false)}
-                            className="block font-body text-[12px] sm:text-[13px] tracking-[0.02em] text-primary-foreground/75 hover:text-primary-foreground transition-colors duration-300 min-h-[44px] flex items-center"
-                          >
-                            {link.label}
-                          </Link>
-                        )
-                      )}
+          <div className="min-h-0 flex-1 overflow-y-auto px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-4 sm:px-8">
+            <nav aria-label="Mobile navigation" className="mx-auto max-w-xl divide-y divide-white/15">
+              <details className="group">
+                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 font-display text-2xl leading-tight [&::-webkit-details-marker]:hidden">
+                  Treatments
+                  <ChevronDown aria-hidden="true" className="h-5 w-5 group-open:rotate-180" />
+                </summary>
+                <div className="space-y-5 pb-5 pl-3">
+                  {mobileTreatmentGroups.map(({ title, links }) => (
+                    <div key={title}>
+                      <h3 className="mb-1 font-body text-sm font-medium text-white">{title}</h3>
+                      {links.map(({ to, label }) => (
+                        <Link key={to} to={to} onClick={() => mobileMenu.current?.close()} className="flex min-h-11 items-center py-2 font-body text-sm text-white/85 underline-offset-4 hover:underline">
+                          {label}
+                        </Link>
+                      ))}
                     </div>
-                  </motion.div>
-                ))}
-              </div>
-
-              {/* Bottom line */}
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.55, duration: 0.4 }}
-                className="mt-24 pt-6 border-t border-primary-foreground/12"
-              >
-                <p className="font-body text-[10px] tracking-[0.15em] uppercase text-primary-foreground/45">
-                  Board-Certified Prosthodontist · New Jersey
-                </p>
-              </motion.div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+                  ))}
+                </div>
+              </details>
+              {mobileQuickLinks.map(({ to, label }) => {
+                const className = "flex min-h-14 items-center py-3 font-display text-2xl leading-tight underline-offset-4 hover:underline";
+                const closeMenu = () => mobileMenu.current?.close();
+                return to.includes("#") ? (
+                  <a key={to} href={to} onClick={closeMenu} className={className}>{label}</a>
+                ) : (
+                  <Link key={to} to={to} onClick={closeMenu} className={className}>{label}</Link>
+                );
+              })}
+              <details className="group">
+                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 font-body text-sm [&::-webkit-details-marker]:hidden">
+                  More patient resources
+                  <ChevronDown aria-hidden="true" className="h-4 w-4 group-open:rotate-180" />
+                </summary>
+                <div className="pb-3 pl-3">
+                  {mobileResources.map(({ to, label }) => (
+                    <Link key={to} to={to} onClick={() => mobileMenu.current?.close()} className="flex min-h-11 items-center py-2 font-body text-sm text-white/85 underline-offset-4 hover:underline">
+                      {label}
+                    </Link>
+                  ))}
+                </div>
+              </details>
+              <Link to="/about" onClick={() => mobileMenu.current?.close()} className="flex min-h-12 items-center font-body text-sm underline-offset-4 hover:underline">
+                About Dr. Parmar
+              </Link>
+              <Link to="/professional-education" onClick={() => mobileMenu.current?.close()} className="flex min-h-12 items-center font-body text-sm underline-offset-4 hover:underline">
+                Professional Education
+              </Link>
+            </nav>
+          </div>
+        </div>
+      </dialog>
     </>
   );
 };

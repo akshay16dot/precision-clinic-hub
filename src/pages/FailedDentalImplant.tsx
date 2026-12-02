@@ -1,3 +1,6 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import caseBefore from "@/assets/case4-before.png";
+import caseAfter from "@/assets/case4-after.png";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import {
   ClinicalPage,
@@ -26,6 +29,16 @@ const FailedDentalImplant = () => {
       titleItalic="Here is what happens next."
       standfirst="Implants fail for reasons that are usually identifiable and often correctable. This page explains what actually goes wrong, what can be saved, and what a revision realistically involves. Written by a board-certified prosthodontist in Hamilton Township, New Jersey."
     >
+      <TreatmentCasePreview
+        title="Rebuilding a failing implant restoration"
+        photos={[
+          { src: caseBefore, alt: "Rebuilding a failing implant restoration before treatment", label: "Before" },
+          { src: caseAfter, alt: "Rebuilding a failing implant restoration after treatment", label: "After" },
+        ]}
+        caption="The existing implant-supported teeth were rebuilt to address fit and stability."
+        to="/clinical-case/failed-implant-rehabilitation"
+      />
+
       <Section eyebrow="Start here">
         <P>
           If you are reading this, something has gone wrong: an implant is loose, painful,

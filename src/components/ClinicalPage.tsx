@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { ReactNode } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -313,12 +314,7 @@ export const PageCTA = ({
         <p className="font-body text-[15px] text-charcoal-light font-light leading-relaxed mb-9">
           {body}
         </p>
-        <Link
-          to="/contact"
-          className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[11.5px] tracking-[0.22em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
-        >
-          Request a Consultation
-        </Link>
+        <ConsultationLink />
         {note && (
           <p className="font-body text-[12px] text-charcoal-light/60 font-light mt-6 leading-relaxed">
             {note}

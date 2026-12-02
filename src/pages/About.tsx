@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageCTA from "@/components/PageCTA";
@@ -75,13 +76,7 @@ const About = () => {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
-                <a
-                  href="/contact"
-                  className="inline-block px-9 py-4 bg-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90"
-                  style={{ color: "hsl(40 20% 98%)" }}
-                >
-                  Schedule a Consultation
-                </a>
+                <ConsultationLink />
                 <a
                   href="/#services"
                   className="inline-block px-9 py-4 border border-divider text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy"

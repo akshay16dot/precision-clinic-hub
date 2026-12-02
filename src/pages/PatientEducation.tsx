@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import ReadingDisclosure from "@/components/ReadingDisclosure";
@@ -364,12 +365,7 @@ const PatientEducation = () => {
               At a consultation, you can ask which treatments may suit you and what to expect.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                to="/contact"
-                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
-              >
-                Schedule Consultation
-              </Link>
+              <ConsultationLink />
             </div>
           </motion.div>
         </div>

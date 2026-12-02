@@ -1,3 +1,7 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import dentureBefore from "@/assets/case5-before.png";
+import dentureAfter from "@/assets/case5-after.png";
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -74,6 +78,18 @@ const DentalImplants = () => {
         paragraphs={[
           "Dental implants can replace one missing tooth or support a full row of teeth. When appropriate, Dr. Akshay Parmar and the Hamilton team coordinate planning, implant placement, and restoration.",
         ]}
+      >
+        <ConsultationLink className="mt-6" />
+      </PageHero>
+
+      <TreatmentCasePreview
+        title="Implants to stabilize a loose denture"
+        photos={[
+          { src: dentureBefore, alt: "Before implant-assisted overdenture rehabilitation", label: "Before" },
+          { src: dentureAfter, alt: "After implant-assisted overdenture rehabilitation", label: "After" },
+        ]}
+        caption="Dental implants helped secure a removable denture."
+        to="/clinical-case/implant-overdenture"
       />
 
       <OneRoofCare compact />

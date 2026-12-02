@@ -1,5 +1,5 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
 
 const steps = [
   {
@@ -74,12 +74,7 @@ const HowItWorks = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center mt-14 md:mt-16"
         >
-          <Link
-            to="/contact"
-            className="cta-tactile inline-block px-12 py-[18px] bg-navy text-primary-foreground font-body text-[12px] tracking-[0.25em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
-          >
-            Book a Consultation
-          </Link>
+          <ConsultationLink />
         </motion.div>
       </div>
     </section>

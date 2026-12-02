@@ -1,3 +1,4 @@
+import ConsultationLink from "@/components/ConsultationLink";
 import { useMemo } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -179,7 +180,7 @@ const TravelingPatients = () => {
             <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-[1.85] mb-8">A virtual consultation can clarify whether the concern belongs in this practice and what records would make the in-person visit more useful. Patients ready for examination may request a comprehensive consultation directly.</p>
             <div className="flex flex-col sm:flex-row gap-3">
               <Link to="/virtual-consultation" className="cta-tactile px-7 py-4 bg-navy text-white font-body text-[10px] tracking-[0.2em] uppercase text-center">Virtual Consultation</Link>
-              <Link to="/contact" className="cta-tactile px-7 py-4 border border-navy/25 text-navy font-body text-[10px] tracking-[0.2em] uppercase text-center">Request a Visit</Link>
+              <ConsultationLink />
             </div>
           </motion.div>
         </div>

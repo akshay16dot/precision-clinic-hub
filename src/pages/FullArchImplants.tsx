@@ -1,3 +1,7 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import smileBefore from "@/assets/all-on-four-smile-before.webp";
+import smileAfter from "@/assets/all-on-four-smile-after.webp";
+import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -81,16 +85,27 @@ const FullArchImplants = () => {
           "Dr. Akshay Parmar coordinates care with the treating team in Hamilton, from planning through follow-up. Some patients can receive temporary teeth on the day of surgery.",
         ]}
       >
-        <Link to="/contact" className="mt-6 inline-block rounded-sm bg-navy px-6 py-3 font-body text-sm font-medium text-primary-foreground">
-          Choose an office
-        </Link>
-        <figure className="mx-auto mt-9 max-w-3xl overflow-hidden rounded-sm border border-divider">
+        <ConsultationLink className="mt-6" />
+      </PageHero>
+
+      <TreatmentCasePreview
+        title="From dentures to fixed All-on-4 teeth"
+        photos={[
+          { src: smileBefore, alt: "Smile with the original dentures", label: "Before" },
+          { src: smileAfter, alt: "Smile with the final All-on-4 teeth", label: "After" },
+        ]}
+        caption="An existing denture was replaced with fixed implant-supported teeth."
+        to="/clinical-cases#all-on-4-from-dentures"
+      />
+
+      <div className="px-5 sm:px-6">
+        <figure className="mx-auto mb-8 max-w-3xl overflow-hidden rounded-sm border border-divider">
           <img src={fullArchFeature} alt="Front view of an All-on-X implant bridge on a reflective surface" width="1440" height="960" className="aspect-[2/1] w-full bg-black object-cover object-top" />
           <figcaption className="bg-background px-4 py-3 text-sm text-navy">
             <a href="/clinical-cases/#featured-cases" className="underline underline-offset-4">See full-arch treatment cases</a>
           </figcaption>
         </figure>
-      </PageHero>
+      </div>
 
       <OneRoofCare compact />
 
@@ -456,12 +471,7 @@ const FullArchImplants = () => {
             <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-12">
               Every recommendation is diagnosis-driven.
             </p>
-            <a
-              href="/contact"
-              className="inline-block font-body text-xs tracking-[0.3em] uppercase border border-navy/30 text-navy px-10 py-4 hover:bg-navy hover:text-warm-white transition-all duration-500"
-            >
-              Request a Private Consultation
-            </a>
+            <ConsultationLink />
           </motion.div>
         </div>
       </section>

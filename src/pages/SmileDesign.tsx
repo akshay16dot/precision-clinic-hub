@@ -37,27 +37,6 @@ const SmileDesign = () => {
       titleItalic="Then decide."
       standfirst="Smile design is a planning method, not a treatment. It establishes what the finished result should look like, tests it in your own mouth, and only then determines what treatment is actually needed to get there. Frequently that turns out to be less than expected."
     >
-      <Section eyebrow="What it actually is">
-        <P>
-          The term gets used loosely, so it is worth being precise. Digital smile design
-          is a planning process in which the proposed result is designed against your face
-          before any decision is made about how to achieve it.
-        </P>
-        <P>
-          It inverts the usual order. Conventionally a treatment is chosen first, veneers
-          or crowns or orthodontics, and the result is whatever that treatment produces.
-          Here the result is defined first, and the treatment is chosen as the means to
-          reach a target that has already been agreed.
-        </P>
-        <Note label="Why the face, not the teeth">
-          Teeth are judged in the context of a face, not on their own. The midline of your
-          teeth should relate to the midline of your face. How much tooth shows depends on
-          your lip length and how your lip moves when you speak. A set of teeth that is
-          beautiful in isolation and wrong for the face reads as obviously artificial, and
-          that mismatch is the single most common reason cosmetic work looks fake.
-        </Note>
-      </Section>
-
       {/* Process imagery */}
       <section className="py-14 md:py-20" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96.5%) 100%)" }}>
         <div className="luxury-container px-6 md:px-8">
@@ -79,6 +58,27 @@ const SmileDesign = () => {
           </motion.div>
         </div>
       </section>
+
+      <Section eyebrow="What it actually is">
+        <P>
+          The term gets used loosely, so it is worth being precise. Digital smile design
+          is a planning process in which the proposed result is designed against your face
+          before any decision is made about how to achieve it.
+        </P>
+        <P>
+          It inverts the usual order. Conventionally a treatment is chosen first, veneers
+          or crowns or orthodontics, and the result is whatever that treatment produces.
+          Here the result is defined first, and the treatment is chosen as the means to
+          reach a target that has already been agreed.
+        </P>
+        <Note label="Why the face, not the teeth">
+          Teeth are judged in the context of a face, not on their own. The midline of your
+          teeth should relate to the midline of your face. How much tooth shows depends on
+          your lip length and how your lip moves when you speak. A set of teeth that is
+          beautiful in isolation and wrong for the face reads as obviously artificial, and
+          that mismatch is the single most common reason cosmetic work looks fake.
+        </Note>
+      </Section>
 
       <Section heading="The stage that makes it" headingItalic="real">
         <P>

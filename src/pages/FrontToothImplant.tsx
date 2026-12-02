@@ -1,3 +1,6 @@
+import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import caseBefore from "@/assets/case8-before.png";
+import caseAfter from "@/assets/case8-after.png";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import {
   ClinicalPage,
@@ -26,6 +29,16 @@ const FrontToothImplant = () => {
       titleItalic="in implant dentistry"
       standfirst="A molar implant has to work. A front tooth implant has to work and be invisible, in the one part of the mouth everyone sees, where a millimetre of gum in the wrong place is the difference between a result nobody notices and one nobody stops noticing."
     >
+      <TreatmentCasePreview
+        title="Restoring a front tooth and its gumline"
+        photos={[
+          { src: caseBefore, alt: "Restoring a front tooth and its gumline before treatment", label: "Before" },
+          { src: caseAfter, alt: "Restoring a front tooth and its gumline after treatment", label: "After" },
+        ]}
+        caption="Treatment addressed the appearance of an implant restoration and surrounding gum tissue."
+        to="/clinical-case/anterior-implant-aesthetics"
+      />
+
       <Section eyebrow="Why this is different">
         <P>
           Most implant content treats all implants as the same procedure in different
