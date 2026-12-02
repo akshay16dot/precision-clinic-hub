@@ -37,7 +37,7 @@ const BrandLockup = ({
 
       <span
         className={`flex min-w-0 flex-col ${
-          isFooter ? "items-center" : "translate-y-0.5 items-center text-center sm:translate-y-1"
+          isFooter ? "items-center" : "items-center text-center"
         }`}
       >
         <img
@@ -47,7 +47,7 @@ const BrandLockup = ({
           width="917"
           height="440"
           className={`object-contain object-center ${
-            isFooter ? "h-10 w-40 md:h-12 md:w-52" : "h-[3.65rem] w-auto sm:h-[4.15rem]"
+            isFooter ? "h-10 w-40 md:h-12 md:w-52" : "h-9 w-auto max-w-full sm:h-10"
           }`}
           style={{
             filter: inverted
@@ -70,8 +70,8 @@ const BrandLockup = ({
               inverted ? "text-primary-foreground/85" : "text-navy"
             }`}
           >
-            <span className="block whitespace-nowrap">Prosthodontics <span aria-hidden="true">·</span> Implants</span>
-            <span className="block whitespace-nowrap">Aesthetic Reconstruction</span>
+            <span className="block">Prosthodontics <span aria-hidden="true">·</span> Implants</span>
+            <span className="block">Aesthetic Reconstruction</span>
           </span>
         )}
         <span className={`mt-1 font-body text-[9px] tracking-[0.12em] ${inverted ? "text-primary-foreground/80" : "text-navy"}`}>Dr. Akshay Parmar</span>

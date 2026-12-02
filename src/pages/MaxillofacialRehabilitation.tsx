@@ -58,7 +58,7 @@ const MaxillofacialRehabilitation = () => {
 
   return (
     <main className="bg-background">
-      <SiteNavigation />
+      <SiteNavigation dark />
 
       {/* ═══════ CINEMATIC HERO ═══════ */}
       <section
@@ -125,7 +125,7 @@ const MaxillofacialRehabilitation = () => {
         />
 
         {/* Content */}
-        <div className="relative z-10 hero-min-h flex flex-col justify-end px-6 md:px-12 lg:px-24 pt-36 pb-16 md:pb-24">
+        <div className="relative z-10 hero-min-h flex flex-col justify-end px-6 md:px-12 lg:px-24 pt-12 pb-16 md:pb-24">
           <div className="max-w-3xl">
             <motion.p
               initial={{ opacity: 0, y: 20 }}

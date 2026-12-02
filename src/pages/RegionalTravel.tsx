@@ -12,7 +12,7 @@ export default function RegionalTravel() {
   return (
     <main className="bg-background">
       <SiteNavigation />
-      <section className="px-6 pt-36 pb-16 md:pt-44 md:pb-24">
+      <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24">
         <div className="luxury-container max-w-5xl">
           <p className="font-body text-xs uppercase tracking-[0.22em] text-charcoal-light mb-5">New Jersey · New York City · Pennsylvania · Maryland</p>
           <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Prosthodontic care in New Jersey.<br /><span className="italic">Plan your visit from across the region.</span></h1>

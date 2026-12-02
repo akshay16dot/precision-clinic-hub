@@ -12,7 +12,7 @@ const ClinicalPortfolioCard = ({ clinicalCase }: { clinicalCase: ClinicalPortfol
   return (
     <article
       id={clinicalCase.id}
-      className="group scroll-mt-28 overflow-hidden border border-navy/10 bg-background shadow-[0_20px_55px_-42px_rgba(25,39,67,0.55)]"
+      className="group scroll-mt-2 overflow-hidden border border-navy/10 bg-background shadow-[0_20px_55px_-42px_rgba(25,39,67,0.55)]"
     >
       <figure>
         <div

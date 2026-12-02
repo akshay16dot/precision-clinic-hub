@@ -24,11 +24,11 @@ const ImmediateImplants = () => {
 
   return (
     <main className="bg-background">
-      <SiteNavigation />
+      <SiteNavigation dark />
 
       {/* ─── HERO ─── */}
       <section
-        className="relative hero-min-h hero-navy-fallback flex items-center justify-center px-6 md:px-8 pt-28 md:pt-40"
+        className="relative hero-min-h hero-navy-fallback flex items-center justify-center px-6 md:px-8 py-12 md:py-20"
         style={{
           background:
             "linear-gradient(180deg, hsl(30 8% 8%) 0%, hsl(28 6% 12%) 40%, hsl(30 8% 10%) 100%)",

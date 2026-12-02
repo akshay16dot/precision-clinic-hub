@@ -7,7 +7,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
  const location = practiceLocations.find(item => item.slug === slug)!;
  usePageSEO({ title: `Dr. Akshay Parmar | Prosthodontist in ${location.city}, NJ`, description: `See Dr. Akshay Parmar, board-certified prosthodontist, at ${location.practice} in ${location.city}, NJ. ${location.days}, by appointment only. Call ${location.phone}.` });
  return <main className="bg-background"><SiteNavigation />
-  <section className="px-6 pt-32 pb-16 md:pt-40 md:pb-24"><div className="luxury-container max-w-5xl">
+  <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24"><div className="luxury-container max-w-5xl">
    <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">View both locations</Link>
    <p className="font-body text-xs uppercase tracking-[0.24em] text-charcoal-light mt-8 mb-5">Board-certified prosthodontist · {location.city}, NJ</p>
    <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Dr. Akshay Parmar<br /><span className="italic">in {location.city}.</span></h1>

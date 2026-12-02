@@ -11,7 +11,7 @@ interface PageHeroProps {
 
 const PageHero = ({ subtitle, title, titleItalic, paragraphs, children }: PageHeroProps) => {
   return (
-    <section className="relative overflow-hidden pt-28 pb-10 md:pt-40 md:pb-16 px-6 md:px-8 bg-background">
+    <section className="relative overflow-hidden pt-10 pb-10 md:pt-20 md:pb-16 px-6 md:px-8 bg-background">
       <img
         src="/ap-implant-mark.svg?v=13"
         alt=""

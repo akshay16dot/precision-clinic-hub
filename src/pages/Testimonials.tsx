@@ -52,10 +52,10 @@ const Testimonials = () => {
 
   return (
     <main className="bg-background">
-      <SiteNavigation />
+      <SiteNavigation dark />
 
       {/* Hero */}
-      <section className="pt-36 md:pt-44 pb-16 md:pb-20 px-6 md:px-8 bg-navy">
+      <section className="pt-12 md:pt-20 pb-16 md:pb-20 px-6 md:px-8 bg-navy">
         <div className="luxury-container max-w-3xl text-center">
           <motion.p
             initial={{ opacity: 0 }}

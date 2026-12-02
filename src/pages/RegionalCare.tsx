@@ -98,7 +98,7 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
 
   return (
     <main className="bg-background">
-      <SiteNavigation />
+      <SiteNavigation dark />
       <JsonLd id={`region-${region}`} data={structuredData} />
 
       <section className="relative min-h-[620px] md:min-h-[700px] flex items-end overflow-hidden bg-navy">

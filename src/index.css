@@ -91,6 +91,10 @@
     @apply border-border;
   }
 
+  html {
+    scroll-padding-top: calc(7rem + env(safe-area-inset-top));
+  }
+
   body {
     @apply bg-background text-foreground antialiased;
     font-family: 'Inter', sans-serif;

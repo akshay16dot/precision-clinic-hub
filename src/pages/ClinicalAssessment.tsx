@@ -332,7 +332,7 @@ const ClinicalAssessment = () => {
               transition={{ duration: 0.5 }}
               className="hero-min-h flex items-center justify-center px-6"
             >
-              <div className="max-w-2xl text-center pt-40 pb-16">
+              <div className="max-w-2xl text-center pt-12 pb-16">
                 <p className="font-body text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-6">
                   Guided Educational Tool
                 </p>

@@ -164,22 +164,14 @@ const megaMenuSections: { title: string; links: NavLink[] }[] = [
   },
 ];
 
-const SiteNavigation = () => {
+const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const dropdownTimeout = useRef<NodeJS.Timeout | null>(null);
   const location = useLocation();
 
-  // Only use transparent/white-text mode on homepage
-  const isHomepage = location.pathname === "/";
-  const showSolid = true; // light hero: nav always in solid/light mode
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  const navText = dark ? "text-white/85 hover:text-white" : "text-navy/80 hover:text-navy";
+  const monogramFilter = dark ? "brightness(0) invert(1)" : "brightness(0) saturate(100%) invert(16%) sepia(18%) saturate(1704%) hue-rotate(178deg) brightness(88%) contrast(91%)";
 
   useEffect(() => {
     setMenuOpen(false);
@@ -218,18 +210,13 @@ const SiteNavigation = () => {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 ease-out backdrop-blur-3xl sm:backdrop-blur-3xl backdrop-saturate-[1.8] ${
-          showSolid
-            ? "bg-background/55 border-b border-border/20 shadow-[0_1px_12px_-4px_rgba(0,0,0,0.08),inset_0_1px_0_0_rgba(255,255,255,0.4)]"
-            : "bg-[hsl(220_30%_8%/0.45)] sm:bg-[hsl(220_30%_8%/0.3)] border-b border-primary-foreground/10 sm:border-primary-foreground/8 shadow-[0_1px_10px_-4px_rgba(0,0,0,0.2),inset_0_1px_0_0_rgba(255,255,255,0.08)] sm:shadow-[0_1px_10px_-4px_rgba(0,0,0,0.15),inset_0_1px_0_0_rgba(255,255,255,0.06)]"
-        }`}
+        aria-label="Main navigation"
+        className={`sticky top-0 z-50 border-b pt-[env(safe-area-inset-top)] ${dark ? "border-white/15 bg-navy text-white" : "border-divider bg-background text-navy"}`}
       >
-        <div className="luxury-container relative grid min-h-[78px] grid-cols-[44px_1fr_44px] items-center px-5 py-2.5 sm:min-h-[86px] sm:grid-cols-[48px_1fr_48px] sm:px-6 md:px-10 lg:grid-cols-[180px_1fr_48px] lg:gap-3 lg:px-6 xl:grid-cols-[210px_1fr_52px] xl:px-10">
-          {/* On mobile the AP mark signs the left edge while PARMAR owns the
-              visual center. They remain distinct instead of competing. */}
+        <div className="luxury-container relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[168px_minmax(0,1fr)_44px] xl:gap-4 xl:px-10">
           <Link
             to="/"
-            className="flex justify-start transition-opacity duration-300 hover:opacity-80 lg:hidden"
+            className="flex justify-start transition-opacity duration-300 hover:opacity-80 xl:hidden"
             aria-label="AP implant monogram, home"
           >
             <img
@@ -239,19 +226,19 @@ const SiteNavigation = () => {
               width="508"
               height="501"
               className="h-9 w-9 object-contain sm:h-10 sm:w-10"
-              style={{ filter: "brightness(0) saturate(100%) invert(16%) sepia(18%) saturate(1704%) hue-rotate(178deg) brightness(88%) contrast(91%)" }}
+              style={{ filter: monogramFilter }}
             />
           </Link>
 
           <Link
             to="/"
-            className="flex justify-center transition-opacity duration-300 hover:opacity-80 lg:justify-start"
+            className="flex min-w-0 justify-center transition-opacity duration-300 hover:opacity-80 xl:justify-start"
           >
-            <BrandLockup inverted={!showSolid} />
+            <BrandLockup inverted={dark} />
           </Link>
 
           {/* Desktop nav items */}
-          <div className="hidden items-center justify-center lg:flex">
+          <div className="hidden items-center justify-center xl:flex">
             {navItems.map((item) => (
               <div
                 key={item.label}
@@ -262,21 +249,19 @@ const SiteNavigation = () => {
                 {item.to && !item.links ? (
                   <Link
                     to={item.to}
-                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-[9px] xl:text-[10.5px] tracking-[0.18em] uppercase transition-colors duration-300 ${
-                      showSolid
-                        ? "text-muted-foreground hover:text-navy"
-                        : "text-primary-foreground/50 hover:text-primary-foreground"
-                    }`}
+                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-[9px] xl:text-[10.5px] tracking-[0.18em] uppercase transition-colors duration-300 ${navText}`}
                   >
                     {item.label}
                   </Link>
                 ) : (
                   <button
-                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-[9px] xl:text-[10.5px] tracking-[0.18em] uppercase transition-colors duration-300 ${
-                      showSolid
-                        ? "text-muted-foreground hover:text-navy"
-                        : "text-primary-foreground/50 hover:text-primary-foreground"
-                    }`}
+                    type="button"
+                    aria-expanded={activeDropdown === item.label}
+                    onClick={() => handleDropdownEnter(item.label)}
+                    onKeyDown={(event) => {
+                      if (event.key === "Escape") setActiveDropdown(null);
+                    }}
+                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-[9px] xl:text-[10.5px] tracking-[0.18em] uppercase transition-colors duration-300 ${navText}`}
                   >
                     {item.label}
                   </button>
@@ -290,7 +275,7 @@ const SiteNavigation = () => {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 4 }}
                       transition={{ duration: 0.2 }}
-                      className="absolute top-full left-0 mt-1 min-w-[260px] bg-background border border-border/60 rounded-sm shadow-[0_8px_30px_-8px_rgba(0,0,0,0.12)] z-[70] py-4 px-1"
+                      className={`absolute top-full mt-1 w-[260px] max-h-[calc(100dvh-6rem)] overflow-y-auto bg-background border border-border/60 rounded-sm shadow-lg z-[70] py-4 px-1 ${item.label === "About" ? "right-0" : "left-0"}`}
                     >
                       {item.links.map((link) =>
                         link.isAnchor ? (
@@ -321,7 +306,7 @@ const SiteNavigation = () => {
           {/* Desktop signature mark, deliberately separated from the wordmark. */}
           <Link
             to="/"
-            className="hidden justify-end transition-opacity duration-300 hover:opacity-80 lg:flex"
+            className="hidden justify-end transition-opacity duration-300 hover:opacity-80 xl:flex"
             aria-label="AP implant monogram, home"
           >
             <img
@@ -331,18 +316,15 @@ const SiteNavigation = () => {
               width="508"
               height="501"
               className="h-10 w-10 object-contain xl:h-11 xl:w-11"
-              style={{ filter: "brightness(0) saturate(100%) invert(16%) sepia(18%) saturate(1704%) hue-rotate(178deg) brightness(88%) contrast(91%)" }}
+              style={{ filter: monogramFilter }}
             />
           </Link>
 
           {/* Mobile menu toggle */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className={`justify-self-end lg:hidden p-3 -mr-3 rounded-sm transition-all duration-300 ${
-              showSolid
-                ? "text-muted-foreground hover:text-navy hover:bg-muted/50"
-                : "text-primary-foreground/70 hover:text-primary-foreground hover:bg-primary-foreground/5"
-            }`}
+            className={`justify-self-end grid h-11 w-11 place-items-center rounded-sm xl:hidden ${navText}`}
+            aria-expanded={menuOpen}
             aria-label="Toggle menu"
           >
             {menuOpen ? <X size={24} strokeWidth={1.2} /> : <Menu size={24} strokeWidth={1.2} />}
@@ -358,11 +340,11 @@ const SiteNavigation = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.35, ease: "easeInOut" }}
-            className="fixed inset-0 z-[60]"
+            className="fixed inset-x-0 top-0 z-[60] flex h-[100dvh] flex-col pt-[env(safe-area-inset-top)]"
             style={{ backgroundColor: "hsl(220 36% 26% / 0.98)" }}
           >
             {/* Close button */}
-            <div className="luxury-container flex justify-end pt-5 px-6 md:px-10">
+            <div className="luxury-container flex w-full shrink-0 justify-end pt-3 px-6 md:px-10">
               <button
                 onClick={() => setMenuOpen(false)}
                 className="p-3 -mr-3 text-primary-foreground/60 hover:text-primary-foreground transition-all duration-300 hover:bg-primary-foreground/8 rounded-sm"
@@ -373,8 +355,8 @@ const SiteNavigation = () => {
             </div>
 
             {/* Menu content */}
-            <div className="luxury-container px-6 md:px-10 pt-10 md:pt-16 pb-12 overflow-y-auto max-h-[calc(100vh-70px)]">
-              <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-10 sm:gap-12 md:gap-16 lg:gap-20">
+            <div className="luxury-container w-full min-h-0 flex-1 overflow-y-auto px-6 md:px-10 pt-6 pb-[max(2rem,env(safe-area-inset-bottom))]">
+              <div className="grid grid-cols-1 min-[360px]:grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
                 {megaMenuSections.map((section, si) => (
                   <motion.div
                     key={section.title}

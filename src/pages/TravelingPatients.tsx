@@ -99,7 +99,7 @@ const TravelingPatients = () => {
 
   return (
     <main className="bg-background">
-      <SiteNavigation />
+      <SiteNavigation dark />
       <JsonLd id="traveling-patients" data={structuredData} />
 
       <section className="relative min-h-[650px] md:min-h-[760px] flex items-end overflow-hidden bg-navy">

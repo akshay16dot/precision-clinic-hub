@@ -71,7 +71,7 @@ const cases: ClinicalCase[] = [
 ];
 
 const FeaturedClinicalCases = () => (
-  <section id="featured-cases" aria-labelledby="featured-cases-heading" className="scroll-mt-36 bg-background px-6 py-14 md:py-20">
+  <section id="featured-cases" aria-labelledby="featured-cases-heading" className="scroll-mt-2 bg-background px-6 py-14 md:py-20">
     <div className="mx-auto max-w-5xl">
       <h2 id="featured-cases-heading" className="font-display text-3xl text-navy md:text-4xl">Featured treatment cases</h2>
       <p className="mt-3 max-w-2xl text-base leading-relaxed text-charcoal-light">
@@ -79,7 +79,7 @@ const FeaturedClinicalCases = () => (
       </p>
       <div className="mt-7 divide-y divide-divider border-y border-divider">
         {cases.map((clinicalCase) => (
-          <details key={clinicalCase.id} id={clinicalCase.id} className="scroll-mt-28">
+          <details key={clinicalCase.id} id={clinicalCase.id} className="scroll-mt-2">
             <summary className="cursor-pointer px-2 py-5 font-display text-xl text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-navy md:text-2xl">
               {clinicalCase.title}
             </summary>

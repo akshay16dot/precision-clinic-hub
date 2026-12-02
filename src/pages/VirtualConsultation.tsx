@@ -226,7 +226,7 @@ const VirtualConsultation = () => {
       <SiteNavigation />
 
       {/* Hero */}
-      <section className="pt-36 pb-16 md:pt-44 md:pb-24 px-6 md:px-8 bg-background">
+      <section className="pt-10 pb-16 md:pt-16 md:pb-24 px-6 md:px-8 bg-background">
         <div className="luxury-container text-center">
           <motion.p
             initial={{ opacity: 0, y: 20 }}

@@ -183,10 +183,10 @@ const ClinicalCases = () => {
   return (
     <main className="bg-background">
       <JsonLd id="clinical-portfolio" data={portfolioStructuredData} />
-      <SiteNavigation />
+      <SiteNavigation dark />
 
       {/* SECTION 1: HERO */}
-      <section className="relative hero-min-h hero-navy-fallback flex items-center justify-center overflow-hidden pt-36 pb-12">
+      <section className="relative hero-min-h hero-navy-fallback flex items-center justify-center overflow-hidden py-12">
         <div className="absolute inset-0">
           <img
             src={case1After}

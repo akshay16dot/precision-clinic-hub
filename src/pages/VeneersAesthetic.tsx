@@ -61,8 +61,8 @@ const CompareSlider = ({ before, after, label }: { before: string; after: string
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5 3L2 8l3 5M11 3l3 5-3 5" stroke="hsl(215 35% 20%)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </div>
         {/* Labels */}
-        <span className="absolute top-4 left-4 font-body text-[10px] tracking-[0.3em] uppercase text-white/70">Before</span>
-        <span className="absolute top-4 right-4 font-body text-[10px] tracking-[0.3em] uppercase text-white/70">After</span>
+        <span className="absolute top-4 left-4 bg-navy/90 px-2 py-1 font-body text-[10px] tracking-[0.2em] uppercase text-white">Before</span>
+        <span className="absolute top-4 right-4 bg-navy/90 px-2 py-1 font-body text-[10px] tracking-[0.2em] uppercase text-white">After</span>
       </div>
       <p className="font-body text-xs text-charcoal-light font-light mt-4 tracking-wide">{label}</p>
     </div>
@@ -89,7 +89,7 @@ const VeneersAesthetic = () => {
       <SiteNavigation />
 
       {/* ═══════ HERO ═══════ */}
-      <section className="relative pt-36 lg:pt-0 hero-min-h overflow-hidden">
+      <section className="relative hero-min-h overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 hero-min-h">
           {/* Left: Compare slider */}
           <div className="relative lg:col-span-5 min-h-[50vh] lg:min-h-full flex items-center justify-center p-8 lg:p-12">
@@ -104,7 +104,7 @@ const VeneersAesthetic = () => {
           </div>
 
           {/* Right: Text */}
-          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-14 lg:pt-36 lg:pb-10">
+          <div className="lg:col-span-7 flex items-center px-8 md:px-12 lg:px-20 xl:px-28 py-14 lg:py-12">
             <motion.div
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}

@@ -236,7 +236,7 @@ const EducationBlock = ({
   return (
     <section
       id={section.id}
-      className="py-9 md:py-14 px-6 md:px-8 scroll-mt-36"
+      className="py-9 md:py-14 px-6 md:px-8 scroll-mt-2"
       style={
         isAlt
           ? {
@@ -299,7 +299,7 @@ const PatientEducation = () => {
       <SiteNavigation />
 
       {/* Hero */}
-      <section className="pt-28 pb-9 md:pt-40 md:pb-12 px-6 md:px-8">
+      <section className="pt-10 pb-9 md:pt-16 md:pb-12 px-6 md:px-8">
         <div className="luxury-container max-w-3xl text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -349,7 +349,7 @@ const PatientEducation = () => {
 
       {/* Soft CTA */}
       <section
-        className="py-9 md:py-14 px-6 md:px-8 scroll-mt-24"
+        className="py-9 md:py-14 px-6 md:px-8 scroll-mt-2"
         style={{
           background:
             "linear-gradient(180deg, hsl(40 10% 95%) 0%, hsl(40 12% 93%) 100%)",

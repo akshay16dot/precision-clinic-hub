@@ -317,7 +317,9 @@ export function usePageSEO({
   noindex = false,
 }: PageSEO) {
   useEffect(() => {
-    window.scrollTo(0, 0);
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
 
     const routePath = normalizePath(path ?? window.location.pathname);
     const entry = PAGE_SEO[routePath];

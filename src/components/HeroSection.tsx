@@ -7,7 +7,7 @@ const HeroSection = () => {
   return (
     <section className="relative bg-background overflow-hidden">
       {/* ── Mobile: warm portrait band that melts into the page ── */}
-      <div className="lg:hidden relative w-full h-[36vh] min-h-[260px] mt-[120px] sm:mt-[130px]">
+      <div className="lg:hidden relative w-full h-[36vh] min-h-[260px]">
         <img
           src={heroPortrait}
           alt="Dr. Akshay Parmar, board-certified prosthodontist in Hamilton Township, NJ"
@@ -24,7 +24,7 @@ const HeroSection = () => {
 
       <div className="lg:grid lg:grid-cols-[54%_46%] lg:min-h-screen">
         {/* ── Copy ── */}
-        <div className="flex flex-col justify-center px-6 sm:px-10 lg:pl-16 xl:pl-24 lg:pr-10 pt-8 pb-16 sm:pb-20 lg:pt-40 lg:pb-24 text-center lg:text-left">
+        <div className="flex flex-col justify-center px-6 sm:px-10 lg:pl-16 xl:pl-24 lg:pr-10 pt-8 pb-16 sm:pb-20 lg:pt-20 lg:pb-24 text-center lg:text-left">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}

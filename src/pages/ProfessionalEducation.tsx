@@ -83,10 +83,10 @@ const ProfessionalEducation = () => {
 
   return (
     <main className="bg-background">
-      <SiteNavigation />
+      <SiteNavigation dark />
 
       {/* ═══════ SECTION 1: HERO ═══════ */}
-      <section className="relative hero-min-h pt-40 pb-16 hero-navy-fallback flex items-center justify-center overflow-hidden">
+      <section className="relative hero-min-h pt-14 pb-16 hero-navy-fallback flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
             src={eduLiveSurgery}
