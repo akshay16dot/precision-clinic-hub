@@ -186,7 +186,7 @@ const ClinicalCases = () => {
       <SiteNavigation dark />
 
       {/* SECTION 1: HERO */}
-      <section className="relative hero-min-h hero-navy-fallback flex items-center justify-center overflow-hidden py-12">
+      <section className="relative hero-navy-fallback flex items-center justify-center overflow-hidden py-9 md:hero-min-h md:py-12">
         <div className="absolute inset-0">
           <img
             src={case1After}

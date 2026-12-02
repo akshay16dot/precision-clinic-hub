@@ -71,30 +71,39 @@ const cases: ClinicalCase[] = [
 ];
 
 const FeaturedClinicalCases = () => (
-  <section id="featured-cases" aria-labelledby="featured-cases-heading" className="scroll-mt-2 bg-background px-6 py-14 md:py-20">
+  <section id="featured-cases" aria-labelledby="featured-cases-heading" className="scroll-mt-2 bg-background px-4 py-9 sm:px-6 md:py-16">
     <div className="mx-auto max-w-5xl">
       <h2 id="featured-cases-heading" className="font-display text-3xl text-navy md:text-4xl">Featured treatment cases</h2>
-      <p className="mt-3 max-w-2xl text-base leading-relaxed text-charcoal-light">
-        Open a case to see clinical photos and what treatment involved. Individual results vary.
-      </p>
-      <div className="mt-7 divide-y divide-divider border-y border-divider">
+      <p className="mt-2 text-sm text-charcoal-light">Individual treatment results vary.</p>
+      <div className="mt-6 divide-y divide-divider border-y border-divider">
         {cases.map((clinicalCase) => (
-          <details key={clinicalCase.id} id={clinicalCase.id} className="scroll-mt-2">
-            <summary className="cursor-pointer px-2 py-5 font-display text-xl text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-navy md:text-2xl">
+          <article
+            key={clinicalCase.id}
+            id={clinicalCase.id}
+            aria-labelledby={`${clinicalCase.id}-heading`}
+            className="scroll-mt-2 py-6 md:py-9"
+          >
+            <h3 id={`${clinicalCase.id}-heading`} className="mb-4 font-display text-2xl leading-tight text-navy md:text-3xl">
               {clinicalCase.title}
-            </summary>
-            <div className="px-2 pb-7">
-              <p className="mb-5 max-w-2xl text-base leading-relaxed text-charcoal-light">{clinicalCase.summary}</p>
-              <div className="grid gap-4 sm:grid-cols-2">
-                {clinicalCase.photos.map(({ src, caption }) => (
-                  <figure key={src} className="overflow-hidden border border-divider">
-                    <img src={src} alt={caption} loading="lazy" decoding="async" className="aspect-[3/2] w-full bg-navy object-contain" />
-                    <figcaption className="px-4 py-3 text-sm text-navy">{caption}</figcaption>
-                  </figure>
-                ))}
-              </div>
+            </h3>
+
+            <div className={`grid items-start gap-3 md:gap-5 ${clinicalCase.video ? "max-w-3xl sm:grid-cols-2" : "grid-cols-2"}`}>
+              {clinicalCase.photos.map(({ src, caption }) => (
+                <figure key={src} className="min-w-0 overflow-hidden border border-divider">
+                  <img
+                    src={src}
+                    alt={caption}
+                    loading="lazy"
+                    decoding="async"
+                    className="aspect-[3/2] w-full bg-navy object-contain"
+                  />
+                  <figcaption className="px-2.5 py-2.5 text-xs leading-snug text-navy sm:px-4 sm:text-sm">
+                    {caption}
+                  </figcaption>
+                </figure>
+              ))}
               {clinicalCase.video && (
-                <figure className="mt-6 max-w-xs">
+                <figure className="w-full max-w-xs">
                   <video
                     controls
                     playsInline
@@ -109,14 +118,18 @@ const FeaturedClinicalCases = () => (
                     <source src={clinicalCase.video.src} type="video/mp4" />
                     <a href={clinicalCase.video.src}>Open the overdenture demonstration video</a>
                   </video>
-                  <figcaption id="overdenture-video-description" className="mt-3 text-sm leading-relaxed text-charcoal-light">
+                  <figcaption id="overdenture-video-description" className="mt-2 text-sm leading-relaxed text-charcoal-light">
                     {clinicalCase.video.description}
                   </figcaption>
                 </figure>
               )}
-              <Link to={clinicalCase.treatment} className="mt-5 inline-block py-2 text-sm text-navy underline underline-offset-4">{clinicalCase.linkLabel}</Link>
             </div>
-          </details>
+
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-charcoal-light sm:text-base">{clinicalCase.summary}</p>
+            <Link to={clinicalCase.treatment} className="mt-2 inline-flex min-h-11 items-center text-sm text-navy underline underline-offset-4">
+              {clinicalCase.linkLabel}
+            </Link>
+          </article>
         ))}
       </div>
     </div>
