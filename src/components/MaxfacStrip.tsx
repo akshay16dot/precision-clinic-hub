@@ -3,6 +3,8 @@ import { Link } from "react-router-dom";
 import noseFront from "@/assets/maxfac-nose-front.jpg";
 import ear from "@/assets/maxfac-ear.jpg";
 import eye from "@/assets/maxfac-eye.jpg";
+import earBefore from "@/assets/ear-case-before.webp";
+import earAfter from "@/assets/ear-case-after.webp";
 
 const pieces = [
   { img: noseFront, alt: "Hand-crafted silicone nasal prosthesis on its mold", label: "Nasal prosthesis" },
@@ -37,6 +39,29 @@ const MaxfacStrip = () => {
             coordinated with your surgical team.
           </p>
         </motion.div>
+
+        <motion.figure
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-60px" }}
+          transition={{ duration: 0.8 }}
+          className="mx-auto mb-10 max-w-4xl md:mb-14"
+        >
+          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-divider bg-divider">
+            <div className="relative aspect-[4/5]">
+              <img src={earBefore} alt="Missing ear, with implants and a bar placed to hold the prosthesis" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              <span className="absolute left-3 top-3 rounded-sm bg-black/55 px-2.5 py-1 font-body text-xs uppercase tracking-[0.12em] text-white/90">Before</span>
+            </div>
+            <div className="relative aspect-[4/5]">
+              <img src={earAfter} alt="Silicone ear prosthesis clipped onto the implant bar" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              <span className="absolute left-3 top-3 rounded-sm bg-white/80 px-2.5 py-1 font-body text-xs uppercase tracking-[0.12em] text-navy/85">After</span>
+            </div>
+          </div>
+          <figcaption className="mt-6 text-center">
+            <span className="block font-display text-2xl italic leading-snug text-navy md:text-3xl">A silicone ear, held on implants by a hidden bar.</span>
+            <span className="mt-2 block font-body text-xs uppercase tracking-[0.12em] text-brass">Implant-retained auricular prosthesis</span>
+          </figcaption>
+        </motion.figure>
 
         <div className="grid grid-cols-3 gap-3 md:gap-5 max-w-4xl mx-auto">
           {pieces.map((p, i) => (

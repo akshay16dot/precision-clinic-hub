@@ -7,6 +7,7 @@ import HowItWorks from "@/components/HowItWorks";
 import MaxfacStrip from "@/components/MaxfacStrip";
 import AuthoritySection from "@/components/AuthoritySection";
 import ServicesSection from "@/components/ServicesSection";
+import CraftBand from "@/components/CraftBand";
 import GallerySection from "@/components/GallerySection";
 import FooterSection from "@/components/FooterSection";
 import LocationsSection from "@/components/LocationsSection";
@@ -25,6 +26,7 @@ const Index = () => {
       <CredentialStrip />
       <QuoteBand />
       <ServicesSection />
+      <CraftBand />
       <GallerySection />
       <GoogleReviewSection limit={4} />
       <MaxfacStrip />

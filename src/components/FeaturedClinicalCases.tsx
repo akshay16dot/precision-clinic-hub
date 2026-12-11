@@ -10,6 +10,8 @@ import zirconiaFinal from "@/assets/dual-arch-zirconia-final.webp";
 import allxSmileBefore from "@/assets/allx-both-jaws-smile-before.webp";
 import allxSmileAfter from "@/assets/allx-both-jaws-smile-after.webp";
 import faceBefore from "@/assets/patientC-before-face.jpg";
+import earBefore from "@/assets/ear-case-before.webp";
+import earAfter from "@/assets/ear-case-after.webp";
 import faceAfter from "@/assets/patientC-after-face.jpg";
 import overdenture from "@/assets/fibula-overdenture-detail.webp";
 import overdentureVideo from "@/assets/lower-jaw-overdenture-demonstration.mp4";
@@ -58,6 +60,17 @@ const cases: ClinicalCase[] = [
     photos: [
       { src: bridgeHealing, caption: "Healing stage before the final bridge" },
       { src: bridgeFinal, caption: "Final lower front bridge in place" },
+    ],
+  },
+  {
+    id: "implant-retained-ear",
+    title: "An implant-retained silicone ear",
+    summary: "Implants were placed beside the ear canal and joined by a Hader bar. The hand-tinted silicone ear clips onto the bar.",
+    treatment: "/maxillofacial-rehabilitation",
+    linkLabel: "Explore maxillofacial care",
+    photos: [
+      { src: earBefore, caption: "Implants and the Hader bar in place" },
+      { src: earAfter, caption: "Silicone ear prosthesis attached" },
     ],
   },
   {
