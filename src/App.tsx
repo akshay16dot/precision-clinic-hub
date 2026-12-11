@@ -2,7 +2,10 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, HashRouter, Routes, Route } from "react-router-dom";
+
+// The private preview is served from a sub-folder, so it routes by hash; the real site keeps clean URLs.
+const Router = import.meta.env.VITE_PREVIEW ? HashRouter : BrowserRouter;
 import { lazy, Suspense } from "react";
 
 import ConsultationTracking from "@/components/ConsultationTracking";
@@ -53,7 +56,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      <Router>
         <ConsultationTracking />
         <Suspense fallback={<div className="min-h-screen bg-background" aria-hidden="true" />}>
         <Routes>
@@ -132,7 +135,7 @@ const App = () => (
           <Route path="*" element={<NotFound />} />
         </Routes>
         </Suspense>
-      </BrowserRouter>
+      </Router>
     </TooltipProvider>
   </QueryClientProvider>
 );
