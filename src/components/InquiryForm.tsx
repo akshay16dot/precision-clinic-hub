@@ -30,6 +30,9 @@ const InquiryForm = ({
   const [phone, setPhone] = useState("");
   const [message, setMessage] = useState("");
   const [honeypot, setHoneypot] = useState("");
+  const [contactConsent, setContactConsent] = useState(false);
+  const [marketingConsent, setMarketingConsent] = useState(false);
+  const hasPhone = fields.includes("phone") && phone.trim().length > 0;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -46,7 +49,12 @@ const InquiryForm = ({
           name: name.trim(),
           email: email.trim(),
           phone: phone.trim() || undefined,
-          message: fields.includes("message") ? message.trim() : "Please contact me to arrange a consultation.",
+          message: [
+            fields.includes("message") ? message.trim() : "Please contact me to arrange a consultation.",
+            hasPhone
+              ? `\n\nPhone consent (${new Date().toISOString()}): calls and texts about this request and appointments: ${contactConsent ? "YES" : "NO"}. Occasional offers and updates by text: ${marketingConsent ? "YES" : "NO"}.`
+              : "",
+          ].join(""),
           formType,
           pageSource,
           pageUrl: window.location.origin + window.location.pathname,
@@ -153,6 +161,36 @@ const InquiryForm = ({
               className="w-full bg-transparent border-b border-divider py-3 font-body text-sm text-charcoal font-light focus:outline-none focus:border-navy transition-colors"
             />
           </div>
+        )}
+
+        {fields.includes("phone") && (
+          <fieldset className="space-y-3 border-0 p-0">
+            <legend className="sr-only">Phone and text consent</legend>
+            <label className="flex cursor-pointer items-start gap-3 font-body text-xs leading-relaxed text-charcoal-light">
+              <input
+                type="checkbox"
+                required={hasPhone}
+                checked={contactConsent}
+                onChange={(e) => setContactConsent(e.target.checked)}
+                className="mt-0.5 h-4 w-4 shrink-0 accent-[hsl(var(--navy))]"
+              />
+              <span>
+                I agree that Meraki, the practice of Dr. Akshay Parmar, may call or text me at the number above about this request and my appointments.{hasPhone ? " Required when you give a phone number." : ""}
+              </span>
+            </label>
+            <label className="flex cursor-pointer items-start gap-3 font-body text-xs leading-relaxed text-charcoal-light">
+              <input
+                type="checkbox"
+                checked={marketingConsent}
+                onChange={(e) => setMarketingConsent(e.target.checked)}
+                className="mt-0.5 h-4 w-4 shrink-0 accent-[hsl(var(--navy))]"
+              />
+              <span>Optional: also text me occasional offers and practice updates. This is not required to book.</span>
+            </label>
+            <p className="font-body text-[11px] leading-relaxed text-charcoal-light/80">
+              Message and data rates may apply. Message frequency varies. Reply STOP to opt out or HELP for help. Texts may be sent with automated technology. Your mobile number is never shared with third parties for marketing.
+            </p>
+          </fieldset>
         )}
 
         {fields.includes("message") && (
