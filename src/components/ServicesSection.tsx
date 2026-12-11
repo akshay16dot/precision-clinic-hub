@@ -72,13 +72,13 @@ const ServicesSection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-20"
         >
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
             What Dr. Parmar Treats
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-4">
             Specialist <span className="italic">Treatments</span>
           </h2>
-          <div className="w-12 h-px bg-navy/20 mx-auto" />
+          <div className="w-12 h-px bg-gold mx-auto" />
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 lg:gap-7 max-w-5xl mx-auto">
@@ -104,7 +104,7 @@ const ServicesSection = () => {
                   />
                 </div>
                 <div className="p-7 md:p-8 flex flex-col flex-1">
-                  <p className="mb-2 font-body text-xs tracking-[0.12em] uppercase text-charcoal-light">
+                  <p className="mb-2 font-body text-xs tracking-[0.12em] uppercase text-brass">
                     {service.icon}
                   </p>
                   <h3 className="font-display text-xl md:text-2xl font-medium text-navy mb-4 group-hover:text-charcoal transition-colors duration-300">

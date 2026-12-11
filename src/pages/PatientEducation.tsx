@@ -250,7 +250,7 @@ const EducationBlock = ({
       <div className="luxury-container max-w-3xl">
         <motion.div {...fadeUp} transition={{ duration: 0.7 }}>
           {/* Label */}
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
             {section.label}
           </p>
 
@@ -307,7 +307,7 @@ const PatientEducation = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
           >
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               For Patients
             </p>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-navy leading-[0.95] mb-8">
@@ -334,7 +334,7 @@ const PatientEducation = () => {
               <a
                 key={s.id}
                 href={`#${s.id}`}
-                className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light hover:text-navy transition-colors duration-300"
+                className="font-body text-xs tracking-[0.12em] uppercase text-brass hover:text-navy transition-colors duration-300"
               >
                 {s.label}
               </a>

@@ -8,8 +8,6 @@ const affiliations = [
   "American Board of Prosthodontics",
   "American College of Prosthodontists",
   "American Academy of Maxillofacial Prosthetics",
-  "Founder & Teacher, STABLE Academy",
-  "Floxient Dental Operating Software",
 ];
 
 const CredentialStrip = () => {
@@ -17,7 +15,7 @@ const CredentialStrip = () => {
     <section
       aria-label="Affiliations and credentials"
       className="border-y border-divider"
-      style={{ background: "hsl(40 12% 96%)" }}
+      style={{ background: "hsl(var(--warm-gray))" }}
     >
       <div className="luxury-container px-6 md:px-10 py-7 md:py-8">
         <motion.ul
@@ -30,7 +28,7 @@ const CredentialStrip = () => {
           {affiliations.map((name, i) => (
             <li
               key={i}
-              className="font-display text-[13px] md:text-[15px] font-medium text-charcoal-light/90 tracking-[0.06em] min-w-0 max-w-full text-center"
+              className="font-display text-[13px] md:text-[15px] font-medium text-charcoal tracking-[0.04em] min-w-0 max-w-full text-center"
             >
               {name}
             </li>

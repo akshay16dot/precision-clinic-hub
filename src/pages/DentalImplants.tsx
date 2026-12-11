@@ -102,7 +102,7 @@ const DentalImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Clinical Benefits
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -134,7 +134,7 @@ const DentalImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Treatment Scope
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">

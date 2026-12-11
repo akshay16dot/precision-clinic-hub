@@ -24,7 +24,7 @@ const MaxfacStrip = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 md:mb-16 max-w-2xl mx-auto"
         >
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
             Maxillofacial Prosthetics
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.05] mb-5">

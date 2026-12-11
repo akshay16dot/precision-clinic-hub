@@ -43,7 +43,8 @@
     --warm-white: 40 33% 96%;
     --warm-gray: 38 28% 91%;
     --gold-accent: 38 40% 54%;
-    --divider: 220 15% 90%;
+    --divider: 36 20% 86%;
+    --brass-deep: 38 45% 34%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -140,6 +141,14 @@
 
   .border-divider {
     border-color: hsl(var(--divider));
+  }
+
+  .text-brass {
+    color: hsl(var(--brass-deep));
+  }
+
+  .bg-gold {
+    background-color: hsl(var(--gold-accent));
   }
 
   .text-gold {

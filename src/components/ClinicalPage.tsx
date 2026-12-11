@@ -44,7 +44,7 @@ export const ClinicalPage = ({
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl mx-auto text-center"
         >
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-7">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-7">
             {eyebrow}
           </p>
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.12] mb-7">
@@ -59,7 +59,7 @@ export const ClinicalPage = ({
           <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto">
             {standfirst}
           </p>
-          <div className="w-12 h-px bg-navy/20 mx-auto mt-10" />
+          <div className="w-12 h-px bg-gold mx-auto mt-10" />
         </motion.div>
       </div>
     </section>
@@ -307,7 +307,7 @@ export const PageCTA = ({
   >
     <div className="luxury-container px-6 md:px-8">
       <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center">
-        <div className="w-12 h-px bg-navy/20 mx-auto mb-10" />
+        <div className="w-12 h-px bg-gold mx-auto mb-10" />
         <h2 className="font-display text-2xl md:text-4xl font-light text-navy leading-[1.15] mb-6">
           {heading}
         </h2>

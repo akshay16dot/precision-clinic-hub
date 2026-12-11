@@ -129,7 +129,7 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-20 items-start">
             <div>
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Why Patients Travel</p>
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Why Patients Travel</p>
               <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-[1.05]">
                 One diagnosis.<br /><span className="italic">One coordinated plan.</span>
               </h2>
@@ -147,7 +147,7 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
       <section className="py-20 md:py-28 px-6 md:px-8">
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-14 md:mb-18">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Specialist Treatment</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Specialist Treatment</p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy">Care built around the <span className="italic">whole case</span></h2>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-divider">
@@ -167,7 +167,7 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
         <div className="luxury-container max-w-4xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="grid grid-cols-1 md:grid-cols-[1fr_1.4fr] gap-10 md:gap-16 items-start">
             <div>
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Planning Your Visit</p>
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Planning Your Visit</p>
               <h2 className="font-display text-3xl md:text-4xl font-light text-navy">From {data.areas[0]} to <span className="italic">Hamilton</span></h2>
             </div>
             <div>
@@ -184,7 +184,7 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
       <section className="py-20 md:py-28 px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-12">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Common Questions</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Common Questions</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">Before you <span className="italic">visit</span></h2>
           </motion.div>
           <div className="divide-y divide-divider">

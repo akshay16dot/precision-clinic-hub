@@ -14,7 +14,7 @@ export default function RegionalTravel() {
       <SiteNavigation />
       <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24">
         <div className="luxury-container max-w-5xl">
-          <p className="font-body text-xs uppercase tracking-[0.12em] text-charcoal-light mb-5">New Jersey · New York City · Pennsylvania · Maryland</p>
+          <p className="font-body text-xs uppercase tracking-[0.12em] text-brass mb-5">New Jersey · New York City · Pennsylvania · Maryland</p>
           <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Prosthodontic care in New Jersey.<br /><span className="italic">Plan your visit from across the region.</span></h1>
           <p className="font-body text-base text-charcoal-light leading-relaxed max-w-3xl mt-7 mb-10">Traveling for dental implants, reconstruction, or maxillofacial care? Dr. Akshay Parmar sees patients in Hamilton, New Jersey.</p>
           <LocationCards />

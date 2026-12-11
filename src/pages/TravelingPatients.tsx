@@ -122,7 +122,7 @@ const TravelingPatients = () => {
       <section className="py-20 md:py-28 px-6 md:px-8">
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-3xl mx-auto text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">A Considered Visit</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">A Considered Visit</p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy mb-7">Fewer unknowns. <span className="italic">Better continuity.</span></h2>
             <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-[1.85]">
               Traveling for specialist care should feel organized, not complicated. The team helps gather the right information, explains the sequence and remains responsible through the stages completed in the Hamilton office.
@@ -145,7 +145,7 @@ const TravelingPatients = () => {
       <section className="py-20 md:py-28 px-6 md:px-8">
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-14">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Regional Patient Guides</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Regional Patient Guides</p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy">Care from across the <span className="italic">region</span></h2>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-divider">
@@ -164,7 +164,7 @@ const TravelingPatients = () => {
       <section className="py-20 md:py-24 px-6 md:px-8 bg-warm-gray">
         <div className="luxury-container max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Before You Travel</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Before You Travel</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-7">Start with the <span className="italic">right information</span></h2>
             <ul className="space-y-4 font-body text-sm text-charcoal-light font-light leading-relaxed">
               <li className="border-b border-divider pb-4">Recent dental radiographs or 3D scans, if available</li>
@@ -175,7 +175,7 @@ const TravelingPatients = () => {
             </ul>
           </motion.div>
           <motion.div {...fadeUp} transition={{ duration: 0.8, delay: 0.1 }}>
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">The First Step</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">The First Step</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-7">Virtual or <span className="italic">in person</span></h2>
             <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-[1.85] mb-8">A virtual consultation can clarify whether the concern belongs in this practice and what records would make the in-person visit more useful. Patients ready for examination may request a comprehensive consultation directly.</p>
             <div className="flex flex-col sm:flex-row gap-3">
@@ -189,7 +189,7 @@ const TravelingPatients = () => {
       <section className="py-20 md:py-28 px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-12">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Travel Questions</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Travel Questions</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">What patients <span className="italic">ask</span></h2>
           </motion.div>
           <div className="divide-y divide-divider">

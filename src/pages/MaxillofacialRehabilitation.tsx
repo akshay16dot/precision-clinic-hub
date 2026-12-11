@@ -183,7 +183,7 @@ const MaxillofacialRehabilitation = () => {
       >
         <div className="max-w-2xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 1 }}>
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-8 text-center">
               Understanding Rehabilitation
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy text-center mb-14 leading-[0.95]">
@@ -306,7 +306,7 @@ const MaxillofacialRehabilitation = () => {
       <section className="section-padding" style={{ background: "linear-gradient(180deg, hsl(40 15% 97%) 0%, hsl(40 12% 95%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Specialized Care
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy">
@@ -339,7 +339,7 @@ const MaxillofacialRehabilitation = () => {
       <section className="section-padding" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 97%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Clinical Standards
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy">

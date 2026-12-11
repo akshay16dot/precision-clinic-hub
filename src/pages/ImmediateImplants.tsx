@@ -305,7 +305,7 @@ const ImmediateImplants = () => {
                 maintain a natural appearance from day one.
               </p>
             </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <div className="w-12 h-px bg-gold mx-auto mb-8" />
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Modern planning makes the process more controlled than most
               patients expect.
@@ -352,7 +352,7 @@ const ImmediateImplants = () => {
                 less complex later.
               </p>
             </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <div className="w-12 h-px bg-gold mx-auto mb-8" />
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Less interruption. More continuity. Better long-term control.
             </p>
@@ -397,7 +397,7 @@ const ImmediateImplants = () => {
                 can be done predictably.
               </p>
             </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <div className="w-12 h-px bg-gold mx-auto mb-8" />
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               If stability can be achieved, immediate treatment is usually the
               preferred strategy.
@@ -448,7 +448,7 @@ const ImmediateImplants = () => {
             transition={{ duration: 1 }}
             className="max-w-2xl mx-auto text-center"
           >
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-12" />
+            <div className="w-12 h-px bg-gold mx-auto mb-12" />
             <h2 className="font-display text-3xl md:text-5xl lg:text-6xl font-light text-navy leading-tight mb-8">
               Begin With a Comprehensive
               <br />
@@ -464,7 +464,7 @@ const ImmediateImplants = () => {
                 the evaluation makes the path forward clear.
               </p>
             </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <div className="w-12 h-px bg-gold mx-auto mb-8" />
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-14">
               Every recommendation is diagnosis-driven.
             </p>

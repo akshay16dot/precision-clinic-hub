@@ -47,7 +47,7 @@ const TeethWhitening = () => {
               transition={{ duration: 1, delay: 0.5 }}
               className="max-w-lg"
             >
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
                 Aesthetic Dentistry
               </p>
 
@@ -87,7 +87,7 @@ const TeethWhitening = () => {
       <section className="py-24 md:py-32 px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 95%) 0%, hsl(40 12% 93%) 100%)" }}>
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">The Process</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">The Process</p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95] mb-10">
               Professional <span className="italic">Whitening</span>
             </h2>
@@ -112,7 +112,7 @@ const TeethWhitening = () => {
       <section className="py-24 md:py-32 px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">Patient Experience</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">Patient Experience</p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95] mb-10">
               What to <span className="italic">Expect</span>
             </h2>

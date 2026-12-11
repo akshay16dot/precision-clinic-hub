@@ -12,7 +12,7 @@ const RegionalReach = () => (
         transition={{ duration: 0.7 }}
         className="text-center"
       >
-        <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">Patients Across the Region</p>
+        <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">Patients Across the Region</p>
         <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-7">For patients across <span className="italic">NJ, NYC &amp; Philadelphia</span></h2>
         <p className="font-body text-sm text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto mb-9">
           Considering travel for implant, reconstructive or maxillofacial care? Meet Dr. Parmar in Hamilton, and plan the evaluation, treatment sequence and follow-up together.

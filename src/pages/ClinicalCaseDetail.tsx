@@ -68,7 +68,7 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
         <div className="luxury-container max-w-5xl">
           <motion.div initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.85 }} className="max-w-3xl">
             <Link to="/clinical-cases" className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 hover:text-navy transition-colors">Clinical Cases</Link>
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mt-8 mb-6">{clinicalCase.eyebrow}</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mt-8 mb-6">{clinicalCase.eyebrow}</p>
             <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light text-navy leading-[0.98] mb-8">
               {clinicalCase.title}<br /><span className="italic">{clinicalCase.titleItalic}</span>
             </h1>

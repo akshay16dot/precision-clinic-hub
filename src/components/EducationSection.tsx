@@ -33,7 +33,7 @@ const EducationSection = () => {
           transition={{ duration: 0.8 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
             For Dental Professionals
           </p>
           <img src="/images/stable-academy-logo-navy-transparent.png" alt="STABLE Academy" width="1864" height="843" loading="lazy" className="w-full max-w-xl mx-auto mb-6" />

@@ -30,7 +30,7 @@ const TestimonialsSection = () => {
     <section className="section-padding px-6 md:px-8">
       <div className="luxury-container max-w-4xl">
         <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
             Patient Experience
           </p>
           <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -50,7 +50,7 @@ const TestimonialsSection = () => {
               <p className="font-body text-sm md:text-[15px] text-charcoal font-light leading-[1.9] italic mb-5">
                 "{t.quote}"
               </p>
-              <cite className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light not-italic">
+              <cite className="font-body text-xs tracking-[0.12em] uppercase text-brass not-italic">
                 {t.attribution}
               </cite>
             </motion.blockquote>

@@ -7,9 +7,7 @@ import MaxfacStrip from "@/components/MaxfacStrip";
 import AuthoritySection from "@/components/AuthoritySection";
 import ServicesSection from "@/components/ServicesSection";
 import GallerySection from "@/components/GallerySection";
-import CTASection from "@/components/CTASection";
 import FooterSection from "@/components/FooterSection";
-import RegionalReach from "@/components/RegionalReach";
 import LocationsSection from "@/components/LocationsSection";
 import { usePageSEO } from "@/hooks/usePageSEO";
 
@@ -24,15 +22,13 @@ const Index = () => {
       <SiteNavigation />
       <HeroSection />
       <CredentialStrip />
-      <LocationsSection />
       <ServicesSection />
       <GallerySection />
+      <GoogleReviewSection limit={4} />
       <MaxfacStrip />
       <AuthoritySection />
       <HowItWorks />
-      <GoogleReviewSection />
-      <CTASection />
-      <RegionalReach />
+      <LocationsSection />
       <FooterSection />
     </main>
   );

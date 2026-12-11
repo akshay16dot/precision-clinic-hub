@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
@@ -60,69 +59,31 @@ const cases = [
   { after: case6After, before: case6Before, title: "Maxillomandibular Rehab" },
 ];
 
-const CaseCard = ({ c, i }: { c: (typeof cases)[number]; i: number }) => {
-  const [showBefore, setShowBefore] = useState(false);
-
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 0.6, delay: Math.min(i, 3) * 0.06, ease: [0.22, 1, 0.36, 1] }}
-      className="group flex cursor-pointer flex-col gap-2"
-      onMouseEnter={() => setShowBefore(true)}
-      onMouseLeave={() => setShowBefore(false)}
-      onClick={(e) => {
-        // On touch devices the first tap reveals the before; keep navigation on the link below
-        if (window.matchMedia("(hover: none)").matches) {
-          e.preventDefault();
-          setShowBefore((v) => !v);
-        }
-      }}
-    >
-      <div className="relative aspect-[4/3] overflow-hidden rounded-sm border border-divider transition-all duration-500 group-hover:border-navy/20 group-hover:shadow-[0_10px_30px_-12px_hsl(220_20%_15%/0.18)]">
-      {/* After (default) */}
-      <img
-        src={c.after}
-        alt={`${c.title}, result`}
-        loading="lazy"
-        className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${showBefore ? "opacity-0" : "opacity-100"}`}
-      />
-      {/* Before (revealed) */}
-      <img
-        src={c.before}
-        alt={`${c.title}, before treatment`}
-        loading="lazy"
-        className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${showBefore ? "opacity-100" : "opacity-0"}`}
-      />
-
-      {/* State badge */}
-      <div className="absolute top-3 left-3">
-        <span
-          className={`inline-block px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm transition-colors duration-300 ${
-            showBefore
-              ? "bg-black/60 text-white/90"
-              : "bg-white/90 text-navy backdrop-blur-sm"
-          }`}
-        >
-          {showBefore ? "Before" : "After"}
-        </span>
-      </div>
-
-      </div>
-
-      {/* Label, below the photo so nothing covers the result */}
-      <div className="flex items-baseline justify-between gap-2">
-        <p className="font-body text-xs md:text-sm tracking-[0.08em] uppercase text-navy">
-          {c.title}
-        </p>
-        <p className="font-body text-xs text-charcoal-light">
-          {showBefore ? "Showing before" : "Hover or tap for before"}
-        </p>
-      </div>
-    </motion.div>
-  );
-};
+/* Before and after side by side, so the change is visible on every device
+   without hovering or tapping. Labels sit on light pills, never over a dark
+   wash, so the photograph itself stays clear. */
+const PairCard = ({ c, i }: { c: (typeof cases)[number]; i: number }) => (
+  <motion.figure
+    initial={{ opacity: 0, y: 16 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, margin: "-40px" }}
+    transition={{ duration: 0.6, delay: Math.min(i, 3) * 0.06, ease: [0.22, 1, 0.36, 1] }}
+    className="m-0 flex flex-col gap-3"
+  >
+    <div className="grid grid-cols-2 gap-1.5 overflow-hidden rounded-sm border border-divider bg-card">
+      {[
+        { src: c.before, label: "Before" },
+        { src: c.after, label: "After" },
+      ].map((img) => (
+        <div key={img.label} className="relative aspect-[4/3]">
+          <img src={img.src} alt={`${c.title}, ${img.label.toLowerCase()} treatment`} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+          <span className="absolute left-2 top-2 rounded-sm bg-white/90 px-2 py-0.5 font-body text-xs uppercase tracking-[0.08em] text-navy">{img.label}</span>
+        </div>
+      ))}
+    </div>
+    <figcaption className="font-body text-sm text-navy">{c.title}</figcaption>
+  </motion.figure>
+);
 
 const GallerySection = () => {
   return (
@@ -140,17 +101,16 @@ const GallerySection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 md:mb-16 max-w-2xl mx-auto"
         >
-          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5 md:mb-6">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5 md:mb-6">
             Real Patients · Real Outcomes
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy mb-5 leading-[1.05]">
             The Before, and <span className="italic">the After</span>
           </h2>
           <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-relaxed max-w-xl mx-auto">
-            Hover over any case to see where it began. Full-mouth rebuilds,
-            implant restorations, veneers and corrective work, shown through documented clinical cases.
+            Where each patient started, and where they are now.
           </p>
-          <div className="w-12 h-px bg-navy/20 mx-auto mt-8" />
+          <div className="w-12 h-px bg-gold mx-auto mt-8" />
         </motion.div>
 
         {/* Featured full-face case */}
@@ -177,9 +137,9 @@ const GallerySection = () => {
           </div>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 lg:gap-6 max-w-5xl mx-auto">
-          {cases.map((c, i) => (
-            <CaseCard key={i} c={c} i={i} />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
+          {cases.slice(0, 4).map((c, i) => (
+            <PairCard key={i} c={c} i={i} />
           ))}
         </div>
 

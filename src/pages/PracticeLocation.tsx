@@ -9,7 +9,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
  return <main className="bg-background"><SiteNavigation />
   <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24"><div className="luxury-container max-w-5xl">
    <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">Request a consultation</Link>
-   <p className="font-body text-xs uppercase tracking-[0.12em] text-charcoal-light mt-8 mb-5">Board-certified prosthodontist · {location.city}, NJ</p>
+   <p className="font-body text-xs uppercase tracking-[0.12em] text-brass mt-8 mb-5">Board-certified prosthodontist · {location.city}, NJ</p>
    <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Dr. Akshay Parmar<br /><span className="italic">in {location.city}.</span></h1>
    <div className="grid gap-10 md:grid-cols-2 mt-10">
     <div className="font-body text-sm leading-relaxed text-charcoal-light space-y-6">

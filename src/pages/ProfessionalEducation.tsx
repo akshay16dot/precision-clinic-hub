@@ -146,7 +146,7 @@ const ProfessionalEducation = () => {
       <section id="stable" className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-14">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               One Framework Within STABLE Academy
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-3">
@@ -174,7 +174,7 @@ const ProfessionalEducation = () => {
               <li>Full-arch reconstruction</li>
             </ul>
 
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
               Core Principles
             </p>
             <ul className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[2] mb-8 pl-5 space-y-1">
@@ -203,7 +203,7 @@ const ProfessionalEducation = () => {
       <section className="section-padding px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 96%) 0%, hsl(40 20% 98%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Curriculum
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -235,7 +235,7 @@ const ProfessionalEducation = () => {
       <section id="gallery" className="section-padding px-6 md:px-8">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-6">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Programs & Training
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-4">
@@ -280,7 +280,7 @@ const ProfessionalEducation = () => {
       <section id="programs" className="section-padding px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 96%) 0%, hsl(40 20% 98%) 100%)" }}>
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Schedule
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -338,7 +338,7 @@ const ProfessionalEducation = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Professional Perspectives
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -376,7 +376,7 @@ const ProfessionalEducation = () => {
       <section id="education-enquiry" className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-lg">
           <motion.div {...fadeUp} transition={{ duration: 0.6 }} className="text-center mb-12">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Inquire
             </p>
             <h2 className="font-display text-2xl md:text-3xl font-light text-navy">

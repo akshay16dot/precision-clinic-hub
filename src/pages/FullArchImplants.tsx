@@ -204,7 +204,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-3xl mx-auto text-center mb-14 md:mb-18">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Patient Guide
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy mb-8">
@@ -361,7 +361,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Clinical Indications
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -393,7 +393,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Rehabilitation Outcomes
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -467,7 +467,7 @@ const FullArchImplants = () => {
                 This diagnostic phase allows treatment options to be discussed with clarity, precision, and clinical discretion.
               </p>
             </div>
-            <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
+            <div className="w-12 h-px bg-gold mx-auto mb-8" />
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-12">
               Every recommendation is diagnosis-driven.
             </p>

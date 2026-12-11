@@ -58,7 +58,7 @@ const About = () => {
               transition={{ duration: 1, delay: 0.5 }}
               className="max-w-lg"
             >
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-3">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-3">
                 Board-Certified Prosthodontist
               </p>
               <p className="font-body text-[13px] md:text-xs tracking-[0.12em] text-charcoal-light/90 font-light mb-8">
@@ -117,7 +117,7 @@ const About = () => {
       >
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Credentials
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -158,7 +158,7 @@ const About = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Education &amp; Training
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -200,7 +200,7 @@ const About = () => {
       >
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Professional Leadership
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -239,7 +239,7 @@ const About = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Research &amp; Publications
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-10">
@@ -259,7 +259,7 @@ const About = () => {
       >
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Innovation &amp; Technology
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95] mb-10">

@@ -135,7 +135,7 @@ const ProfessionalTestimonials = () => {
         <div className="luxury-container max-w-lg">
           <div className="border-t border-divider pt-16">
             <motion.div {...fadeUp} transition={{ duration: 0.6 }}>
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8 text-center">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-8 text-center">
                 Share Your Professional Perspective
               </p>
               <InquiryForm

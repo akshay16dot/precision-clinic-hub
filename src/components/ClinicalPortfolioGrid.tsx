@@ -58,7 +58,7 @@ const ClinicalPortfolioCard = ({ clinicalCase }: { clinicalCase: ClinicalPortfol
           </div>
         </div>
         <figcaption className="px-5 pb-6 pt-5 md:px-6">
-          <p className="mb-3 font-body text-xs uppercase tracking-[0.12em] text-charcoal-light">
+          <p className="mb-3 font-body text-xs uppercase tracking-[0.12em] text-brass">
             {clinicalCase.category}
           </p>
           <h3 className="mb-3 font-display text-2xl font-light leading-tight text-navy">

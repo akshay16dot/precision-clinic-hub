@@ -75,7 +75,7 @@ const CompareSlider = ({ before, after, label }: { before: string; after: string
 
 /* ─── Section helpers ─── */
 const SectionLabel = ({ children }: { children: string }) => (
-  <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">{children}</p>
+  <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">{children}</p>
 );
 
 const SectionTitle = ({ children }: { children: React.ReactNode }) => (
@@ -103,7 +103,7 @@ const VeneersAesthetic = () => {
               transition={{ duration: 1, delay: 0.5 }}
               className="max-w-lg"
             >
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
                 Veneers &amp; Aesthetic Reconstruction
               </p>
 

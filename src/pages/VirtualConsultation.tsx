@@ -161,7 +161,7 @@ const VirtualConsultation = () => {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="border border-border/40 p-8 md:p-12 mb-16"
             >
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8 text-center">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-8 text-center">
                 Consultation Outcomes
               </p>
 
@@ -196,7 +196,7 @@ const VirtualConsultation = () => {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="text-center"
             >
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
                 Next Step: Clinical Evaluation
               </p>
               <Link
@@ -232,7 +232,7 @@ const VirtualConsultation = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8"
+            className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-8"
           >
             Board-Certified Prosthodontist · Specialist Evaluation
           </motion.p>
@@ -266,7 +266,7 @@ const VirtualConsultation = () => {
         <div className="luxury-container max-w-3xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="space-y-8">
             <div className="border border-border/40 p-8 md:p-10">
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
                 Consultation Scope
               </p>
               <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -279,7 +279,7 @@ const VirtualConsultation = () => {
 
             <div className="flex flex-col sm:flex-row gap-6 sm:gap-12">
               <div className="flex-1 border border-border/40 p-8 md:p-10">
-                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
                   Virtual Consultation Fee
                 </p>
                 <p className="font-display text-2xl md:text-3xl font-light text-navy mb-6">$195</p>
@@ -291,7 +291,7 @@ const VirtualConsultation = () => {
                 </p>
               </div>
               <div className="flex-1 border border-border/40 p-8">
-                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4">
                   Availability
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
@@ -308,7 +308,7 @@ const VirtualConsultation = () => {
         <div className="luxury-container max-w-3xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
             <div className="border border-border/40 p-8 md:p-10">
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
                 Consultation Fee Policy
               </p>
               <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -330,7 +330,7 @@ const VirtualConsultation = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container max-w-2xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
               Consultation Request Review
             </p>
             <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -343,7 +343,7 @@ const VirtualConsultation = () => {
           </motion.div>
 
           <motion.div {...fadeUp} transition={{ duration: 0.8, delay: 0.1 }}>
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4 text-center">
               Available Consultation Windows
             </p>
             <p className="font-body text-xs text-charcoal-light/90 font-light text-center mb-10">
@@ -453,7 +453,7 @@ const VirtualConsultation = () => {
 
               {/* Clinical Photo Guidance */}
               <div className="border border-border/40 p-8 md:p-10">
-                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
                   Clinical Photo Guidance
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-6">
@@ -546,7 +546,7 @@ const VirtualConsultation = () => {
 
               {/* Consultation Commitment Policy */}
               <div className="border border-border/40 p-8 md:p-10">
-                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4">
                   Consultation Commitment Policy
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-3">

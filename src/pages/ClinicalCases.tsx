@@ -224,7 +224,7 @@ const ClinicalCases = () => {
       >
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="text-center mb-16 md:mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">Clinical Portfolio</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">Clinical Portfolio</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
               Selected <span className="italic">Cases</span>
             </h2>
@@ -241,7 +241,7 @@ const ClinicalCases = () => {
       <section className="py-16 md:py-24 px-6 md:px-8">
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="text-center mb-16 md:mb-20">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">Advanced Clinical Work</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">Advanced Clinical Work</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
               Corrective & Complex <span className="italic">Rehabilitation</span>
             </h2>
@@ -258,7 +258,7 @@ const ClinicalCases = () => {
       <section className="border-t border-navy/10 bg-background px-6 py-20 md:px-8 md:py-28">
         <div className="luxury-container max-w-6xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="mx-auto mb-14 max-w-2xl text-center md:mb-16">
-            <p className="mb-6 font-body text-xs uppercase tracking-[0.12em] text-charcoal-light">
+            <p className="mb-6 font-body text-xs uppercase tracking-[0.12em] text-brass">
               Documented Clinical Outcomes
             </p>
             <h2 className="mb-7 font-display text-3xl font-light text-navy md:text-4xl">

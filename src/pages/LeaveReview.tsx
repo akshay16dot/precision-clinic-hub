@@ -65,7 +65,7 @@ const LeaveReview = () => {
 
       {/* Divider */}
       <div className="luxury-container px-6 md:px-8">
-        <div className="w-12 h-px bg-navy/20 mx-auto my-8" />
+        <div className="w-12 h-px bg-gold mx-auto my-8" />
       </div>
 
       {/* Written Review Form */}
