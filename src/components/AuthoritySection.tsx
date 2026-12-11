@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import drParmar from "@/assets/dr-parmar-portrait.png";
+import drParmarCutout from "@/assets/dr-parmar-portrait-cutout.webp";
 
 const reasons = [
   { title: "Trained as a dentist twice", detail: "Qualified in India in 2010, then again in the US, before specialty training. Board-certified prosthodontist and Fellow of the American College of Prosthodontists." },
@@ -29,14 +29,15 @@ const AuthoritySection = () => {
             transition={{ duration: 1 }}
             className="flex justify-center lg:justify-end"
           >
-            <div className="relative">
+            <div className="relative aspect-[4/5] w-72 md:w-80 lg:w-96">
+              <div aria-hidden="true" className="absolute inset-x-[10%] bottom-0 top-[22%] rounded-t-[999px] bg-navy" />
               <img
-                src={drParmar}
-                alt="Dr. Akshay Parmar, Board-Certified Prosthodontist"
-                className="w-72 md:w-80 lg:w-96 object-cover rounded-t-[999px]"
-                style={{
-                  
-                }}
+                src={drParmarCutout}
+                alt="Dr. Akshay Parmar holding a dental implant"
+                width="1000"
+                height="1243"
+                loading="lazy"
+                className="relative z-10 h-full w-full object-contain object-bottom"
               />
             </div>
           </motion.div>
