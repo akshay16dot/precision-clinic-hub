@@ -7,10 +7,11 @@ const brooklyn = "https://www.google.com/maps/place/Dr.+Richard+A.+Romano/data=!
 // Individual five-star reviews checked at their public sources. Never combine
 // host-practice ratings or imply the former Brooklyn office is a current location.
 const excerpts = [
+  { name: "Priscilla R.", quote: "He made every step of the process easy and comfortable.", source: "Google", location: "Hamilton", context: "Care with Dr. Parmar", url: "https://maps.app.goo.gl/X3TmoeDe6FjruywV6" },
   { name: "Krystyna Zakoscielny", quote: "Dr Parmar is a perfectionist in his work.", source: "Google", location: "Hamilton", context: "Care with Dr. Parmar", url: hamiltonReviewLinks.read },
   { name: "carol rooney", quote: "On my first visit with Dr Parmar, he immediately made me feel comfortable", source: "Google", location: "Hamilton", context: "Dental implant care", url: hamiltonReviewLinks.read },
-  { name: "Cesibel Moreno", quote: "The implant and crown look and feel great, and I’m very pleased with how everything turned out.", source: "Google", location: "Hamilton", context: "Implant and crown treatment with Dr. Parmar", url: hamiltonReviewLinks.read },
   { name: "Omeed A.", quote: "Dr. Parmar did a complicated implant removal and replacement surgery for me so skillfully.", source: "Google", location: "Jersey City", context: "Implant revision care with Dr. Parmar", url: "https://maps.app.goo.gl/ghgjG2ddKyQJYZF7A" },
+  { name: "Cesibel Moreno", quote: "The implant and crown look and feel great, and I’m very pleased with how everything turned out.", source: "Google", location: "Hamilton", context: "Implant and crown treatment with Dr. Parmar", url: hamiltonReviewLinks.read },
   { name: "CA", quote: "Everything went and looks terrific.", source: "Zocdoc", location: "Jersey City", context: "Implant and crown treatment with Dr. Parmar", url: zocdoc },
   { name: "NM", quote: "He made me laugh and feel comfortable.", source: "Zocdoc", location: "Jersey City", context: "A reassuring visit with Dr. Parmar", url: zocdoc },
   { name: "Kara Ostwind", quote: "He has great bed side manner, listens, and displays patience and compassion.", source: "Google", location: "Former Brooklyn practice", context: "Dental work completed by Dr. Parmar", url: brooklyn },
