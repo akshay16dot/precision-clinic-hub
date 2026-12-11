@@ -91,7 +91,7 @@ const ClinicalPortfolioGrid = () => {
       </div>
 
       <p className="mx-auto mt-10 max-w-2xl text-center font-body text-xs font-light leading-relaxed text-charcoal-light">
-        Actual patients treated by Dr. Parmar. Photographs are unfiltered and shown for educational purposes. Individual anatomy, treatment needs, healing, and results vary.
+        Original images of our own patients, treated by Dr. Parmar. Individual results differ.
       </p>
     </div>
   );

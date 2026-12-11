@@ -18,7 +18,7 @@ const TreatmentCasePreview = ({ title, photos, caption, to }: {
         </figure>
       ))}
     </div>
-    <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{caption} Individual results vary.</p>
+    <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{caption} Original images of our own patients. Individual results differ.</p>
     <Link to={to} className="inline-flex min-h-11 items-center font-body text-sm font-medium text-navy underline underline-offset-4">
       View the full case
     </Link>
