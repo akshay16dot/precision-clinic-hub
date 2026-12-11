@@ -1,6 +1,6 @@
 {
-  "name": "Parmar Prosthodontics",
-  "short_name": "Parmar",
+  "name": "Meraki, Dr. Akshay Parmar, Prosthodontist",
+  "short_name": "Meraki",
   "icons": [
     {
       "src": "/favicon-16x16.png",
@@ -28,7 +28,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#151E2D",
-  "background_color": "#151E2D",
+  "theme_color": "#16291F",
+  "background_color": "#16291F",
   "display": "standalone"
 }
