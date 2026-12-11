@@ -91,7 +91,7 @@ const ClinicalCaseDetail = ({ slug }: { slug: ClinicalCaseSlug }) => {
               </figure>
             </motion.div>
           ))}
-          <p className="font-body text-[13px] text-charcoal-light/90 font-light leading-relaxed pt-2">
+          <p className="font-body text-xs text-charcoal-light/90 font-light leading-relaxed pt-2">
             Photographs document this patient's treatment. Individual anatomy, diagnosis, healing and outcomes vary. Images are educational and do not promise a particular result.
           </p>
         </div>

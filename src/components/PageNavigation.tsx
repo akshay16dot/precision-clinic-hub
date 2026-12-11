@@ -47,7 +47,7 @@ const navItems: NavItem[] = [
 ];
 
 const linkStyle =
-  "font-body text-[13px] tracking-[0.14em] uppercase text-charcoal-light hover:text-navy transition-colors duration-300";
+  "font-body text-xs tracking-[0.14em] uppercase text-charcoal-light hover:text-navy transition-colors duration-300";
 
 const PageNavigation = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -116,7 +116,7 @@ const PageNavigation = () => {
                               key={child.label}
                               to={child.to}
                               onClick={() => setOpenDropdown(null)}
-                              className="block px-6 py-2.5 font-body text-[13px] tracking-[0.1em] uppercase text-charcoal-light hover:text-navy hover:bg-muted/40 transition-all duration-200"
+                              className="block px-6 py-2.5 font-body text-xs tracking-[0.1em] uppercase text-charcoal-light hover:text-navy hover:bg-muted/40 transition-all duration-200"
                             >
                               {child.label}
                             </Link>
@@ -182,7 +182,7 @@ const PageNavigation = () => {
                                 key={child.label}
                                 to={child.to}
                                 onClick={() => setMenuOpen(false)}
-                                className="block py-2.5 font-body text-[13px] tracking-[0.12em] uppercase text-charcoal-light/90 hover:text-navy transition-colors duration-300"
+                                className="block py-2.5 font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 hover:text-navy transition-colors duration-300"
                               >
                                 {child.label}
                               </Link>

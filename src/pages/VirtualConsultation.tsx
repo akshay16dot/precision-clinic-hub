@@ -149,7 +149,7 @@ const VirtualConsultation = () => {
 
               <div className="w-8 h-px bg-border mx-auto mb-8" />
 
-              <p className="font-body text-xs text-charcoal-light/90 font-light tracking-wide leading-relaxed mb-16">
+              <p className="font-body text-xs text-charcoal-light/90 font-light  leading-relaxed mb-16">
                 Virtual consultations are offered in limited weekly capacity.
               </p>
             </motion.div>

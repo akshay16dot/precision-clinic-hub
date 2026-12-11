@@ -47,7 +47,7 @@ const GoogleReviewSection = ({ limit }: { limit?: number }) => (
       ) : (
       <div className="max-w-2xl mx-auto text-center mt-8">
         <p className="font-body text-xs text-charcoal-light leading-relaxed">These are selected individual reviews, not an overall practice rating. Brooklyn reviews describe care at Dr. Romano’s practice when Dr. Parmar worked there. Jersey City reviews describe care at Dental Associates of Jersey City, where Dr. Parmar also works as an associate.</p>
-        <p className="font-body text-[13px] text-charcoal-light mt-4">Latest excerpt verified November 26, 2026. Excerpts are shortened; individual experiences and treatment results vary.</p>
+        <p className="font-body text-xs text-charcoal-light mt-4">Latest excerpt verified November 26, 2026. Excerpts are shortened; individual experiences and treatment results vary.</p>
         <Link to="/contact" className="inline-block mt-5 py-3 font-body text-xs uppercase tracking-[0.12em] text-navy underline underline-offset-4">See Dr. Parmar in Hamilton</Link>
       </div>
       )}

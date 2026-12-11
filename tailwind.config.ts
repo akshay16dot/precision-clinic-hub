@@ -71,9 +71,6 @@ export default {
           ring: "hsl(var(--sidebar-ring))",
         },
       },
-      fontSize: {
-        xs: ["0.8125rem", { lineHeight: "1.25rem" }],
-      },
       fontFamily: {
         display: ['"Cormorant Garamond"', 'serif'],
         body: ['"Inter"', 'sans-serif'],

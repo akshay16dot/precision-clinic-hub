@@ -272,7 +272,7 @@ const PatientQuestions = () => {
                 <button
                   key={s.id}
                   onClick={() => setStage(stage === s.id ? null : s.id)}
-                  className={`px-3.5 py-1.5 rounded-sm font-body text-[13px] tracking-[0.04em] border transition-all duration-200 ${
+                  className={`px-3.5 py-1.5 rounded-sm font-body text-xs tracking-[0.04em] border transition-all duration-200 ${
                     stage === s.id
                       ? "bg-navy text-primary-foreground border-navy"
                       : "bg-transparent text-charcoal-light border-divider hover:border-navy/40"
@@ -292,7 +292,7 @@ const PatientQuestions = () => {
                 <button
                   key={c.id}
                   onClick={() => setCat(cat === c.id ? null : c.id)}
-                  className={`px-3.5 py-1.5 rounded-sm font-body text-[13px] tracking-[0.04em] border transition-all duration-200 ${
+                  className={`px-3.5 py-1.5 rounded-sm font-body text-xs tracking-[0.04em] border transition-all duration-200 ${
                     cat === c.id
                       ? "bg-navy text-primary-foreground border-navy"
                       : "bg-transparent text-charcoal-light border-divider hover:border-navy/40"
@@ -312,7 +312,7 @@ const PatientQuestions = () => {
               {isFiltered && (
                 <button
                   onClick={clearAll}
-                  className="font-body text-[13px] tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   Clear
                 </button>
@@ -340,7 +340,7 @@ const PatientQuestions = () => {
                 </p>
                 <Link
                   to="/contact"
-                  className="font-body text-[13px] tracking-[0.12em] uppercase text-navy border-b border-navy/30 hover:border-navy pb-px transition-colors duration-300"
+                  className="font-body text-xs tracking-[0.12em] uppercase text-navy border-b border-navy/30 hover:border-navy pb-px transition-colors duration-300"
                 >
                   Ask us directly
                 </Link>
@@ -404,7 +404,7 @@ const PatientQuestions = () => {
             </p>
             <Link
               to="/contact"
-              className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
+              className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-xs tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
             >
               Ask a Question
             </Link>

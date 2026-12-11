@@ -121,7 +121,7 @@ const VeneersAesthetic = () => {
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <ConsultationLink />
-                <a href="#transformations" className="inline-block px-9 py-4 border border-divider text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy">
+                <a href="#transformations" className="inline-block px-9 py-4 border border-divider text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy">
                   View Smile Transformations
                 </a>
               </div>

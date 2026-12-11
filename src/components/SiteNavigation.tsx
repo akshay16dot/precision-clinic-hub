@@ -221,7 +221,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
                           <button
                             key={link.label}
                             onClick={() => handleAnchorClick(link.to.replace("/", ""))}
-                            className="block w-full text-left px-5 py-3 font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
+                            className="block w-full text-left px-5 py-3 font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
                           >
                             {link.label}
                           </button>
@@ -229,7 +229,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
                           <Link
                             key={link.label}
                             to={link.to + (link.hash || "")}
-                            className="block px-5 py-3 font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
+                            className="block px-5 py-3 font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
                           >
                             {link.label}
                           </Link>

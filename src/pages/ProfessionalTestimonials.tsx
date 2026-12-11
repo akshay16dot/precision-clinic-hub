@@ -112,7 +112,7 @@ const ProfessionalTestimonials = () => {
                   "{t.quote}"
                 </p>
                 <div className="flex items-center gap-4">
-                  <span className="font-body text-[13px] tracking-[0.1em] text-charcoal font-medium">
+                  <span className="font-body text-xs tracking-[0.1em] text-charcoal font-medium">
                     {t.name}
                   </span>
                   {t.credential && (

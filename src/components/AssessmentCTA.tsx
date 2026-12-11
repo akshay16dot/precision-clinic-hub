@@ -18,13 +18,13 @@ const AssessmentCTA = () => (
         Not Sure Which Treatment Is Right{" "}
         <span className="italic">For You?</span>
       </h2>
-      <p className="font-body text-[13px] md:text-sm text-muted-foreground leading-relaxed max-w-lg mx-auto mb-8">
+      <p className="font-body text-xs md:text-sm text-muted-foreground leading-relaxed max-w-lg mx-auto mb-8">
         Our guided Clinical Self-Assessment helps patients understand treatment
         considerations prior to consultation.
       </p>
       <Link
         to="/clinical-assessment"
-        className="inline-flex items-center gap-3 px-10 py-4 border border-navy/20 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+        className="inline-flex items-center gap-3 px-10 py-4 border border-navy/20 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
       >
         Start Clinical Self-Assessment
         <ArrowRight size={14} strokeWidth={1.5} />

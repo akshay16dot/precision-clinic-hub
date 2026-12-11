@@ -21,7 +21,7 @@ const TestimonialReviewCTA = () => {
           href={hamiltonReviewLinks.read}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 px-10 md:px-14 py-[18px] border border-navy/15 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+          className="inline-flex items-center gap-3 px-10 md:px-14 py-[18px] border border-navy/15 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
         >
           Read Hamilton Google Reviews
           <ExternalLink size={13} strokeWidth={1.5} />
@@ -30,7 +30,7 @@ const TestimonialReviewCTA = () => {
           href={hamiltonReviewLinks.write}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-3 px-10 md:px-14 py-[18px] border border-navy/15 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+          className="inline-flex items-center gap-3 px-10 md:px-14 py-[18px] border border-navy/15 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
         >
           Review Your Hamilton Visit
           <ExternalLink size={13} strokeWidth={1.5} />

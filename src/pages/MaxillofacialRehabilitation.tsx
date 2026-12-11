@@ -384,7 +384,7 @@ const MaxillofacialRehabilitation = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>

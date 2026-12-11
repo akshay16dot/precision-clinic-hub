@@ -35,19 +35,19 @@ const CTASection = () => {
             <ConsultationLink className="flex-1" />
             <Link
               to="/clinical-assessment"
-              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
+              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
             >
               Online Assessment
             </Link>
             <Link
               to="/virtual-consultation"
-              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
+              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
             >
               Virtual Consult
             </Link>
           </div>
 
-          <p className="font-body text-[13px] text-charcoal-light/90 font-light">
+          <p className="font-body text-xs text-charcoal-light/90 font-light">
             Hamilton: <a href="tel:+16095851616" className="text-navy hover:underline underline-offset-4">(609) 585-1616</a>
           </p>
         </motion.div>

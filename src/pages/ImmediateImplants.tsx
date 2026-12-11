@@ -94,7 +94,7 @@ const ImmediateImplants = () => {
       {/* ─── SECTION 4: SAME-DAY OUTCOMES ─── */}
       <section
         id="same-day-outcomes"
-        className="py-24 md:py-36"
+        className="py-24 md:py-36 px-6 md:px-8"
         style={{
           background:
             "linear-gradient(180deg, hsl(30 8% 8%) 0%, hsl(28 6% 12%) 40%, hsl(30 8% 10%) 100%)",
@@ -270,7 +270,7 @@ const ImmediateImplants = () => {
 
       {/* ─── SECTION 1: WHAT IT IS ─── */}
       <section
-        className="py-24 md:py-36"
+        className="py-24 md:py-36 px-6 md:px-8"
         style={{
           background:
             "linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 15% 96%) 100%)",
@@ -316,7 +316,7 @@ const ImmediateImplants = () => {
 
       {/* ─── SECTION 2: WHY PREFERRED ─── */}
       <section
-        className="py-24 md:py-36"
+        className="py-24 md:py-36 px-6 md:px-8"
         style={{
           background:
             "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 18% 97%) 100%)",
@@ -362,7 +362,7 @@ const ImmediateImplants = () => {
 
       {/* ─── SECTION 3: DO YOU QUALIFY ─── */}
       <section
-        className="py-24 md:py-36"
+        className="py-24 md:py-36 px-6 md:px-8"
         style={{
           background:
             "linear-gradient(180deg, hsl(40 15% 96%) 0%, hsl(40 20% 98%) 100%)",
@@ -422,7 +422,7 @@ const ImmediateImplants = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>
@@ -469,7 +469,7 @@ const ImmediateImplants = () => {
               Every recommendation is diagnosis-driven.
             </p>
             <ConsultationLink className="mb-6" />
-            <p className="font-body text-[13px] text-charcoal-light/90 font-light tracking-wide">
+            <p className="font-body text-xs text-charcoal-light/90 font-light tracking-wide">
               Private, structured, and focused on long-term outcomes.
             </p>
           </motion.div>

@@ -61,7 +61,7 @@ const About = () => {
               <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-3">
                 Board-Certified Prosthodontist
               </p>
-              <p className="font-body text-[13px] md:text-xs tracking-[0.12em] text-charcoal-light/90 font-light mb-8">
+              <p className="font-body text-xs md:text-xs tracking-[0.12em] text-charcoal-light/90 font-light mb-8">
                 Including Maxillofacial &amp; Oncology Reconstruction
               </p>
 
@@ -79,7 +79,7 @@ const About = () => {
                 <ConsultationLink />
                 <a
                   href="/#services"
-                  className="inline-block px-9 py-4 border border-divider text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy"
+                  className="inline-block px-9 py-4 border border-divider text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy"
                 >
                   Explore Treatments
                 </a>

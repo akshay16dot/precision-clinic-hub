@@ -267,7 +267,7 @@ export const RefTable = ({
       ))}
     </div>
     {caption && (
-      <p className="font-body text-[13px] text-charcoal-light/90 font-light italic mt-3 leading-relaxed">
+      <p className="font-body text-xs text-charcoal-light/90 font-light italic mt-3 leading-relaxed">
         {caption}
       </p>
     )}
@@ -338,7 +338,7 @@ export const RelatedPages = ({ links }: { links: { to: string; label: string }[]
             <Link
               key={i}
               to={l.to}
-              className="font-body text-[13px] tracking-[0.14em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
+              className="font-body text-xs tracking-[0.14em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
             >
               {l.label}
             </Link>

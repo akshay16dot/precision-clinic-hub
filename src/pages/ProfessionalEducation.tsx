@@ -127,13 +127,13 @@ const ProfessionalEducation = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
               <a
                 href="#programs"
-                className="inline-block px-14 py-[18px] bg-primary-foreground text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-transparent hover:text-primary-foreground border border-primary-foreground/25"
+                className="inline-block px-14 py-[18px] bg-primary-foreground text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-transparent hover:text-primary-foreground border border-primary-foreground/25"
               >
                 View Programs
               </a>
               <Link
                 to="/professional-testimonials"
-                className="inline-block px-14 py-[18px] border border-primary-foreground/25 text-primary-foreground/85 font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-primary-foreground/50 hover:text-primary-foreground"
+                className="inline-block px-14 py-[18px] border border-primary-foreground/25 text-primary-foreground/85 font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:border-primary-foreground/50 hover:text-primary-foreground"
               >
                 Peer Feedback
               </Link>
@@ -304,7 +304,7 @@ const ProfessionalEducation = () => {
             </p>
             <Link
               to="/professional-education#education-enquiry"
-              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
             >
               Request Program Details
             </Link>
@@ -326,7 +326,7 @@ const ProfessionalEducation = () => {
             </p>
             <Link
               to="/professional-education#education-enquiry"
-              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
             >
               Request Program Details
             </Link>
@@ -358,7 +358,7 @@ const ProfessionalEducation = () => {
                   "{t.quote}"
                 </p>
                 <div className="flex items-center gap-4">
-                  <span className="font-body text-[13px] tracking-[0.1em] text-charcoal font-medium">
+                  <span className="font-body text-xs tracking-[0.1em] text-charcoal font-medium">
                     {t.name}
                   </span>
                   <span className="w-px h-3 bg-border" />

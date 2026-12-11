@@ -92,7 +92,7 @@ const StableProtocol = () => {
               The STABLE <span className="italic">Protocol</span>™
             </h1>
             <p
-              className="font-body text-[13px] md:text-sm tracking-[0.12em] uppercase mb-9"
+              className="font-body text-xs md:text-sm tracking-[0.12em] uppercase mb-9"
               style={{ color: "hsl(220 14% 62%)" }}
             >
               Soft Tissue And Bone Level Esthetics
@@ -241,7 +241,7 @@ const StableProtocol = () => {
             </p>
             <Link
               to="/professional-education"
-              className="inline-block px-11 py-[17px] font-body text-[13px] tracking-[0.12em] uppercase font-medium border transition-all duration-400"
+              className="inline-block px-11 py-[17px] font-body text-xs tracking-[0.12em] uppercase font-medium border transition-all duration-400"
               style={{ color: "hsl(40 18% 92%)", borderColor: "hsl(40 18% 92% / 0.28)" }}
             >
               Courses &amp; Training

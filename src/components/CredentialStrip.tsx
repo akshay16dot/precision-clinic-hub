@@ -28,7 +28,7 @@ const CredentialStrip = () => {
           {affiliations.map((name, i) => (
             <li
               key={i}
-              className="font-display text-[13px] md:text-[15px] font-medium text-charcoal tracking-[0.04em] min-w-0 max-w-full text-center"
+              className="font-display text-xs md:text-[15px] font-medium text-charcoal tracking-[0.04em] min-w-0 max-w-full text-center"
             >
               {name}
             </li>

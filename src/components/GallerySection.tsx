@@ -132,8 +132,8 @@ const GallerySection = () => {
             </div>
           </div>
           <div className="flex items-baseline justify-between mt-3 px-1">
-            <p className="font-body text-xs md:text-[13px] tracking-[0.12em] uppercase text-charcoal">{featured.title}</p>
-            <p className="font-body text-[13px] md:text-xs text-charcoal-light/75 italic font-light">{featured.caption}</p>
+            <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-charcoal">{featured.title}</p>
+            <p className="font-body text-xs md:text-xs text-charcoal-light/75 italic font-light">{featured.caption}</p>
           </div>
         </motion.div>
 
@@ -150,7 +150,7 @@ const GallerySection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center mt-12 md:mt-14"
         >
-          <p className="font-body text-[13px] text-charcoal-light/90 font-light italic mb-5 max-w-md mx-auto leading-relaxed">
+          <p className="font-body text-xs text-charcoal-light/90 font-light italic mb-5 max-w-md mx-auto leading-relaxed">
             Photographs document actual clinical outcomes. Treatment needs and results vary for each patient.
           </p>
           <div className="flex items-center justify-center gap-8 flex-wrap">

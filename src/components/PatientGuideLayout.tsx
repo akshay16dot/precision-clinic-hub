@@ -261,13 +261,13 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/contact"
-                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
+                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
               >
                 Schedule Consultation
               </Link>
               <Link
                 to="/patient-education"
-                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/50"
+                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/50"
               >
                 Back to Guide
               </Link>

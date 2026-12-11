@@ -110,7 +110,7 @@ const FullArchImplants = () => {
       <OneRoofCare compact />
 
       {/* Clinical Prosthesis Showcase – Three Column Editorial */}
-      <section className="relative py-16 md:py-24 overflow-hidden" style={{ background: 'linear-gradient(180deg, hsl(30 8% 10%) 0%, hsl(28 6% 12%) 50%, hsl(30 8% 10%) 100%)' }}>
+      <section className="relative py-16 md:py-24 overflow-hidden px-6 md:px-8" style={{ background: 'linear-gradient(180deg, hsl(30 8% 10%) 0%, hsl(28 6% 12%) 50%, hsl(30 8% 10%) 100%)' }}>
         <div className="relative max-w-[90rem] mx-auto px-0">
           <div className="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-0">
             
@@ -253,7 +253,7 @@ const FullArchImplants = () => {
       </section>
 
       {/* Outcomes – Restoration. Stability. Confidence. */}
-      <section className="py-24 md:py-36 bg-background">
+      <section className="py-24 md:py-36 bg-background px-6 md:px-8">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20 md:mb-24">
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight">
@@ -437,7 +437,7 @@ const FullArchImplants = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>
@@ -450,7 +450,7 @@ const FullArchImplants = () => {
       <TreatmentJourney data={fullArchJourney} />
 
       {/* Editorial – Consultation CTA */}
-      <section className="py-28 md:py-40" style={{ background: 'linear-gradient(180deg, hsl(40 18% 97%) 0%, hsl(40 12% 95%) 100%)' }}>
+      <section className="py-28 md:py-40 px-6 md:px-8" style={{ background: 'linear-gradient(180deg, hsl(40 18% 97%) 0%, hsl(40 12% 95%) 100%)' }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-2xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">

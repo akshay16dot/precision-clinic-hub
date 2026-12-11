@@ -123,7 +123,8 @@ const correctiveCases: ClinicalCase[] = [
     title: "Posterior Bite Collapse Rehabilitation",
     subtitle: "Vertical Dimension Restoration",
     descriptor: "Uneven occlusal plane and posterior collapse. Implant-supported reconstruction with vertical dimension restoration.",
-    imagePairs: [{ beforeImg: case7Before, afterImg: case7After }],
+    // The two case 7 files are named the wrong way round; the healing-abutment photo is the before.
+    imagePairs: [{ beforeImg: case7After, afterImg: case7Before }],
     details: [
       { label: "Occlusal Instability", text: "Progressive posterior tooth loss and occlusal plane discrepancy had resulted in bite collapse, uneven loading, and compensatory wear patterns across the remaining dentition. The patient experienced chronic jaw fatigue and functional limitation." },
       { label: "Rehabilitation Strategy", text: "Implant placement in strategic posterior positions re-established vertical support. Full-coverage restorations were sequenced to rebuild the occlusal plane, restore vertical dimension, and redistribute functional forces symmetrically." },
@@ -207,7 +208,7 @@ const ClinicalCases = () => {
             <p className="font-body text-sm md:text-[15px] text-white/85 font-light leading-[1.85] max-w-lg mx-auto mb-10">
               See before-and-after photos and learn what each treatment involved.
             </p>
-            <a href="#featured-cases" className="inline-block px-10 py-4 border border-white/25 text-white/85 font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-white/10 hover:border-white/40">
+            <a href="#featured-cases" className="inline-block px-10 py-4 border border-white/25 text-white/85 font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-white/10 hover:border-white/40">
               View Before and After Photos
             </a>
           </motion.div>
