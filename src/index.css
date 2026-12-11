@@ -231,3 +231,8 @@
    sans body face never goes below regular weight. Display serif keeps its
    light weight for headings. */
 .font-body.font-light { font-weight: 400; }
+
+/* Room for the fixed Call / Book bar on phones and tablets. */
+@media (max-width: 1279px) {
+  body { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+}

@@ -1,8 +1,11 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect, useRef } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import BrandLockup from "@/components/BrandLockup";
+import { practiceLocations } from "@/data/practiceLocations";
+
+const hamilton = practiceLocations[0];
 
 interface NavLink {
   to: string;
@@ -152,7 +155,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
         aria-label="Main navigation"
         className={`sticky top-0 z-50 border-b pt-[env(safe-area-inset-top)] ${dark ? "border-white/15 bg-navy text-white" : "border-divider bg-background text-navy"}`}
       >
-        <div className="luxury-container relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[168px_minmax(0,1fr)_44px] xl:gap-4 xl:px-10">
+        <div className="luxury-container relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[168px_minmax(0,1fr)_auto] xl:gap-4 xl:px-10">
           <Link
             to="/"
             className="flex justify-start transition-opacity duration-300 hover:opacity-80 xl:hidden"
@@ -242,10 +245,18 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
             ))}
           </div>
 
-          {/* Desktop signature mark, deliberately separated from the wordmark. */}
+          {/* Desktop phone and signature mark. */}
+          <div className="hidden items-center justify-end gap-5 xl:flex">
+          <a
+            href={hamilton.telephone}
+            className={`inline-flex items-center gap-2 whitespace-nowrap font-body text-sm font-medium ${dark ? "text-white" : "text-navy"} hover:underline underline-offset-4`}
+          >
+            <Phone aria-hidden="true" size={15} strokeWidth={1.8} />
+            {hamilton.phone}
+          </a>
           <Link
             to="/"
-            className="hidden justify-end transition-opacity duration-300 hover:opacity-80 xl:flex"
+            className="flex justify-end transition-opacity duration-300 hover:opacity-80"
             aria-label="AP implant monogram, home"
           >
             <img
@@ -258,6 +269,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
               style={{ filter: monogramFilter }}
             />
           </Link>
+          </div>
 
           {/* Mobile menu toggle */}
           <button
@@ -275,6 +287,17 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
           </button>
         </div>
       </nav>
+
+      {/* Phone and tablet: call or book from anywhere on the page. */}
+      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-divider bg-background/95 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] backdrop-blur xl:hidden">
+        <a href={hamilton.telephone} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-navy font-body text-sm font-medium text-navy">
+          <Phone aria-hidden="true" size={16} strokeWidth={1.8} />
+          Call {hamilton.phone}
+        </a>
+        <Link to="/contact" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-navy font-body text-sm font-medium text-primary-foreground">
+          Book a consultation
+        </Link>
+      </div>
 
       <dialog
         ref={mobileMenu}

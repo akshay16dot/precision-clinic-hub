@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
 import drParmar from "@/assets/dr-parmar-portrait.png";
 
-const credentials = [
-  "Board-Certified Prosthodontist",
-  "Dental Implant & Full-Arch Specialist",
-  "Veneers & Smile Reconstruction",
-  "Complex Full-Mouth Rehabilitation",
-  "Maxillofacial Prosthetic Care",
-  "Former Teaching Faculty, NYU Prosthodontics",
+const reasons = [
+  { title: "Board-certified specialist", detail: "Diplomate of the American Board of Prosthodontics, and a Fellow of the American College of Prosthodontists." },
+  { title: "Face and jaw reconstruction", detail: "Fellowship-trained at Memorial Sloan Kettering in prosthetics after cancer and trauma. Fellow, American Academy of Maxillofacial Prosthetics." },
+  { title: "One specialist, start to finish", detail: "The same doctor plans your case, places the implants and makes the final teeth. Nothing gets lost between offices." },
+  { title: "In-house digital design and fabrication", detail: "Your teeth are scanned, designed and made under one roof, so fit, shape and shade are checked at every step." },
+  { title: "Premium implant systems", detail: "Straumann and MegaGen implants. Dr. Parmar is a Key Opinion Leader for MegaGen." },
+  { title: "Teaches other dentists", detail: "Creator of the STABLE Protocol for immediate implants, taught in the US and India. Former NYU prosthodontics faculty." },
 ];
 
 const AuthoritySection = () => {
@@ -20,7 +20,7 @@ const AuthoritySection = () => {
       }}
     >
       <div className="luxury-container">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-[2fr_3fr] gap-10 lg:gap-14 items-center max-w-6xl mx-auto">
           {/* Portrait with immersive blend */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -61,28 +61,27 @@ const AuthoritySection = () => {
             transition={{ duration: 1 }}
           >
             <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
-              Meet Dr. Parmar
+              Why patients choose Dr. Parmar
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-2">
               Specialist Care You <span className="italic">Can Trust</span>
             </h2>
-            <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-8 max-w-md">
-              A board-certified prosthodontist with advanced training in implants, full-arch rehabilitation, and complex restorative care, focused on results that look natural and hold up over time.
+            <p className="font-body text-sm text-charcoal-light leading-relaxed mb-6 max-w-md">
+              Advanced implant, aesthetic and maxillofacial prosthodontics, focused on results that look natural and hold up over time.
             </p>
 
-            <div className="space-y-4">
-              {credentials.map((item, i) => (
+            <div className="grid gap-x-8 sm:grid-cols-2">
+              {reasons.map((item, i) => (
                 <motion.div
-                  key={i}
+                  key={item.title}
                   initial={{ opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: i * 0.08 }}
-                  className="border-b border-divider pb-4"
+                  transition={{ duration: 0.5, delay: i * 0.06 }}
+                  className="border-t border-divider py-4"
                 >
-                  <p className="font-display text-lg md:text-xl font-light text-charcoal">
-                    {item}
-                  </p>
+                  <h3 className="font-display text-lg font-normal leading-snug text-navy">{item.title}</h3>
+                  <p className="mt-1 font-body text-sm leading-relaxed text-charcoal-light">{item.detail}</p>
                 </motion.div>
               ))}
             </div>

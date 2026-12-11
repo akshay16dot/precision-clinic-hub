@@ -215,7 +215,7 @@ const About = () => {
               { title: "Board Member", detail: "American College of Prosthodontists Education Foundation (ACPEF)" },
               { title: "Meeting Organizer", detail: "American Academy of Maxillofacial Prosthetics (AAMP)" },
               { title: "International Educator & Lecturer", detail: "USA & India" },
-              { title: "Key Opinion Leader (KOL)", detail: "Implant & Dental Lab and Technology Industry" },
+              { title: "Key Opinion Leader (KOL)", detail: "MegaGen Implant" },
             ].map((item, i) => (
               <motion.div
                 key={i}

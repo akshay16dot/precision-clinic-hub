@@ -24,8 +24,8 @@ const GoogleReviewSection = ({ limit }: { limit?: number }) => (
     <div className="luxury-container">
       <div className="max-w-2xl mx-auto text-center mb-10">
         <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4">From Google &amp; Zocdoc</p>
-        <h2 id="public-reviews-heading" className="font-display text-3xl md:text-4xl font-light text-navy">Patient reviews of Dr. Akshay Parmar</h2>
-        <p className="font-body text-sm text-charcoal-light leading-relaxed mt-4">Selected public review excerpts about implant treatment, restorative care and the experience of seeing Dr. Parmar.</p>
+        <h2 id="public-reviews-heading" className="font-display text-3xl md:text-4xl font-light text-navy">“Perfectionist.” “Comfortable.” “Compassion.”</h2>
+        <p className="font-body text-sm text-charcoal-light leading-relaxed mt-4">Words patients used in their own reviews of Dr. Akshay Parmar.</p>
       </div>
       <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
         {(limit ? excerpts.slice(0, limit) : excerpts).map((review) => (

@@ -4,13 +4,20 @@ import fullArchFeature from "@/assets/full-arch-restoration-feature.webp";
 import ConsultationLink from "@/components/ConsultationLink";
 import { consultInfo } from "@/data/practiceLocations";
 
+const trustPoints = [
+  "Fellow, American College of Prosthodontists",
+  "Implants, All-on-X, veneers and facial prosthetics",
+  "In-house digital design and fabrication",
+  "Fellowship-trained at Memorial Sloan Kettering",
+];
+
 const HeroSection = () => (
   <section className="relative overflow-hidden bg-background lg:grid lg:grid-cols-[54%_46%]">
     <div className="mx-auto flex w-full max-w-2xl flex-col justify-center px-5 pb-8 pt-7 sm:px-10 sm:py-12 lg:px-14 lg:py-20 xl:px-20">
       <div className="grid grid-cols-[minmax(0,1fr)_88px] items-center gap-3 sm:grid-cols-[minmax(0,1fr)_112px] lg:block">
         <div>
           <p className="mb-2 font-body text-xs font-medium leading-relaxed text-charcoal-light sm:mb-4">
-            Board-Certified Prosthodontist · New Jersey
+            Board-Certified Oral &amp; Maxillofacial Prosthodontist · Hamilton, NJ
           </p>
           <h1 className="font-display text-[clamp(2rem,7vw,3.5rem)] font-light leading-[1.04] tracking-tight text-navy lg:text-6xl">
             Dr. Akshay <span className="italic">Parmar.</span>
@@ -26,10 +33,18 @@ const HeroSection = () => (
         />
       </div>
 
-      <p className="mb-4 mt-4 max-w-md font-body text-base leading-relaxed text-charcoal-light sm:mb-5 sm:mt-6">
+      <p className="mt-4 max-w-md font-body text-base leading-relaxed text-charcoal-light sm:mt-6">
         One specialist plans, places and restores your treatment, start to finish.
-        Implants, veneers and full-mouth care in Hamilton, New Jersey.
       </p>
+
+      <ul className="mb-5 mt-4 max-w-md space-y-2 font-body text-sm leading-snug text-navy sm:mb-6">
+        {trustPoints.map((point) => (
+          <li key={point} className="flex gap-3">
+            <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" />
+            <span>{point}</span>
+          </li>
+        ))}
+      </ul>
 
       <div className="flex flex-col items-start gap-1 sm:gap-3">
         <ConsultationLink className="w-full sm:w-auto" />
