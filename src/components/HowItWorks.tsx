@@ -4,18 +4,18 @@ import { motion } from "framer-motion";
 const steps = [
   {
     num: "01",
-    title: "Consult",
-    body: "Talk through your goals and review your options with Dr. Parmar.",
+    title: "First visit: talk",
+    body: "We listen, understand what you want, and help you learn your options. No scans, no pressure.",
   },
   {
     num: "02",
-    title: "Plan",
-    body: "Review the treatment steps and costs before deciding how to proceed.",
+    title: "Second visit: plan",
+    body: "3D scans and a CBCT, then your treatment is designed digitally and you book with clear steps and costs.",
   },
   {
     num: "03",
-    title: "Rebuild",
-    body: "Dr. Parmar coordinates your care and follow-up with the team in Hamilton.",
+    title: "Treatment",
+    body: "Planned, placed and finished by one specialist, with your teeth designed and made in-house.",
   },
 ];
 
@@ -24,8 +24,7 @@ const HowItWorks = () => {
     <section
       className="section-padding"
       style={{
-        background:
-          "linear-gradient(180deg, hsl(40 15% 97%) 0%, hsl(40 12% 95%) 100%)",
+        background: "hsl(var(--background))",
       }}
     >
       <div className="luxury-container">

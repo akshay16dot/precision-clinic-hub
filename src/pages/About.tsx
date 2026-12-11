@@ -72,7 +72,7 @@ const About = () => {
               <div className="w-10 h-px bg-navy mb-8" />
 
               <p className="font-body text-base text-charcoal-light leading-relaxed mb-8">
-                Dr. Parmar is a board-certified prosthodontist who helps patients replace missing teeth, rebuild their bite, and restore their smile. He sees patients in Hamilton, New Jersey, and also works as an associate at Dental Associates of Jersey City.
+                Dr. Parmar is a board-certified prosthodontist who helps patients replace missing teeth, rebuild their bite, and restore their smile. He sees patients in Hamilton, New Jersey.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">

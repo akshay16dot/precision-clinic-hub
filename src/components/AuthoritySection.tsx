@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import drParmar from "@/assets/dr-parmar-portrait.png";
 
 const reasons = [
-  { title: "Board-certified specialist", detail: "Diplomate of the American Board of Prosthodontics, and a Fellow of the American College of Prosthodontists." },
+  { title: "Trained as a dentist twice", detail: "Qualified in India in 2010, then again in the US, before specialty training. Board-certified prosthodontist and Fellow of the American College of Prosthodontists." },
   { title: "Face and jaw reconstruction", detail: "Fellowship-trained at Memorial Sloan Kettering in prosthetics after cancer and trauma. Fellow, American Academy of Maxillofacial Prosthetics." },
   { title: "One specialist, start to finish", detail: "The same doctor plans your case, places the implants and makes the final teeth. Nothing gets lost between offices." },
   { title: "In-house digital design and fabrication", detail: "Your teeth are scanned, designed and made under one roof, so fit, shape and shade are checked at every step." },

@@ -45,7 +45,6 @@ const PageFooter = () => {
             </a>
             <div className="font-body text-xs text-primary-foreground/75 space-y-3 leading-relaxed">
               <p>Hamilton · 1544 Kuser Road, Suite C3<br /><a href="tel:+16095851616" className="underline">(609) 585-1616</a> · <Link to="/locations/hamilton" className="underline">Location details</Link></p>
-              <p>Also seeing patients as an associate at Dental Associates of Jersey City · <a href="tel:+12014330773" className="underline">(201) 433-0773</a></p>
             </div>
           </div>
 
