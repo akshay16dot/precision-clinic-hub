@@ -5,8 +5,8 @@ import ConsultationLink from "@/components/ConsultationLink";
 import { consultInfo } from "@/data/practiceLocations";
 
 const trustPoints = [
-  "Fellow, American College of Prosthodontists",
-  "Implants, All-on-X, veneers and facial prosthetics",
+  "Led by Dr. Akshay Parmar, board-certified prosthodontist",
+  "Straumann and MegaGen implant systems",
   "In-house digital design and fabrication",
   "Fellowship-trained at Memorial Sloan Kettering",
 ];
@@ -17,10 +17,10 @@ const HeroSection = () => (
       <div className="grid grid-cols-[minmax(0,1fr)_88px] items-center gap-3 sm:grid-cols-[minmax(0,1fr)_112px] lg:block">
         <div>
           <p className="mb-2 font-body text-xs font-medium leading-relaxed text-charcoal-light sm:mb-4">
-            Board-Certified Oral &amp; Maxillofacial Prosthodontist · Hamilton, NJ
+            Hamilton, New Jersey
           </p>
           <h1 className="font-display text-[clamp(2rem,7vw,3.5rem)] font-light leading-[1.04] tracking-tight text-navy lg:text-6xl">
-            Dr. Akshay <span className="italic">Parmar.</span>
+            Restoring what you’ve lost, <span className="italic text-brass">with heart.</span>
           </h1>
         </div>
         <img
@@ -34,7 +34,7 @@ const HeroSection = () => (
       </div>
 
       <p className="mt-4 max-w-md font-body text-base leading-relaxed text-charcoal-light sm:mt-6">
-        One specialist plans, places and restores your treatment, start to finish.
+        Implants, full-arch teeth, veneers and facial prosthetics, planned, placed and finished by one specialist.
       </p>
 
       <ul className="mb-5 mt-4 max-w-md space-y-2 font-body text-sm leading-snug text-navy sm:mb-6">

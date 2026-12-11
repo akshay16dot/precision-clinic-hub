@@ -59,6 +59,7 @@ export default {
         "warm-white": "hsl(var(--warm-white))",
         "warm-gray": "hsl(var(--warm-gray))",
         gold: "hsl(var(--gold-accent))",
+        moss: "hsl(var(--moss))",
         divider: "hsl(var(--divider))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",

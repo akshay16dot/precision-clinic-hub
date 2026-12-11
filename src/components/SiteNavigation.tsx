@@ -3,6 +3,7 @@ import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import BrandLockup from "@/components/BrandLockup";
+import MerakiMark from "@/components/MerakiMark";
 import { practiceLocations } from "@/data/practiceLocations";
 
 const hamilton = practiceLocations[0];
@@ -113,7 +114,6 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
   const mobileMenu = useRef<HTMLDialogElement>(null);
 
   const navText = dark ? "text-white/85 hover:text-white" : "text-navy/80 hover:text-navy";
-  const monogramFilter = dark ? "brightness(0) invert(1)" : "brightness(0) saturate(100%) invert(16%) sepia(18%) saturate(1704%) hue-rotate(178deg) brightness(88%) contrast(91%)";
 
   useEffect(() => {
     mobileMenu.current?.close();
@@ -155,21 +155,13 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
         aria-label="Main navigation"
         className={`sticky top-0 z-50 border-b pt-[env(safe-area-inset-top)] ${dark ? "border-white/15 bg-navy text-white" : "border-divider bg-background text-navy"}`}
       >
-        <div className="luxury-container relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[168px_minmax(0,1fr)_auto] xl:gap-4 xl:px-10">
+        <div className="luxury-container relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[300px_minmax(0,1fr)_auto] xl:gap-4 xl:px-10">
           <Link
             to="/"
             className="flex justify-start transition-opacity duration-300 hover:opacity-80 xl:hidden"
-            aria-label="AP implant monogram, home"
+            aria-label="Meraki, home"
           >
-            <img
-              src="/ap-implant-mark.svg?v=13"
-              alt=""
-              aria-hidden="true"
-              width="508"
-              height="501"
-              className="h-9 w-9 object-contain sm:h-10 sm:w-10"
-              style={{ filter: monogramFilter }}
-            />
+            <MerakiMark inverted={dark} className="h-10 w-auto" />
           </Link>
 
           <Link
@@ -254,21 +246,6 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
             <Phone aria-hidden="true" size={15} strokeWidth={1.8} />
             {hamilton.phone}
           </a>
-          <Link
-            to="/"
-            className="flex justify-end transition-opacity duration-300 hover:opacity-80"
-            aria-label="AP implant monogram, home"
-          >
-            <img
-              src="/ap-implant-mark.svg?v=13"
-              alt=""
-              aria-hidden="true"
-              width="508"
-              height="501"
-              className="h-10 w-10 object-contain xl:h-11 xl:w-11"
-              style={{ filter: monogramFilter }}
-            />
-          </Link>
           </div>
 
           {/* Mobile menu toggle */}
@@ -294,7 +271,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
           <Phone aria-hidden="true" size={16} strokeWidth={1.8} />
           Call {hamilton.phone}
         </a>
-        <Link to="/contact" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-navy font-body text-sm font-medium text-primary-foreground">
+        <Link to="/contact" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss font-body text-sm font-semibold text-navy">
           Book a consultation
         </Link>
       </div>

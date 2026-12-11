@@ -2,6 +2,7 @@ import GoogleReviewSection from "@/components/GoogleReviewSection";
 import SiteNavigation from "@/components/SiteNavigation";
 import HeroSection from "@/components/HeroSection";
 import CredentialStrip from "@/components/CredentialStrip";
+import QuoteBand from "@/components/QuoteBand";
 import HowItWorks from "@/components/HowItWorks";
 import MaxfacStrip from "@/components/MaxfacStrip";
 import AuthoritySection from "@/components/AuthoritySection";
@@ -22,6 +23,7 @@ const Index = () => {
       <SiteNavigation />
       <HeroSection />
       <CredentialStrip />
+      <QuoteBand />
       <ServicesSection />
       <GallerySection />
       <GoogleReviewSection limit={4} />

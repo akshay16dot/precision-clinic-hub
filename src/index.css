@@ -5,46 +5,47 @@
 @layer base {
   :root {
     color-scheme: only light;
-    --background: 40 33% 96%;
-    --foreground: 220 15% 20%;
+    --background: 43 41% 97%;
+    --foreground: 132 5% 18%;
 
-    --card: 40 15% 96%;
-    --card-foreground: 220 15% 20%;
+    --card: 43 41% 97%;
+    --card-foreground: 132 5% 18%;
 
     --popover: 40 20% 98%;
-    --popover-foreground: 220 15% 20%;
+    --popover-foreground: 132 5% 18%;
 
-    --primary: 220 45% 18%;
+    --primary: 150 31% 18%;
     --primary-foreground: 40 20% 98%;
 
-    --secondary: 40 12% 94%;
-    --secondary-foreground: 220 15% 20%;
+    --secondary: 44 28% 92%;
+    --secondary-foreground: 132 5% 18%;
 
-    --muted: 40 10% 93%;
-    --muted-foreground: 220 10% 36%;
+    --muted: 44 28% 92%;
+    --muted-foreground: 144 5% 36%;
 
-    --accent: 220 45% 18%;
+    --accent: 150 31% 18%;
     --accent-foreground: 40 20% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 220 15% 88%;
-    --input: 220 15% 88%;
-    --ring: 220 45% 18%;
+    --border: 42 24% 86%;
+    --input: 42 24% 86%;
+    --ring: 150 31% 18%;
 
     --radius: 0.5rem;
 
     /* Custom tokens */
-    --navy: 220 45% 18%;
-    --navy-light: 220 35% 30%;
-    --charcoal: 220 15% 20%;
-    --charcoal-light: 220 11% 32%;
-    --warm-white: 40 33% 96%;
-    --warm-gray: 38 28% 91%;
-    --gold-accent: 38 40% 54%;
-    --divider: 36 20% 86%;
-    --brass-deep: 38 45% 34%;
+    --navy: 150 31% 18%;
+    --navy-light: 149 18% 30%;
+    --charcoal: 132 5% 18%;
+    --charcoal-light: 144 5% 33%;
+    --warm-white: 43 41% 97%;
+    --warm-gray: 44 28% 92%;
+    --gold-accent: 33 42% 63%;
+    --divider: 42 24% 86%;
+    --brass-deep: 25 35% 31%;
+    --moss: 67 43% 59%;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
