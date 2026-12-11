@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import InstagramLinks from "@/components/InstagramLinks";
 
 import case1After from "@/assets/case1-after.png";
 import case1Before from "@/assets/case1-before.png";
@@ -122,15 +123,9 @@ const GallerySection = () => {
             >
               View All Clinical Work
             </Link>
-            <a
-              href="https://www.instagram.com/dr.akshayparmar/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
-            >
-              More Transformations on Instagram →
-            </a>
           </div>
+          <p className="mt-10 font-body text-xs uppercase tracking-[0.12em] text-brass">More on Instagram</p>
+          <InstagramLinks className="mx-auto mt-4 max-w-xl" />
         </motion.div>
       </div>
     </section>

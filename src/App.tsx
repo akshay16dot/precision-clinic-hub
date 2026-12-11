@@ -11,6 +11,7 @@ import { lazy, Suspense } from "react";
 
 import ConsultationTracking from "@/components/ConsultationTracking";
 import MerakiIntro from "@/components/MerakiIntro";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const Index = lazy(() => import("./pages/Index"));
 const DentalImplants = lazy(() => import("./pages/DentalImplants"));
@@ -62,6 +63,7 @@ const App = () => (
       <Router>
         <ConsultationTracking />
         <MerakiIntro />
+        <ScrollReveal />
         <Suspense fallback={<div className="min-h-screen bg-background" aria-hidden="true" />}>
         <Routes>
           <Route path="/" element={<Index />} />

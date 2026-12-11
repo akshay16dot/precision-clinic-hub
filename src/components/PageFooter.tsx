@@ -1,18 +1,9 @@
 import { Link } from "react-router-dom";
 import BrandLockup from "@/components/BrandLockup";
 import { consultInfo } from "@/data/practiceLocations";
+import InstagramLinks from "@/components/InstagramLinks";
 
 const professionalLinks = [
-  {
-    name: "Dr. Akshay Parmar",
-    description: "Clinical Work & Insights",
-    url: "https://www.instagram.com/dr.akshayparmar/",
-  },
-  {
-    name: "Parmar Smiles (Instagram)",
-    description: "Patient Stories & Smile Transformations",
-    url: "https://www.instagram.com/parmarsmiles/",
-  },
   {
     name: "Parmar Smiles (YouTube)",
     description: "Patient Education",
@@ -47,6 +38,10 @@ const PageFooter = () => {
             <div className="font-body text-xs text-primary-foreground/75 space-y-3 leading-relaxed">
               <p>Hamilton · 1544 Kuser Road, Suite C3<br /><a href="tel:+16095851616" className="underline">(609) 585-1616</a> · <Link to="/locations/hamilton" className="underline">Location details</Link></p>
               <p className="italic text-primary-foreground/60">{consultInfo.short}</p>
+            </div>
+            <div className="mx-auto mt-6 max-w-md text-left md:mx-0">
+              <p className="mb-3 font-body text-xs uppercase tracking-[0.12em] text-primary-foreground/85">Follow on Instagram</p>
+              <InstagramLinks onDark className="sm:grid-cols-1 lg:grid-cols-1" />
             </div>
           </div>
 
