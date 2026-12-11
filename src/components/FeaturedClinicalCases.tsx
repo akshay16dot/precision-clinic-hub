@@ -74,7 +74,6 @@ const FeaturedClinicalCases = () => (
   <section id="featured-cases" aria-labelledby="featured-cases-heading" className="scroll-mt-2 bg-background px-4 py-9 sm:px-6 md:py-16">
     <div className="mx-auto max-w-5xl">
       <h2 id="featured-cases-heading" className="font-display text-3xl text-navy md:text-4xl">Featured treatment cases</h2>
-      <p className="mt-2 text-sm text-charcoal-light">Original images of our own patients. Individual results differ.</p>
       <div className="mt-6 divide-y divide-divider border-y border-divider">
         {cases.map((clinicalCase) => (
           <article

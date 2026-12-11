@@ -82,6 +82,7 @@ const PageFooter = () => {
         <div className="mt-12 pt-6 border-t border-primary-foreground/15">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
             <p className="font-body text-xs text-primary-foreground/85 tracking-wide">© {new Date().getFullYear()} Meraki · Dr. Akshay Parmar, Prosthodontist</p>
+            <p className="font-body text-xs text-primary-foreground/85">Clinical photographs are original images of our own patients. Individual results differ.</p>
             <p className="font-body text-xs text-primary-foreground/85">All rights reserved.</p>
           </div>
         </div>

@@ -99,9 +99,6 @@ const GallerySection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center mt-12 md:mt-14"
         >
-          <p className="font-body text-sm text-charcoal-light mb-5 max-w-md mx-auto leading-relaxed">
-            Original images of our own patients. Individual results differ.
-          </p>
           <div className="flex items-center justify-center gap-8 flex-wrap">
             <Link
               to="/clinical-cases"

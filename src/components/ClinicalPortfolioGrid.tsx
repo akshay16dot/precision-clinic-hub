@@ -89,10 +89,6 @@ const ClinicalPortfolioGrid = () => {
           </motion.div>
         ))}
       </div>
-
-      <p className="mx-auto mt-10 max-w-2xl text-center font-body text-xs font-light leading-relaxed text-charcoal-light">
-        Original images of our own patients, treated by Dr. Parmar. Individual results differ.
-      </p>
     </div>
   );
 };
