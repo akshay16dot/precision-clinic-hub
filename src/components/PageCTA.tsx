@@ -27,7 +27,7 @@ const PageCTA = ({
           <h2 className="font-display text-4xl md:text-5xl font-light text-primary-foreground mb-6">
             {title}
           </h2>
-          <p className="font-body text-sm md:text-base text-primary-foreground/70 font-light max-w-xl mx-auto mb-14">
+          <p className="font-body text-sm md:text-base text-primary-foreground/85 font-light max-w-xl mx-auto mb-14">
             {description}
           </p>
           <ConsultationLink onDark label={buttonText} to={buttonLink} />

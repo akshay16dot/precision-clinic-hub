@@ -43,7 +43,7 @@ export const ClinicalPage = ({
           transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl mx-auto text-center"
         >
-          <p className="font-body text-[10px] tracking-[0.34em] uppercase text-charcoal-light mb-7">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-7">
             {eyebrow}
           </p>
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.12] mb-7">
@@ -94,7 +94,7 @@ export const Section = ({
     <div className="luxury-container px-6 md:px-8">
       <motion.div {...fade} transition={{ duration: 0.7 }} className="max-w-2xl mx-auto">
         {eyebrow && (
-          <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
             {eyebrow}
           </p>
         )}
@@ -147,7 +147,7 @@ export const List = ({ items }: { items: ReactNode[] }) => (
 export const Note = ({ label, children }: { label?: string; children: ReactNode }) => (
   <div className="border-l-2 border-navy/25 pl-5 md:pl-6 py-1 my-6">
     {label && (
-      <p className="font-body text-[10px] tracking-[0.24em] uppercase text-navy/55 mb-2.5">
+      <p className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 mb-2.5">
         {label}
       </p>
     )}
@@ -170,10 +170,10 @@ export const RefTable = ({
   <div className="my-7">
     <div className="border border-divider rounded-sm overflow-hidden bg-white/60">
       <div className="grid grid-cols-[1fr_1.4fr] gap-0 bg-navy/[0.04] border-b border-divider">
-        <div className="px-4 py-3 font-body text-[9.5px] tracking-[0.18em] uppercase text-charcoal-light">
+        <div className="px-4 py-3 font-body text-xs tracking-[0.08em] uppercase text-charcoal-light">
           {head[0]}
         </div>
-        <div className="px-4 py-3 font-body text-[9.5px] tracking-[0.18em] uppercase text-charcoal-light border-l border-divider">
+        <div className="px-4 py-3 font-body text-xs tracking-[0.08em] uppercase text-charcoal-light border-l border-divider">
           {head[1]}
         </div>
       </div>
@@ -190,7 +190,7 @@ export const RefTable = ({
       ))}
     </div>
     {caption && (
-      <p className="font-body text-[11.5px] text-charcoal-light/65 font-light italic mt-3 leading-relaxed">
+      <p className="font-body text-[13px] text-charcoal-light/90 font-light italic mt-3 leading-relaxed">
         {caption}
       </p>
     )}
@@ -239,12 +239,12 @@ export const PageCTA = ({
         </p>
         <Link
           to="/contact"
-          className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[11.5px] tracking-[0.22em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
+          className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
         >
           Request a Consultation
         </Link>
         {note && (
-          <p className="font-body text-[12px] text-charcoal-light/60 font-light mt-6 leading-relaxed">
+          <p className="font-body text-[12px] text-charcoal-light/90 font-light mt-6 leading-relaxed">
             {note}
           </p>
         )}
@@ -258,7 +258,7 @@ export const RelatedPages = ({ links }: { links: { to: string; label: string }[]
   <section className="py-12 md:py-16" style={{ background: "hsl(40 20% 98%)" }}>
     <div className="luxury-container px-6 md:px-8">
       <motion.div {...fade} transition={{ duration: 0.6 }} className="max-w-2xl mx-auto">
-        <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-6 text-center">
+        <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6 text-center">
           Related
         </p>
         <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
@@ -266,7 +266,7 @@ export const RelatedPages = ({ links }: { links: { to: string; label: string }[]
             <Link
               key={i}
               to={l.to}
-              className="font-body text-[11.5px] tracking-[0.14em] uppercase text-navy/65 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
+              className="font-body text-[13px] tracking-[0.14em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
             >
               {l.label}
             </Link>

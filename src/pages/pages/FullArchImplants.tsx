@@ -114,7 +114,7 @@ const FullArchImplants = () => {
               transition={{ duration: 0.8 }}
               className="text-center px-6 md:px-10 lg:px-14 py-8 md:py-0 max-w-lg mx-auto"
             >
-              <p className="font-body text-xs tracking-[0.35em] uppercase mb-6" style={{ color: 'hsl(30 6% 50%)' }}>
+              <p className="font-body text-xs tracking-[0.12em] uppercase mb-6" style={{ color: 'hsl(30 6% 50%)' }}>
                 Precision Prosthetics
               </p>
               <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight leading-[0.95]" style={{ color: 'hsl(40 15% 92%)' }}>
@@ -176,7 +176,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-3xl mx-auto text-center mb-14 md:mb-18">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Patient Guide
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy mb-8">
@@ -248,7 +248,7 @@ const FullArchImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               No templates. No shortcuts. Individualized design.
             </p>
           </motion.div>
@@ -266,7 +266,7 @@ const FullArchImplants = () => {
 
           {/* Row 1 – Clinical Transformation */}
           <motion.div {...fadeUp} transition={{ duration: 0.6 }} className="max-w-5xl mx-auto">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Clinical Transformation
             </p>
           </motion.div>
@@ -327,7 +327,7 @@ const FullArchImplants = () => {
 
           {/* Row 3 – Precision Rehabilitation */}
           <motion.div {...fadeUp} transition={{ duration: 0.6, delay: 0.2 }} className="max-w-5xl mx-auto">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Precision Rehabilitation
             </p>
           </motion.div>
@@ -364,7 +364,7 @@ const FullArchImplants = () => {
       <section className="py-24 md:py-36" style={{ background: 'linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 15% 96%) 100%)' }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Your Treatment Journey
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -385,7 +385,7 @@ const FullArchImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Precision replaces uncertainty.
             </p>
           </motion.div>
@@ -442,7 +442,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Clinical Indications
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -474,7 +474,7 @@ const FullArchImplants = () => {
       <section className="py-24 md:py-36" style={{ background: 'linear-gradient(180deg, hsl(40 18% 97%) 0%, hsl(40 12% 95%) 100%)' }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Your Treatment Journey
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -498,7 +498,7 @@ const FullArchImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Clarity replaces uncertainty.
             </p>
           </motion.div>
@@ -509,7 +509,7 @@ const FullArchImplants = () => {
       <section className="py-24 md:py-36" style={{ background: 'linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96%) 100%)' }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Clinical Expertise
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -527,7 +527,7 @@ const FullArchImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Diagnosis precedes intervention.
             </p>
           </motion.div>
@@ -538,7 +538,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-warm-gray">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-3xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Treatment Philosophy
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-12">
@@ -559,7 +559,7 @@ const FullArchImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Rehabilitation Outcomes
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -591,7 +591,7 @@ const FullArchImplants = () => {
       <section className="py-14 md:py-20 px-6 md:px-8 bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-7">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-7">
               Before You Decide
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3.5">
@@ -603,7 +603,7 @@ const FullArchImplants = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[11px] tracking-[0.16em] uppercase text-navy/65 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>
@@ -619,7 +619,7 @@ const FullArchImplants = () => {
       <section className="py-28 md:py-40" style={{ background: 'linear-gradient(180deg, hsl(40 18% 97%) 0%, hsl(40 12% 95%) 100%)' }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Next Step
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -634,12 +634,12 @@ const FullArchImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-12">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-12">
               Every recommendation is diagnosis-driven.
             </p>
             <a
               href="/contact"
-              className="inline-block font-body text-xs tracking-[0.3em] uppercase border border-navy/30 text-navy px-10 py-4 hover:bg-navy hover:text-warm-white transition-all duration-500"
+              className="inline-block font-body text-xs tracking-[0.12em] uppercase border border-navy/30 text-navy px-10 py-4 hover:bg-navy hover:text-warm-white transition-all duration-500"
             >
               Request a Private Consultation
             </a>

@@ -33,25 +33,25 @@ const CTASection = () => {
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 max-w-xl mx-auto mb-6">
             <Link
               to="/contact"
-              className="cta-tactile flex-1 px-6 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase font-medium transition-all duration-300 hover:opacity-90 text-center shadow-[0_8px_24px_-8px_hsl(220_30%_8%/0.4)]"
+              className="cta-tactile flex-1 px-6 py-4 bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:opacity-90 text-center shadow-[0_8px_24px_-8px_hsl(220_30%_8%/0.4)]"
             >
               Schedule Consultation
             </Link>
             <Link
               to="/clinical-assessment"
-              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
+              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
             >
               Online Assessment
             </Link>
             <Link
               to="/virtual-consultation"
-              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
+              className="cta-tactile flex-1 px-6 py-4 border border-navy/30 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground text-center"
             >
               Virtual Consult
             </Link>
           </div>
 
-          <p className="font-body text-[11px] text-charcoal-light/70 font-light">
+          <p className="font-body text-[13px] text-charcoal-light/90 font-light">
             Or call <a href="tel:+16095851616" className="text-navy hover:underline underline-offset-4">(609) 585-1616</a> &nbsp;·&nbsp; 1544 Kuser Road, Suite C3, Hamilton, NJ
           </p>
         </motion.div>

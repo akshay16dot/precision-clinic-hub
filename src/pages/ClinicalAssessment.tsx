@@ -262,7 +262,7 @@ const fadeVariants = {
 const ProgressBar = ({ current, total }: { current: number; total: number }) => (
   <div className="w-full max-w-md mx-auto mb-10">
     <div className="flex justify-between mb-2">
-      <span className="font-body text-[10px] tracking-[0.2em] uppercase text-muted-foreground">
+      <span className="font-body text-xs tracking-[0.12em] uppercase text-muted-foreground">
         Question {current} of {total}
       </span>
     </div>
@@ -333,7 +333,7 @@ const ClinicalAssessment = () => {
               className="hero-min-h flex items-center justify-center px-6"
             >
               <div className="max-w-2xl text-center pt-12 pb-16">
-                <p className="font-body text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-6">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-muted-foreground mb-6">
                   Guided Educational Tool
                 </p>
                 <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-light text-navy leading-[1.05] mb-6">
@@ -343,12 +343,12 @@ const ClinicalAssessment = () => {
                 <p className="font-body text-sm md:text-base text-muted-foreground leading-relaxed max-w-lg mx-auto mb-4">
                   This guided experience helps you understand potential treatment considerations based on your dental health concerns. Your responses will help identify relevant areas for clinical discussion.
                 </p>
-                <p className="font-body text-[11px] text-muted-foreground/60 leading-relaxed max-w-md mx-auto mb-10">
+                <p className="font-body text-[13px] text-muted-foreground/60 leading-relaxed max-w-md mx-auto mb-10">
                   This tool is educational in nature and does not constitute a diagnosis, treatment recommendation, or professional evaluation. A clinical consultation is necessary for any treatment planning.
                 </p>
                 <button
                   onClick={() => setStep("questions")}
-                  className="inline-flex items-center gap-3 px-10 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
+                  className="inline-flex items-center gap-3 px-10 py-4 bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
                 >
                   Begin Assessment
                   <ArrowRight size={14} strokeWidth={1.5} />
@@ -376,7 +376,7 @@ const ClinicalAssessment = () => {
                     {questions[currentQ].text}
                   </h2>
                   {questions[currentQ].subtext && (
-                    <p className="font-body text-[13px] text-muted-foreground/70 leading-relaxed max-w-md mx-auto">
+                    <p className="font-body text-[13px] text-muted-foreground leading-relaxed max-w-md mx-auto">
                       {questions[currentQ].subtext}
                     </p>
                   )}
@@ -404,7 +404,7 @@ const ClinicalAssessment = () => {
                 <div className="mt-10 text-center">
                   <button
                     onClick={handleBack}
-                    className="inline-flex items-center gap-2 font-body text-[11px] tracking-[0.2em] uppercase text-muted-foreground hover:text-navy transition-colors duration-300"
+                    className="inline-flex items-center gap-2 font-body text-[13px] tracking-[0.12em] uppercase text-muted-foreground hover:text-navy transition-colors duration-300"
                   >
                     <ArrowLeft size={13} strokeWidth={1.5} />
                     Back
@@ -427,7 +427,7 @@ const ClinicalAssessment = () => {
             >
               <div className="max-w-3xl mx-auto">
                 <div className="text-center mb-16">
-                  <p className="font-body text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-5">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-muted-foreground mb-5">
                     Assessment Summary
                   </p>
                   <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.05] mb-5">
@@ -445,7 +445,7 @@ const ClinicalAssessment = () => {
                   transition={{ delay: 0.15, duration: 0.5 }}
                   className="border border-navy/20 rounded-sm p-10 md:p-12 mb-6"
                 >
-                  <p className="font-body text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-4">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-muted-foreground mb-4">
                     Primary Treatment Consideration
                   </p>
                   <h3 className="font-display text-2xl md:text-3xl font-light text-navy mb-4">
@@ -458,14 +458,14 @@ const ClinicalAssessment = () => {
                   <div className="flex flex-col sm:flex-row gap-3">
                     <Link
                       to="/contact"
-                      className="inline-flex items-center justify-center gap-3 px-14 py-[18px] bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
+                      className="inline-flex items-center justify-center gap-3 px-14 py-[18px] bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
                     >
                       Schedule Consultation
                       <ArrowRight size={14} strokeWidth={1.5} />
                     </Link>
                     <Link
                       to={result.primary.link}
-                      className="inline-flex items-center justify-center gap-2 px-10 py-[18px] border border-border/60 text-muted-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy/40 hover:text-navy"
+                      className="inline-flex items-center justify-center gap-2 px-10 py-[18px] border border-border/60 text-muted-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/40 hover:text-navy"
                     >
                       {result.primary.linkLabel}
                     </Link>
@@ -475,7 +475,7 @@ const ClinicalAssessment = () => {
                 {/* Secondary Considerations */}
                 {result.secondary.length > 0 && (
                   <div className="mt-12 mb-16">
-                    <p className="font-body text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-6">
+                    <p className="font-body text-xs tracking-[0.12em] uppercase text-muted-foreground mb-6">
                       Additional Considerations
                     </p>
                     <div className="space-y-4">
@@ -491,12 +491,12 @@ const ClinicalAssessment = () => {
                             {sec.title}{" "}
                             <span className="italic">{sec.titleItalic}</span>
                           </h4>
-                          <p className="font-body text-[12px] text-muted-foreground/70 leading-relaxed mb-4">
+                          <p className="font-body text-[12px] text-muted-foreground leading-relaxed mb-4">
                             {sec.description}
                           </p>
                           <Link
                             to={sec.link}
-                            className="inline-flex items-center gap-2 font-body text-[11px] tracking-[0.2em] uppercase text-navy/70 hover:text-navy transition-colors duration-300"
+                            className="inline-flex items-center gap-2 font-body text-[13px] tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300"
                           >
                             {sec.linkLabel}
                             <ArrowRight size={12} strokeWidth={1.5} />
@@ -511,14 +511,14 @@ const ClinicalAssessment = () => {
                 <div className="text-center mt-14 pt-10 border-t border-border/30">
                   <button
                     onClick={handleRestart}
-                    className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-border/60 text-muted-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy/40 hover:text-navy"
+                    className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-border/60 text-muted-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/40 hover:text-navy"
                   >
                     Retake Assessment
                   </button>
                 </div>
 
                 {/* Disclaimer */}
-                <p className="font-body text-[10px] text-muted-foreground/50 text-center mt-14 max-w-lg mx-auto leading-relaxed">
+                <p className="font-body text-xs text-muted-foreground/50 text-center mt-14 max-w-lg mx-auto leading-relaxed">
                   This self-assessment is for educational purposes only and does not constitute a clinical diagnosis, treatment plan, or professional recommendation. All treatment decisions require in-person evaluation by a qualified dental specialist.
                 </p>
               </div>

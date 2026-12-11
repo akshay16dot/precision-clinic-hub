@@ -21,7 +21,7 @@ const LeaveReview = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-            className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light/60 mb-6"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6"
           >
             Feedback
           </motion.p>
@@ -54,7 +54,7 @@ const LeaveReview = () => {
             href="https://g.page/review"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-14 py-[18px] bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90 border border-navy"
+            className="inline-flex items-center gap-3 px-14 py-[18px] bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-90 border border-navy"
           >
             Leave a Google Review
             <ExternalLink size={14} strokeWidth={1.5} />
@@ -93,7 +93,7 @@ const LeaveReview = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.55 }}
-            className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/35 mt-10 text-center"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/35 mt-10 text-center"
           >
             Your privacy is always respected
           </motion.p>

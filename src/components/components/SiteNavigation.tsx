@@ -246,7 +246,7 @@ const SiteNavigation = () => {
                 {item.to && !item.links ? (
                   <Link
                     to={item.to}
-                    className={`px-3 xl:px-4 py-2 font-body text-[10px] xl:text-[11px] tracking-[0.2em] uppercase transition-colors duration-300 ${
+                    className={`px-3 xl:px-4 py-2 font-body text-xs xl:text-[13px] tracking-[0.12em] uppercase transition-colors duration-300 ${
                       showSolid
                         ? "text-muted-foreground hover:text-navy"
                         : "text-primary-foreground/50 hover:text-primary-foreground"
@@ -256,7 +256,7 @@ const SiteNavigation = () => {
                   </Link>
                 ) : (
                   <button
-                    className={`px-3 xl:px-4 py-2 font-body text-[10px] xl:text-[11px] tracking-[0.2em] uppercase transition-colors duration-300 ${
+                    className={`px-3 xl:px-4 py-2 font-body text-xs xl:text-[13px] tracking-[0.12em] uppercase transition-colors duration-300 ${
                       showSolid
                         ? "text-muted-foreground hover:text-navy"
                         : "text-primary-foreground/50 hover:text-primary-foreground"
@@ -281,7 +281,7 @@ const SiteNavigation = () => {
                           <button
                             key={link.label}
                             onClick={() => handleAnchorClick(link.to.replace("/", ""))}
-                            className="block w-full text-left px-5 py-3 font-body text-[11px] tracking-[0.15em] uppercase text-navy/70 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
+                            className="block w-full text-left px-5 py-3 font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
                           >
                             {link.label}
                           </button>
@@ -289,7 +289,7 @@ const SiteNavigation = () => {
                           <Link
                             key={link.label}
                             to={link.to + (link.hash || "")}
-                            className="block px-5 py-3 font-body text-[11px] tracking-[0.15em] uppercase text-navy/70 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
+                            className="block px-5 py-3 font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
                           >
                             {link.label}
                           </Link>
@@ -349,7 +349,7 @@ const SiteNavigation = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.12 + si * 0.06, duration: 0.5, ease: "easeOut" }}
                   >
-                    <p className="font-body text-[10px] tracking-[0.25em] uppercase text-primary-foreground/45 mb-7">
+                    <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-7">
                       {section.title}
                     </p>
                     <div className="space-y-4 sm:space-y-5">
@@ -385,7 +385,7 @@ const SiteNavigation = () => {
                 transition={{ delay: 0.55, duration: 0.4 }}
                 className="mt-24 pt-6 border-t border-primary-foreground/12"
               >
-                <p className="font-body text-[10px] tracking-[0.15em] uppercase text-primary-foreground/45">
+                <p className="font-body text-xs tracking-[0.08em] uppercase text-primary-foreground/45">
                   Board-Certified Prosthodontist · New Jersey
                 </p>
               </motion.div>

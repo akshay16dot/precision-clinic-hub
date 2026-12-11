@@ -60,7 +60,7 @@ const ProfessionalTestimonials = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-            className="font-body text-[10px] tracking-[0.35em] uppercase text-primary-foreground/45 mb-6"
+            className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-6"
           >
             Professional Education
           </motion.p>
@@ -76,7 +76,7 @@ const ProfessionalTestimonials = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="font-body text-xs md:text-sm text-primary-foreground/55 font-light tracking-wide"
+            className="font-body text-xs md:text-sm text-primary-foreground/85 font-light tracking-wide"
           >
             Perspectives from clinicians and course participants.
           </motion.p>
@@ -112,13 +112,13 @@ const ProfessionalTestimonials = () => {
                   "{t.quote}"
                 </p>
                 <div className="flex items-center gap-4">
-                  <span className="font-body text-[11px] tracking-[0.1em] text-charcoal font-medium">
+                  <span className="font-body text-[13px] tracking-[0.1em] text-charcoal font-medium">
                     {t.name}
                   </span>
                   {t.credential && (
                     <>
                       <span className="w-px h-3 bg-border" />
-                      <span className="font-body text-[10px] tracking-[0.15em] text-charcoal-light/50">
+                      <span className="font-body text-xs tracking-[0.08em] text-charcoal-light/90">
                         {t.credential}
                       </span>
                     </>
@@ -135,7 +135,7 @@ const ProfessionalTestimonials = () => {
         <div className="luxury-container max-w-lg">
           <div className="border-t border-divider pt-16">
             <motion.div {...fadeUp} transition={{ duration: 0.6 }}>
-              <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-8 text-center">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8 text-center">
                 Share Your Professional Perspective
               </p>
               <InquiryForm

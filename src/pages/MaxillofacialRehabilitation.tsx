@@ -134,7 +134,7 @@ const MaxillofacialRehabilitation = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="font-body text-[10px] md:text-xs tracking-[0.35em] uppercase mb-8"
+              className="font-body text-xs md:text-xs tracking-[0.12em] uppercase mb-8"
               style={{ color: "hsl(40 15% 90% / 0.35)" }}
             >
               Board-Certified Prosthodontist · Fellow, AAMP
@@ -183,7 +183,7 @@ const MaxillofacialRehabilitation = () => {
       >
         <div className="max-w-2xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 1 }}>
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-8 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8 text-center">
               Understanding Rehabilitation
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy text-center mb-14 leading-[0.95]">
@@ -223,7 +223,7 @@ const MaxillofacialRehabilitation = () => {
         <div className="relative z-10 max-w-2xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 1 }}>
             <p
-              className="font-body text-[10px] tracking-[0.35em] uppercase mb-8 text-center"
+              className="font-body text-xs tracking-[0.12em] uppercase mb-8 text-center"
               style={{ color: "hsl(40 15% 90% / 0.35)" }}
             >
               Fellowship-Trained Expertise
@@ -256,7 +256,7 @@ const MaxillofacialRehabilitation = () => {
 
 
             <p
-              className="font-body text-[10px] tracking-[0.3em] uppercase mt-16 text-center"
+              className="font-body text-xs tracking-[0.12em] uppercase mt-16 text-center"
               style={{ color: "hsl(40 15% 90% / 0.2)" }}
             >
               Patients referred by hospitals, specialists, and surgeons throughout New Jersey and neighboring states
@@ -273,7 +273,7 @@ const MaxillofacialRehabilitation = () => {
         <div className="max-w-2xl mx-auto text-center">
           <motion.div {...fadeUp} transition={{ duration: 1 }}>
             <p
-              className="font-body text-[10px] tracking-[0.35em] uppercase mb-8"
+              className="font-body text-xs tracking-[0.12em] uppercase mb-8"
               style={{ color: "hsl(40 15% 90% / 0.35)" }}
             >
               Coordinated Rehabilitation
@@ -306,7 +306,7 @@ const MaxillofacialRehabilitation = () => {
       <section className="section-padding" style={{ background: "linear-gradient(180deg, hsl(40 15% 97%) 0%, hsl(40 12% 95%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Specialized Care
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy">
@@ -339,7 +339,7 @@ const MaxillofacialRehabilitation = () => {
       <section className="section-padding" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 97%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Clinical Standards
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy">
@@ -371,7 +371,7 @@ const MaxillofacialRehabilitation = () => {
       <section className="py-14 md:py-20 px-6 md:px-8 bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-7">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-7">
               Prosthesis Types
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3.5">
@@ -384,7 +384,7 @@ const MaxillofacialRehabilitation = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[11px] tracking-[0.16em] uppercase text-navy/65 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>
@@ -403,7 +403,7 @@ const MaxillofacialRehabilitation = () => {
           <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
             <Link
               to="/maxillofacial-rehabilitation"
-              className="inline-block font-body text-[10px] tracking-[0.25em] uppercase text-navy border-b border-navy/30 pb-0.5 hover:border-navy transition-colors"
+              className="inline-block font-body text-xs tracking-[0.12em] uppercase text-navy border-b border-navy/30 pb-0.5 hover:border-navy transition-colors"
             >
               Learn About the Process
             </Link>

@@ -27,7 +27,7 @@ const IntroSection = () => {
           </p>
 
           <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto">
-            Dr. Parmar works with the clinical team at your chosen practice to coordinate evaluation, treatment and follow-up. His approach connects the surgical and restorative plan, with clear communication about each stage of care.
+            Dr. Parmar works with his clinical team in Hamilton to coordinate evaluation, treatment and follow-up. His approach connects the surgical and restorative plan, with clear communication about each stage of care.
           </p>
         </motion.div>
       </div>

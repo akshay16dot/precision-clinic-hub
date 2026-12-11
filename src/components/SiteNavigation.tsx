@@ -188,7 +188,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
                 {item.to && !item.links ? (
                   <Link
                     to={item.to}
-                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-[9px] xl:text-[10.5px] tracking-[0.18em] uppercase transition-colors duration-300 ${navText}`}
+                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-xs xl:text-xs tracking-[0.08em] uppercase transition-colors duration-300 ${navText}`}
                   >
                     {item.label}
                   </Link>
@@ -200,7 +200,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
                     onKeyDown={(event) => {
                       if (event.key === "Escape") setActiveDropdown(null);
                     }}
-                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-[9px] xl:text-[10.5px] tracking-[0.18em] uppercase transition-colors duration-300 ${navText}`}
+                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-xs xl:text-xs tracking-[0.08em] uppercase transition-colors duration-300 ${navText}`}
                   >
                     {item.label}
                   </button>
@@ -221,7 +221,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
                           <button
                             key={link.label}
                             onClick={() => handleAnchorClick(link.to.replace("/", ""))}
-                            className="block w-full text-left px-5 py-3 font-body text-[11px] tracking-[0.15em] uppercase text-navy/70 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
+                            className="block w-full text-left px-5 py-3 font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
                           >
                             {link.label}
                           </button>
@@ -229,7 +229,7 @@ const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
                           <Link
                             key={link.label}
                             to={link.to + (link.hash || "")}
-                            className="block px-5 py-3 font-body text-[11px] tracking-[0.15em] uppercase text-navy/70 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
+                            className="block px-5 py-3 font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
                           >
                             {link.label}
                           </Link>

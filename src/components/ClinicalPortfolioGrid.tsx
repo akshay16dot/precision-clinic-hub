@@ -32,7 +32,7 @@ const ClinicalPortfolioCard = ({ clinicalCase }: { clinicalCase: ClinicalPortfol
             }`}
           />
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/20 via-transparent to-transparent opacity-60" />
-          <span className="absolute left-4 top-4 bg-background/95 px-3 py-2 font-body text-[9px] uppercase tracking-[0.25em] text-navy backdrop-blur-sm">
+          <span className="absolute left-4 top-4 bg-background/95 px-3 py-2 font-body text-xs uppercase tracking-[0.12em] text-navy backdrop-blur-sm">
             {isAfter ? "After" : "Before"}
           </span>
           <div
@@ -46,7 +46,7 @@ const ClinicalPortfolioCard = ({ clinicalCase }: { clinicalCase: ClinicalPortfol
                 type="button"
                 aria-pressed={view === option}
                 onClick={() => setView(option)}
-                className={`min-h-9 px-3 font-body text-[9px] uppercase tracking-[0.18em] transition-colors ${
+                className={`min-h-9 px-3 font-body text-xs uppercase tracking-[0.08em] transition-colors ${
                   view === option
                     ? "bg-background text-navy"
                     : "text-white hover:bg-white/10"
@@ -58,7 +58,7 @@ const ClinicalPortfolioCard = ({ clinicalCase }: { clinicalCase: ClinicalPortfol
           </div>
         </div>
         <figcaption className="px-5 pb-6 pt-5 md:px-6">
-          <p className="mb-3 font-body text-[9px] uppercase tracking-[0.28em] text-charcoal-light">
+          <p className="mb-3 font-body text-xs uppercase tracking-[0.12em] text-charcoal-light">
             {clinicalCase.category}
           </p>
           <h3 className="mb-3 font-display text-2xl font-light leading-tight text-navy">
@@ -90,7 +90,7 @@ const ClinicalPortfolioGrid = () => {
         ))}
       </div>
 
-      <p className="mx-auto mt-10 max-w-2xl text-center font-body text-[11px] font-light leading-relaxed text-charcoal-light">
+      <p className="mx-auto mt-10 max-w-2xl text-center font-body text-[13px] font-light leading-relaxed text-charcoal-light">
         Actual patients treated by Dr. Parmar. Photographs are unfiltered and shown for educational purposes. Individual anatomy, treatment needs, healing, and results vary.
       </p>
     </div>

@@ -41,7 +41,7 @@ const ImmediateImplants = () => {
           className="text-center max-w-3xl mx-auto"
         >
           <p
-            className="font-body text-xs tracking-[0.4em] uppercase mb-8"
+            className="font-body text-xs tracking-[0.12em] uppercase mb-8"
             style={{ color: "hsl(30 6% 45%)" }}
           >
             Board-Certified Prosthodontist · New Jersey
@@ -66,7 +66,7 @@ const ImmediateImplants = () => {
             style={{ backgroundColor: "hsl(40 15% 92% / 0.15)" }}
           />
           <p
-            className="font-body text-xs tracking-[0.3em] uppercase mb-14"
+            className="font-body text-xs tracking-[0.12em] uppercase mb-14"
             style={{ color: "hsl(30 6% 40%)" }}
           >
             Stability is engineered, not assumed.
@@ -75,7 +75,7 @@ const ImmediateImplants = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
             <Link
               to="/contact"
-              className="inline-block font-body text-xs tracking-[0.3em] uppercase px-10 py-4 border transition-all duration-500 hover:bg-[hsl(40_15%_92%)] hover:text-[hsl(30_8%_10%)]"
+              className="inline-block font-body text-xs tracking-[0.12em] uppercase px-10 py-4 border transition-all duration-500 hover:bg-[hsl(40_15%_92%)] hover:text-[hsl(30_8%_10%)]"
               style={{
                 color: "hsl(40 15% 85%)",
                 borderColor: "hsl(40 15% 85% / 0.25)",
@@ -85,7 +85,7 @@ const ImmediateImplants = () => {
             </Link>
             <a
               href="#same-day-outcomes"
-              className="font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:opacity-70"
+              className="font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-70"
               style={{
                 color: "hsl(30 8% 55%)",
                 borderBottom: "1px solid hsl(30 8% 55% / 0.3)",
@@ -112,7 +112,7 @@ const ImmediateImplants = () => {
             transition={{ duration: 1 }}
             className="max-w-2xl mx-auto text-center"
           >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Treatment Overview
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -136,7 +136,7 @@ const ImmediateImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Modern planning makes the process more controlled than most
               patients expect.
             </p>
@@ -158,7 +158,7 @@ const ImmediateImplants = () => {
             transition={{ duration: 1 }}
             className="max-w-2xl mx-auto text-center"
           >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Patient Perspective
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -183,7 +183,7 @@ const ImmediateImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Less interruption. More continuity. Better long-term control.
             </p>
           </motion.div>
@@ -204,7 +204,7 @@ const ImmediateImplants = () => {
             transition={{ duration: 1 }}
             className="max-w-2xl mx-auto text-center"
           >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Patient Candidacy
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -228,7 +228,7 @@ const ImmediateImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               If stability can be achieved, immediate treatment is usually the
               preferred strategy.
             </p>
@@ -252,7 +252,7 @@ const ImmediateImplants = () => {
             className="max-w-2xl mx-auto text-center mb-16 md:mb-20"
           >
             <p
-              className="font-body text-xs tracking-[0.3em] uppercase mb-6"
+              className="font-body text-xs tracking-[0.12em] uppercase mb-6"
               style={{ color: "hsl(30 6% 45%)" }}
             >
               Clinical Outcomes
@@ -284,7 +284,7 @@ const ImmediateImplants = () => {
               style={{ backgroundColor: "hsl(40 15% 92% / 0.15)" }}
             />
             <p
-              className="font-body text-xs tracking-[0.3em] uppercase"
+              className="font-body text-xs tracking-[0.12em] uppercase"
               style={{ color: "hsl(30 6% 40%)" }}
             >
               Immediate does not mean rushed. It means precisely planned.
@@ -298,7 +298,7 @@ const ImmediateImplants = () => {
             className="max-w-4xl mx-auto mb-20 md:mb-28"
           >
             <p
-              className="font-body text-[10px] tracking-[0.35em] uppercase mb-5"
+              className="font-body text-xs tracking-[0.12em] uppercase mb-5"
               style={{ color: "hsl(30 6% 35%)" }}
             >
               Clinical Transformation
@@ -320,7 +320,7 @@ const ImmediateImplants = () => {
                   />
                 </div>
                 <p
-                  className="font-body text-[10px] tracking-[0.3em] uppercase text-center mt-4"
+                  className="font-body text-xs tracking-[0.12em] uppercase text-center mt-4"
                   style={{ color: "hsl(30 6% 40%)" }}
                 >
                   Before
@@ -342,7 +342,7 @@ const ImmediateImplants = () => {
                   />
                 </div>
                 <p
-                  className="font-body text-[10px] tracking-[0.3em] uppercase text-center mt-4"
+                  className="font-body text-xs tracking-[0.12em] uppercase text-center mt-4"
                   style={{ color: "hsl(30 6% 40%)" }}
                 >
                   After
@@ -358,7 +358,7 @@ const ImmediateImplants = () => {
             className="max-w-4xl mx-auto"
           >
             <p
-              className="font-body text-[10px] tracking-[0.35em] uppercase mb-5"
+              className="font-body text-xs tracking-[0.12em] uppercase mb-5"
               style={{ color: "hsl(30 6% 35%)" }}
             >
               Clinical Transformation
@@ -380,7 +380,7 @@ const ImmediateImplants = () => {
                   />
                 </div>
                 <p
-                  className="font-body text-[10px] tracking-[0.3em] uppercase text-center mt-4"
+                  className="font-body text-xs tracking-[0.12em] uppercase text-center mt-4"
                   style={{ color: "hsl(30 6% 40%)" }}
                 >
                   Before
@@ -402,7 +402,7 @@ const ImmediateImplants = () => {
                   />
                 </div>
                 <p
-                  className="font-body text-[10px] tracking-[0.3em] uppercase text-center mt-4"
+                  className="font-body text-xs tracking-[0.12em] uppercase text-center mt-4"
                   style={{ color: "hsl(30 6% 40%)" }}
                 >
                   After
@@ -427,7 +427,7 @@ const ImmediateImplants = () => {
             transition={{ duration: 1 }}
             className="max-w-2xl mx-auto text-center"
           >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Clinical Framework
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -450,7 +450,7 @@ const ImmediateImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Predictability comes from structure.
             </p>
           </motion.div>
@@ -471,7 +471,7 @@ const ImmediateImplants = () => {
             transition={{ duration: 1 }}
             className="max-w-2xl mx-auto text-center"
           >
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
               Patient Journey
             </p>
             <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
@@ -497,7 +497,7 @@ const ImmediateImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Clarity replaces uncertainty.
             </p>
           </motion.div>
@@ -510,7 +510,7 @@ const ImmediateImplants = () => {
       <section className="py-14 md:py-20 px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 15% 96%) 0%, hsl(40 18% 97%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/60 mb-7">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-7">
               Related Reading
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3.5">
@@ -522,7 +522,7 @@ const ImmediateImplants = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[11px] tracking-[0.16em] uppercase text-navy/65 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>
@@ -565,16 +565,16 @@ const ImmediateImplants = () => {
               </p>
             </div>
             <div className="w-12 h-px bg-navy/20 mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light/60 mb-14">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-14">
               Every recommendation is diagnosis-driven.
             </p>
             <Link
               to="/contact"
-              className="inline-block px-12 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:opacity-90 mb-6"
+              className="inline-block px-12 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-90 mb-6"
             >
               Request a Private Consultation
             </Link>
-            <p className="font-body text-[11px] text-charcoal-light/50 font-light tracking-wide">
+            <p className="font-body text-[13px] text-charcoal-light/90 font-light tracking-wide">
               Private, structured, and focused on long-term outcomes.
             </p>
           </motion.div>

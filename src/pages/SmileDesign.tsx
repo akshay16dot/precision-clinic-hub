@@ -41,7 +41,7 @@ const SmileDesign = () => {
       <section className="py-14 md:py-20" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96.5%) 100%)" }}>
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-4xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-9 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-9 text-center">
               From Records to Design
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 md:gap-7">
@@ -50,7 +50,7 @@ const SmileDesign = () => {
                   <div className="relative aspect-[4/3] overflow-hidden rounded-sm border border-divider mb-4">
                     <img src={s.img} alt={s.label} loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
                   </div>
-                  <p className="font-body text-[10px] tracking-[0.22em] uppercase text-navy/60 mb-1.5">{s.label}</p>
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 mb-1.5">{s.label}</p>
                   <p className="font-body text-[13.5px] text-charcoal-light font-light leading-[1.65]">{s.text}</p>
                 </motion.div>
               ))}

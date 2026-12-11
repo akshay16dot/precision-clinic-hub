@@ -232,7 +232,7 @@ const PatientQuestions = () => {
             transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="font-body text-[10px] tracking-[0.34em] uppercase text-charcoal-light mb-7">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-7">
               Patient Questions
             </p>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.12] mb-7">
@@ -260,19 +260,19 @@ const PatientQuestions = () => {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Type a question, for example: will it hurt, how much does it cost, how long does it last"
-              className="w-full px-5 py-4 border border-divider rounded-sm bg-white/70 font-body text-[15px] text-charcoal placeholder:text-charcoal-light/50 focus:outline-none focus:border-navy/40 transition-colors duration-300"
+              className="w-full px-5 py-4 border border-divider rounded-sm bg-white/70 font-body text-[15px] text-charcoal placeholder:text-charcoal-light/90 focus:outline-none focus:border-navy/40 transition-colors duration-300"
             />
 
             {/* Stage filter */}
             <div className="flex flex-wrap items-center gap-2 mt-5">
-              <span className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/60 mr-1">
+              <span className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mr-1">
                 Stage
               </span>
               {STAGES.map((s) => (
                 <button
                   key={s.id}
                   onClick={() => setStage(stage === s.id ? null : s.id)}
-                  className={`px-3.5 py-1.5 rounded-sm font-body text-[11.5px] tracking-[0.04em] border transition-all duration-200 ${
+                  className={`px-3.5 py-1.5 rounded-sm font-body text-[13px] tracking-[0.04em] border transition-all duration-200 ${
                     stage === s.id
                       ? "bg-navy text-primary-foreground border-navy"
                       : "bg-transparent text-charcoal-light border-divider hover:border-navy/40"
@@ -285,14 +285,14 @@ const PatientQuestions = () => {
 
             {/* Category filter */}
             <div className="flex flex-wrap items-center gap-2 mt-3">
-              <span className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/60 mr-1">
+              <span className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mr-1">
                 Topic
               </span>
               {CATEGORIES.map((c) => (
                 <button
                   key={c.id}
                   onClick={() => setCat(cat === c.id ? null : c.id)}
-                  className={`px-3.5 py-1.5 rounded-sm font-body text-[11.5px] tracking-[0.04em] border transition-all duration-200 ${
+                  className={`px-3.5 py-1.5 rounded-sm font-body text-[13px] tracking-[0.04em] border transition-all duration-200 ${
                     cat === c.id
                       ? "bg-navy text-primary-foreground border-navy"
                       : "bg-transparent text-charcoal-light border-divider hover:border-navy/40"
@@ -304,7 +304,7 @@ const PatientQuestions = () => {
             </div>
 
             <div className="flex items-center justify-between mt-5 min-h-[24px]">
-              <p className="font-body text-[12.5px] text-charcoal-light/70">
+              <p className="font-body text-[12.5px] text-charcoal-light/90">
                 {isFiltered
                   ? `${filtered.length} of ${QUESTIONS.length} questions`
                   : `${QUESTIONS.length} questions`}
@@ -312,7 +312,7 @@ const PatientQuestions = () => {
               {isFiltered && (
                 <button
                   onClick={clearAll}
-                  className="font-body text-[11.5px] tracking-[0.12em] uppercase text-navy/60 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-[13px] tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   Clear
                 </button>
@@ -340,7 +340,7 @@ const PatientQuestions = () => {
                 </p>
                 <Link
                   to="/contact"
-                  className="font-body text-[11.5px] tracking-[0.2em] uppercase text-navy border-b border-navy/30 hover:border-navy pb-px transition-colors duration-300"
+                  className="font-body text-[13px] tracking-[0.12em] uppercase text-navy border-b border-navy/30 hover:border-navy pb-px transition-colors duration-300"
                 >
                   Ask us directly
                 </Link>
@@ -353,7 +353,7 @@ const PatientQuestions = () => {
                   {group.items.map((item, i) => (
                     <div key={i}>
                       {hasQuery && (
-                        <p className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/45 mb-1.5">
+                        <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/45 mb-1.5">
                           {catLabel[item.cat]}
                         </p>
                       )}
@@ -404,11 +404,11 @@ const PatientQuestions = () => {
             </p>
             <Link
               to="/contact"
-              className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[11.5px] tracking-[0.22em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
+              className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
             >
               Ask a Question
             </Link>
-            <p className="font-body text-[12px] text-charcoal-light/60 font-light mt-6 leading-relaxed">
+            <p className="font-body text-[12px] text-charcoal-light/90 font-light mt-6 leading-relaxed">
               Answers here are general information, not a diagnosis. Your own case
               needs an examination.
             </p>

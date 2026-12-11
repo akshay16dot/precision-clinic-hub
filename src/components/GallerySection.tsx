@@ -69,7 +69,7 @@ const CaseCard = ({ c, i }: { c: (typeof cases)[number]; i: number }) => {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.6, delay: Math.min(i, 3) * 0.06, ease: [0.22, 1, 0.36, 1] }}
-      className="relative aspect-[4/3] group overflow-hidden rounded-sm border border-divider hover:border-navy/20 hover:shadow-[0_10px_30px_-12px_hsl(220_20%_15%/0.18)] transition-all duration-500 cursor-pointer"
+      className="group flex cursor-pointer flex-col gap-2"
       onMouseEnter={() => setShowBefore(true)}
       onMouseLeave={() => setShowBefore(false)}
       onClick={(e) => {
@@ -80,6 +80,7 @@ const CaseCard = ({ c, i }: { c: (typeof cases)[number]; i: number }) => {
         }
       }}
     >
+      <div className="relative aspect-[4/3] overflow-hidden rounded-sm border border-divider transition-all duration-500 group-hover:border-navy/20 group-hover:shadow-[0_10px_30px_-12px_hsl(220_20%_15%/0.18)]">
       {/* After (default) */}
       <img
         src={c.after}
@@ -98,24 +99,25 @@ const CaseCard = ({ c, i }: { c: (typeof cases)[number]; i: number }) => {
       {/* State badge */}
       <div className="absolute top-3 left-3">
         <span
-          className={`inline-block px-2.5 py-1 font-body text-[9px] tracking-[0.22em] uppercase rounded-sm transition-colors duration-300 ${
+          className={`inline-block px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm transition-colors duration-300 ${
             showBefore
               ? "bg-black/60 text-white/90"
-              : "bg-white/75 text-navy/80 backdrop-blur-sm"
+              : "bg-white/90 text-navy backdrop-blur-sm"
           }`}
         >
           {showBefore ? "Before" : "After"}
         </span>
       </div>
 
-      {/* Label */}
-      <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/55 to-transparent pointer-events-none" />
-      <div className="absolute bottom-0 left-0 right-0 p-3 md:p-4 flex items-end justify-between gap-2">
-        <p className="font-body text-[9px] md:text-[10px] tracking-[0.28em] uppercase text-white/90 font-light">
+      </div>
+
+      {/* Label, below the photo so nothing covers the result */}
+      <div className="flex items-baseline justify-between gap-2">
+        <p className="font-body text-xs md:text-sm tracking-[0.08em] uppercase text-navy">
           {c.title}
         </p>
-        <p className="font-body text-[8px] tracking-[0.16em] uppercase text-white/55 hidden sm:block">
-          {showBefore ? "" : "Hover for before"}
+        <p className="font-body text-xs text-charcoal-light">
+          {showBefore ? "Showing before" : "Hover or tap for before"}
         </p>
       </div>
     </motion.div>
@@ -138,7 +140,7 @@ const GallerySection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 md:mb-16 max-w-2xl mx-auto"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5 md:mb-6">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5 md:mb-6">
             Real Patients · Real Outcomes
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy mb-5 leading-[1.05]">
@@ -162,16 +164,16 @@ const GallerySection = () => {
           <div className="grid grid-cols-2 rounded-sm overflow-hidden border border-divider shadow-[0_14px_44px_-18px_hsl(220_20%_15%/0.25)]">
             <div className="relative aspect-[3/4] sm:aspect-[4/4]">
               <img src={featured.before} alt={`${featured.title}, before treatment`} loading="lazy" className="absolute inset-0 w-full h-full object-cover object-[center_30%]" />
-              <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-[9px] tracking-[0.22em] uppercase rounded-sm bg-black/55 text-white/90">Before</span>
+              <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm bg-black/55 text-white/90">Before</span>
             </div>
             <div className="relative aspect-[3/4] sm:aspect-[4/4]">
               <img src={featured.after} alt={`${featured.title}, after treatment`} loading="lazy" className="absolute inset-0 w-full h-full object-cover object-[center_30%]" />
-              <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-[9px] tracking-[0.22em] uppercase rounded-sm bg-white/80 text-navy/85 backdrop-blur-sm">After</span>
+              <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm bg-white/80 text-navy/85 backdrop-blur-sm">After</span>
             </div>
           </div>
           <div className="flex items-baseline justify-between mt-3 px-1">
-            <p className="font-body text-[10px] md:text-[11px] tracking-[0.28em] uppercase text-charcoal">{featured.title}</p>
-            <p className="font-body text-[11px] md:text-xs text-charcoal-light/75 italic font-light">{featured.caption}</p>
+            <p className="font-body text-xs md:text-[13px] tracking-[0.12em] uppercase text-charcoal">{featured.title}</p>
+            <p className="font-body text-[13px] md:text-xs text-charcoal-light/75 italic font-light">{featured.caption}</p>
           </div>
         </motion.div>
 
@@ -188,13 +190,13 @@ const GallerySection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center mt-12 md:mt-14"
         >
-          <p className="font-body text-[11px] text-charcoal-light/65 font-light italic mb-5 max-w-md mx-auto leading-relaxed">
+          <p className="font-body text-[13px] text-charcoal-light/90 font-light italic mb-5 max-w-md mx-auto leading-relaxed">
             Photographs document actual clinical outcomes. Treatment needs and results vary for each patient.
           </p>
           <div className="flex items-center justify-center gap-8 flex-wrap">
             <Link
               to="/clinical-cases"
-              className="font-body text-[10px] tracking-[0.25em] uppercase text-navy/60 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
+              className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
             >
               View All Clinical Work
             </Link>
@@ -202,7 +204,7 @@ const GallerySection = () => {
               href="https://www.instagram.com/dr.akshayparmar/"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-body text-[10px] tracking-[0.25em] uppercase text-navy/60 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
+              className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
             >
               More Transformations on Instagram →
             </a>

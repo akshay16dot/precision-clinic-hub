@@ -126,7 +126,7 @@ const FullMouthReconstruction = () => {
       <section className="py-14 md:py-20" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96.5%) 100%)" }}>
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-3xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5 text-center">
               A Case in Point
             </p>
             <h2 className="font-display text-2xl md:text-[32px] font-light text-navy leading-[1.2] mb-9 text-center">
@@ -135,14 +135,14 @@ const FullMouthReconstruction = () => {
             <div className="grid grid-cols-2 rounded-sm overflow-hidden border border-divider shadow-[0_14px_44px_-18px_hsl(220_20%_15%/0.25)]">
               <div className="relative aspect-[4/3]">
                 <img src={fullmouthBefore} alt="Full mouth reconstruction, before treatment" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
-                <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-[9px] tracking-[0.22em] uppercase rounded-sm bg-black/55 text-white/90">Before</span>
+                <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm bg-black/55 text-white/90">Before</span>
               </div>
               <div className="relative aspect-[4/3]">
                 <img src={fullmouthAfter} alt="Full mouth reconstruction, after treatment" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
-                <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-[9px] tracking-[0.22em] uppercase rounded-sm bg-white/80 text-navy/85 backdrop-blur-sm">After</span>
+                <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm bg-white/80 text-navy/85 backdrop-blur-sm">After</span>
               </div>
             </div>
-            <p className="font-body text-[12px] text-charcoal-light/70 font-light italic mt-4 text-center leading-relaxed">
+            <p className="font-body text-[12px] text-charcoal-light/90 font-light italic mt-4 text-center leading-relaxed">
               Treatment completed in this practice. Photographs reflect an actual patient outcome.
             </p>
           </motion.div>

@@ -15,7 +15,7 @@ import { usePageSEO } from "@/hooks/usePageSEO";
 
 const Index = () => {
   usePageSEO({
-    title: "Dr. Akshay Parmar | Prosthodontist in Hamilton & Jersey City, NJ",
+    title: "Dr. Akshay Parmar | Prosthodontist in Hamilton Township, NJ",
     description: "Board-certified prosthodontist providing dental implants, All-on-4 and All-on-X full-arch rehabilitation, porcelain veneers, full-mouth reconstruction and maxillofacial prosthetics in Hamilton Township, New Jersey.",
   });
 

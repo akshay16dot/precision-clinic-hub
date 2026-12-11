@@ -60,7 +60,7 @@ const AuthoritySection = () => {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 1 }}
           >
-            <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Meet Dr. Parmar
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-2">

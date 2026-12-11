@@ -11,7 +11,7 @@ const AssessmentCTA = () => (
     className="py-20 md:py-28 px-6"
   >
     <div className="max-w-2xl mx-auto text-center">
-      <p className="font-body text-[10px] tracking-[0.3em] uppercase text-muted-foreground mb-5">
+      <p className="font-body text-xs tracking-[0.12em] uppercase text-muted-foreground mb-5">
         Clinical Guidance
       </p>
       <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-navy leading-snug mb-4">
@@ -24,7 +24,7 @@ const AssessmentCTA = () => (
       </p>
       <Link
         to="/clinical-assessment"
-        className="inline-flex items-center gap-3 px-10 py-4 border border-navy/20 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+        className="inline-flex items-center gap-3 px-10 py-4 border border-navy/20 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
       >
         Start Clinical Self-Assessment
         <ArrowRight size={14} strokeWidth={1.5} />

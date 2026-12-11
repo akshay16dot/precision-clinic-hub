@@ -197,17 +197,17 @@ const ClinicalCases = () => {
         </div>
         <div className="relative z-10 text-center px-6 md:px-8 max-w-3xl mx-auto">
           <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.2 }}>
-            <p className="font-body text-[10px] tracking-[0.4em] uppercase text-white/50 mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-white/50 mb-6">
               Dr. Akshay Parmar · Prosthodontist
             </p>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-white leading-[1.08] mb-8">
               Selected Clinical <span className="italic">Work</span>
             </h1>
             <div className="w-10 h-px bg-white/25 mx-auto mb-8" />
-            <p className="font-body text-sm md:text-[15px] text-white/65 font-light leading-[1.85] max-w-lg mx-auto mb-10">
+            <p className="font-body text-sm md:text-[15px] text-white/85 font-light leading-[1.85] max-w-lg mx-auto mb-10">
               See before-and-after photos and learn what each treatment involved.
             </p>
-            <a href="#featured-cases" className="inline-block px-10 py-4 border border-white/25 text-white/85 font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-white/10 hover:border-white/40">
+            <a href="#featured-cases" className="inline-block px-10 py-4 border border-white/25 text-white/85 font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-white/10 hover:border-white/40">
               View Before and After Photos
             </a>
           </motion.div>
@@ -224,7 +224,7 @@ const ClinicalCases = () => {
       >
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="text-center mb-16 md:mb-20">
-            <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-6">Clinical Portfolio</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">Clinical Portfolio</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
               Selected <span className="italic">Cases</span>
             </h2>
@@ -241,7 +241,7 @@ const ClinicalCases = () => {
       <section className="py-16 md:py-24 px-6 md:px-8">
         <div className="luxury-container max-w-5xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="text-center mb-16 md:mb-20">
-            <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-6">Advanced Clinical Work</p>
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">Advanced Clinical Work</p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
               Corrective & Complex <span className="italic">Rehabilitation</span>
             </h2>
@@ -258,7 +258,7 @@ const ClinicalCases = () => {
       <section className="border-t border-navy/10 bg-background px-6 py-20 md:px-8 md:py-28">
         <div className="luxury-container max-w-6xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="mx-auto mb-14 max-w-2xl text-center md:mb-16">
-            <p className="mb-6 font-body text-[10px] uppercase tracking-[0.4em] text-charcoal-light">
+            <p className="mb-6 font-body text-xs uppercase tracking-[0.12em] text-charcoal-light">
               Documented Clinical Outcomes
             </p>
             <h2 className="mb-7 font-display text-3xl font-light text-navy md:text-4xl">

@@ -85,7 +85,7 @@ const DentalImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Clinical Benefits
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -117,7 +117,7 @@ const DentalImplants = () => {
       <section className="section-padding bg-warm-gray">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-3xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Treatment Philosophy
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-12">
@@ -138,7 +138,7 @@ const DentalImplants = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-xs tracking-[0.3em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Treatment Scope
             </p>
             <h2 className="font-display text-4xl md:text-5xl font-light text-navy">
@@ -170,7 +170,7 @@ const DentalImplants = () => {
       <section className="py-14 md:py-20 px-6 md:px-8 bg-background">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-7">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-7">
               Related Reading
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3.5">
@@ -183,7 +183,7 @@ const DentalImplants = () => {
                 <Link
                   key={i}
                   to={l.to}
-                  className="font-body text-[11px] tracking-[0.16em] uppercase text-navy/65 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
+                  className="font-body text-[13px] tracking-[0.08em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/50 pb-px"
                 >
                   {l.label}
                 </Link>

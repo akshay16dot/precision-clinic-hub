@@ -32,7 +32,7 @@ const PageCTA = ({
           </p>
           <Link
             to={buttonLink}
-            className="inline-block px-14 py-[18px] border border-primary-foreground/30 text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-primary-foreground hover:text-navy"
+            className="inline-block px-14 py-[18px] border border-primary-foreground/30 text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-primary-foreground hover:text-navy"
           >
             {buttonText}
           </Link>

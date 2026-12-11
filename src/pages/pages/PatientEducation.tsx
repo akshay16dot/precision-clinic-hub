@@ -286,7 +286,7 @@ const EducationBlock = ({
       <div className="luxury-container max-w-3xl">
         <motion.div {...fadeUp} transition={{ duration: 0.7 }}>
           {/* Label */}
-          <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             {section.label}
           </p>
 
@@ -304,13 +304,13 @@ const EducationBlock = ({
           <div className="flex flex-wrap items-center gap-4 mb-2">
             <Link
               to={section.link}
-              className="inline-block px-8 py-3 border border-navy/20 text-navy font-body text-[10px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy/50 hover:bg-navy hover:text-primary-foreground"
+              className="inline-block px-8 py-3 border border-navy/20 text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/50 hover:bg-navy hover:text-primary-foreground"
             >
               {section.linkLabel || "Learn More"}
             </Link>
             <button
               onClick={() => setShowFaqs(!showFaqs)}
-              className="inline-flex items-center gap-2 px-4 py-3 text-charcoal-light font-body text-[10px] tracking-[0.25em] uppercase transition-colors duration-300 hover:text-navy"
+              className="inline-flex items-center gap-2 px-4 py-3 text-charcoal-light font-body text-xs tracking-[0.12em] uppercase transition-colors duration-300 hover:text-navy"
               aria-expanded={showFaqs}
             >
               Common Questions
@@ -360,7 +360,7 @@ const PatientEducation = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
           >
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               For Patients
             </p>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-navy leading-[0.95] mb-8">
@@ -389,7 +389,7 @@ const PatientEducation = () => {
               <a
                 key={s.id}
                 href={`#${s.id}`}
-                className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light hover:text-navy transition-colors duration-300"
+                className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light hover:text-navy transition-colors duration-300"
               >
                 {s.label}
               </a>
@@ -425,13 +425,13 @@ const PatientEducation = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/contact"
-                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
+                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
               >
                 Schedule Consultation
               </Link>
               <Link
                 to="/contact"
-                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy/50"
+                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/50"
               >
                 Am I a Candidate?
               </Link>

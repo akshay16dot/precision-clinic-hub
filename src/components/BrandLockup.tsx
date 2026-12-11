@@ -58,7 +58,7 @@ const BrandLockup = ({
         {isFooter && (
           <span
             className={`mt-2 max-w-[17rem] whitespace-normal text-center font-body text-[8px] uppercase leading-relaxed tracking-[0.16em] md:max-w-none md:text-[9px] md:tracking-[0.2em] ${
-              inverted ? "text-primary-foreground/55" : "text-charcoal-light/60"
+              inverted ? "text-primary-foreground/85" : "text-charcoal-light/60"
             }`}
           >
             Prosthodontics <span aria-hidden="true">·</span> Implants <span aria-hidden="true">·</span> Aesthetic Reconstruction

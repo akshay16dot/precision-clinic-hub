@@ -24,7 +24,7 @@ const MaxfacStrip = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12 md:mb-16 max-w-2xl mx-auto"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             Maxillofacial Prosthetics
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.05] mb-5">
@@ -46,16 +46,17 @@ const MaxfacStrip = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
-              className="relative aspect-[3/4] overflow-hidden rounded-sm border border-divider"
+              className="flex flex-col gap-2"
             >
+              <div className="relative aspect-[3/4] overflow-hidden rounded-sm border border-divider">
               <img
                 src={p.img}
                 alt={p.alt}
                 loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover"
               />
-              <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/45 to-transparent" />
-              <p className="absolute bottom-2.5 left-3 font-body text-[8.5px] md:text-[10px] tracking-[0.22em] uppercase text-white/85">
+              </div>
+              <p className="font-body text-xs md:text-sm tracking-[0.08em] uppercase text-navy">
                 {p.label}
               </p>
             </motion.div>
@@ -71,7 +72,7 @@ const MaxfacStrip = () => {
         >
           <Link
             to="/maxillofacial-rehabilitation"
-            className="font-body text-[10px] tracking-[0.25em] uppercase text-navy/60 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
+            className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/15 hover:border-navy/40 pb-px"
           >
             About Maxillofacial Rehabilitation
           </Link>

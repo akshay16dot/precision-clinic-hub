@@ -34,46 +34,46 @@ const PageFooter = () => {
             <Link to="/" className="inline-flex mb-6">
               <BrandLockup inverted size="footer" />
             </Link>
-            <p className="font-body text-xs tracking-widest uppercase text-primary-foreground/70 mb-3">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-3">
               Board-Certified Prosthodontist
             </p>
             <a
               href="mailto:drparmardds@gmail.com"
-              className="block font-body text-sm text-primary-foreground/60 font-light hover:text-primary-foreground/80 transition-colors mb-3"
+              className="block font-body text-sm text-primary-foreground/85 font-light hover:text-primary-foreground transition-colors mb-3"
             >
               drparmardds@gmail.com
             </a>
             <div className="font-body text-xs text-primary-foreground/75 space-y-3 leading-relaxed">
-              <p>Hamilton · Dr. Randazzo’s practice<br /><a href="tel:+16095851616" className="underline">(609) 585-1616</a> · <Link to="/locations/hamilton" className="underline">Location details</Link></p>
-              <p>Dental Associates of Jersey City<br /><a href="tel:+12014330773" className="underline">(201) 433-0773</a> · <Link to="/locations/jersey-city" className="underline">Location details</Link></p>
+              <p>Hamilton · 1544 Kuser Road, Suite C3<br /><a href="tel:+16095851616" className="underline">(609) 585-1616</a> · <Link to="/locations/hamilton" className="underline">Location details</Link></p>
+              <p>Also seeing patients as an associate at Dental Associates of Jersey City · <a href="tel:+12014330773" className="underline">(201) 433-0773</a></p>
             </div>
           </div>
 
           {/* Navigation */}
           <div className="space-y-2.5">
-            <p className="font-body text-xs tracking-widest uppercase text-primary-foreground/70 mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-4">
               Explore
             </p>
-            <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Dental Implants</Link>
-            <Link to="/full-arch-implants-new-jersey" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Full-Arch Rehabilitation</Link>
-            <Link to="/full-mouth-reconstruction-new-jersey" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Aesthetic Dentistry</Link>
-            <Link to="/maxillofacial-rehabilitation" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Maxillofacial Rehabilitation</Link>
-            <Link to="/traveling-for-care" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Travel from NJ, NYC, PA &amp; Maryland</Link>
-            <Link to="/professional-education" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">STABLE Academy</Link>
-            <Link to="/about" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">About</Link>
-            <Link to="/contact" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Locations &amp; Appointments</Link>
+            <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Dental Implants</Link>
+            <Link to="/full-arch-implants-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Full-Arch Rehabilitation</Link>
+            <Link to="/full-mouth-reconstruction-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Aesthetic Dentistry</Link>
+            <Link to="/maxillofacial-rehabilitation" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Maxillofacial Rehabilitation</Link>
+            <Link to="/traveling-for-care" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Travel from NJ, NYC, PA &amp; Maryland</Link>
+            <Link to="/professional-education" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">STABLE Academy</Link>
+            <Link to="/about" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">About</Link>
+            <Link to="/contact" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Locations &amp; Appointments</Link>
           </div>
 
           {/* Professional Links */}
           <div>
-            <p className="font-body text-xs tracking-widest uppercase text-primary-foreground/70 mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-4">
               Professional Platforms
             </p>
             <div className="space-y-4">
               {professionalLinks.map((link, i) => (
                 <a key={i} href={link.url} target="_blank" rel="noopener noreferrer" className="block group">
-                  <p className="font-body text-xs text-primary-foreground/60 group-hover:text-primary-foreground/80 tracking-wide transition-colors">{link.name}</p>
-                  <p className="font-body text-xs text-primary-foreground/70 mt-0.5">{link.description}</p>
+                  <p className="font-body text-xs text-primary-foreground/85 group-hover:text-primary-foreground tracking-wide transition-colors">{link.name}</p>
+                  <p className="font-body text-xs text-primary-foreground/85 mt-0.5">{link.description}</p>
                 </a>
               ))}
             </div>
@@ -82,8 +82,8 @@ const PageFooter = () => {
 
         <div className="mt-12 pt-6 border-t border-primary-foreground/15">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
-            <p className="font-body text-xs text-primary-foreground/70 tracking-wide">© {new Date().getFullYear()} Dr. Akshay Parmar</p>
-            <p className="font-body text-xs text-primary-foreground/70">All rights reserved.</p>
+            <p className="font-body text-xs text-primary-foreground/85 tracking-wide">© {new Date().getFullYear()} Dr. Akshay Parmar</p>
+            <p className="font-body text-xs text-primary-foreground/85">All rights reserved.</p>
           </div>
         </div>
       </div>

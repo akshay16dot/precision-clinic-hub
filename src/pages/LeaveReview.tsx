@@ -22,7 +22,7 @@ const LeaveReview = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-            className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light/60 mb-6"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6"
           >
             Feedback
           </motion.p>
@@ -40,7 +40,7 @@ const LeaveReview = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="font-body text-xs md:text-sm text-charcoal-light font-light tracking-wide mb-10"
           >
-            Your perspective helps others make informed decisions. The Google link below is for your Hamilton visit. For care in Jersey City, please ask that office for its review link.
+            Your perspective helps others make informed decisions. The Google link below is for your Hamilton visit.
           </motion.p>
         </div>
       </section>
@@ -55,7 +55,7 @@ const LeaveReview = () => {
             href={hamiltonReviewLinks.write}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-14 py-[18px] bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90 border border-navy"
+            className="inline-flex items-center gap-3 px-14 py-[18px] bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-90 border border-navy"
           >
             Review Your Hamilton Visit
             <ExternalLink size={14} strokeWidth={1.5} />
@@ -94,7 +94,7 @@ const LeaveReview = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5, delay: 0.55 }}
-            className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/35 mt-10 text-center"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/35 mt-10 text-center"
           >
             Your privacy is always respected
           </motion.p>

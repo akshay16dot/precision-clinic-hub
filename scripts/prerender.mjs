@@ -18,7 +18,6 @@ const ROUTES = [
   "/contact",
   "/traveling-for-care",
   "/locations/hamilton",
-  "/locations/jersey-city",
   "/dental-implants-new-jersey",
   "/full-arch-implants-new-jersey",
   "/immediate-implant-rehabilitation",
@@ -74,6 +73,7 @@ const ROUTES = [
   "/guide/teeth-whitening",
   "/guide/veneers",
   "/guide/maxillofacial-rehabilitation",
+  "/locations/jersey-city",
 ];
 
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".ico": "image/x-icon", ".webmanifest": "application/manifest+json", ".xml": "application/xml", ".txt": "text/plain", ".woff2": "font/woff2" };

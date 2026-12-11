@@ -57,10 +57,10 @@ const About = () => {
               transition={{ duration: 1, delay: 0.5 }}
               className="max-w-lg"
             >
-              <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-3">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-3">
                 Board-Certified Prosthodontist
               </p>
-              <p className="font-body text-[11px] md:text-xs tracking-[0.12em] text-charcoal-light/55 font-light mb-8">
+              <p className="font-body text-[13px] md:text-xs tracking-[0.12em] text-charcoal-light/90 font-light mb-8">
                 Including Maxillofacial &amp; Oncology Reconstruction
               </p>
 
@@ -82,14 +82,14 @@ const About = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
                   href="/contact"
-                  className="inline-block px-9 py-4 bg-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90"
+                  className="inline-block px-9 py-4 bg-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-90"
                   style={{ color: "hsl(40 20% 98%)" }}
                 >
                   Schedule a Consultation
                 </a>
                 <a
                   href="/#services"
-                  className="inline-block px-9 py-4 border border-divider text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy"
+                  className="inline-block px-9 py-4 border border-divider text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy"
                 >
                   Explore Treatments
                 </a>
@@ -103,7 +103,7 @@ const About = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Specialist Profile
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -133,7 +133,7 @@ const About = () => {
       >
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Credentials
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -174,7 +174,7 @@ const About = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Education &amp; Training
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -216,7 +216,7 @@ const About = () => {
       >
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Professional Leadership
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -255,7 +255,7 @@ const About = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Research &amp; Publications
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-10">
@@ -275,7 +275,7 @@ const About = () => {
       >
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Innovation &amp; Technology
             </p>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95] mb-10">
@@ -286,7 +286,7 @@ const About = () => {
             <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] max-w-xl mx-auto mb-6">
               Dr. Parmar is the founder of Floxient™, a next-generation digital dentistry platform focused on advancing collaborative treatment planning, 3D workflows, and biologically guided implant rehabilitation.
             </p>
-            <p className="font-body text-xs tracking-[0.2em] uppercase text-navy/50 font-light">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-navy/50 font-light">
               Precision-engineered for the future of patient care
             </p>
           </motion.div>
@@ -300,7 +300,7 @@ const About = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Philosophy
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-10">

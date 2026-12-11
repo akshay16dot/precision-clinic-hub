@@ -35,7 +35,7 @@ const PracticeAffiliations = () => {
     >
       <div className="luxury-container max-w-3xl">
         <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-          <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
             Clinical Presence
           </p>
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-light text-navy leading-[0.95]">
@@ -46,7 +46,7 @@ const PracticeAffiliations = () => {
 
         {/* Primary Practice */}
         <motion.div {...fadeUp} transition={{ duration: 0.6 }} className="text-center mb-14">
-          <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             Primary Practice
           </p>
           <p className="font-display text-xl md:text-2xl font-light text-charcoal tracking-tight mb-2">
@@ -61,7 +61,7 @@ const PracticeAffiliations = () => {
 
         {/* Affiliated Practices */}
         <motion.div {...fadeUp} transition={{ duration: 0.6, delay: 0.1 }} className="text-center mb-10">
-          <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-8">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8">
             Affiliated Clinical Practices
           </p>
           <div className="space-y-8 max-w-xl mx-auto">

@@ -82,7 +82,7 @@ const StableProtocol = () => {
             transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="font-body text-[10px] tracking-[0.36em] uppercase mb-8" style={{ color: "hsl(220 15% 58%)" }}>
+            <p className="font-body text-xs tracking-[0.12em] uppercase mb-8" style={{ color: "hsl(220 15% 58%)" }}>
               Developed by Dr. Akshay Parmar
             </p>
             <h1
@@ -92,7 +92,7 @@ const StableProtocol = () => {
               The STABLE <span className="italic">Protocol</span>™
             </h1>
             <p
-              className="font-body text-[13px] md:text-sm tracking-[0.22em] uppercase mb-9"
+              className="font-body text-[13px] md:text-sm tracking-[0.12em] uppercase mb-9"
               style={{ color: "hsl(220 14% 62%)" }}
             >
               Soft Tissue And Bone Level Esthetics
@@ -125,7 +125,7 @@ const StableProtocol = () => {
       >
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="text-center mb-12 md:mb-14 max-w-2xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               What the name means
             </p>
             <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.2]">
@@ -136,7 +136,7 @@ const StableProtocol = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 lg:gap-12 max-w-5xl mx-auto">
             {principles.map((p, i) => (
               <motion.div key={i} {...fade} transition={{ duration: 0.7, delay: i * 0.1 }}>
-                <p className="font-body text-[10px] tracking-[0.24em] uppercase text-gold mb-4" style={{ color: "hsl(38 42% 42%)" }}>
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-gold mb-4" style={{ color: "hsl(38 42% 42%)" }}>
                   {p.letter}
                 </p>
                 <h3 className="font-display text-lg md:text-xl font-light text-navy mb-3.5 leading-snug">
@@ -155,7 +155,7 @@ const StableProtocol = () => {
       <section className="py-16 md:py-24" style={{ background: "hsl(40 20% 98%)" }}>
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center mb-12 md:mb-16">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               The Immediate Implant Sequence
             </p>
             <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.2] mb-6">
@@ -185,7 +185,7 @@ const StableProtocol = () => {
       >
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center mb-12">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               Where it applies
             </p>
             <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.2] mb-6">
@@ -219,7 +219,7 @@ const StableProtocol = () => {
       <section className="py-20 md:py-28" style={{ background: "hsl(220 22% 10%)" }}>
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.85 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase mb-6" style={{ color: "hsl(220 14% 58%)" }}>
+            <p className="font-body text-xs tracking-[0.12em] uppercase mb-6" style={{ color: "hsl(220 14% 58%)" }}>
               For Clinicians
             </p>
             <h2
@@ -241,7 +241,7 @@ const StableProtocol = () => {
             </p>
             <Link
               to="/professional-education"
-              className="inline-block px-11 py-[17px] font-body text-[11.5px] tracking-[0.22em] uppercase font-medium border transition-all duration-400"
+              className="inline-block px-11 py-[17px] font-body text-[13px] tracking-[0.12em] uppercase font-medium border transition-all duration-400"
               style={{ color: "hsl(40 18% 92%)", borderColor: "hsl(40 18% 92% / 0.28)" }}
             >
               Courses &amp; Training
@@ -257,7 +257,7 @@ const StableProtocol = () => {
       <section className="py-16 md:py-24" style={{ background: "hsl(40 20% 98%)" }}>
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               For Patients
             </p>
             <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.2] mb-7">

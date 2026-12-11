@@ -117,23 +117,23 @@ const ProfessionalEducation = () => {
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-primary-foreground leading-[0.95] mb-6">
               STABLE Academy <span className="italic">with Dr. Parmar</span>
             </h1>
-            <p className="font-body text-xs md:text-sm text-primary-foreground/55 font-light leading-relaxed max-w-2xl mx-auto mb-4">
+            <p className="font-body text-xs md:text-sm text-primary-foreground/85 font-light leading-relaxed max-w-2xl mx-auto mb-4">
               Education Across the Full Scope of Prosthodontics
             </p>
-            <p className="font-body text-[10px] tracking-[0.25em] uppercase text-primary-foreground/45 mb-14">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-14">
               Global Programs &nbsp;·&nbsp; Surgical Precision &nbsp;·&nbsp; Prosthetic Intelligence
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
               <a
                 href="#programs"
-                className="inline-block px-14 py-[18px] bg-primary-foreground text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-transparent hover:text-primary-foreground border border-primary-foreground/25"
+                className="inline-block px-14 py-[18px] bg-primary-foreground text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-transparent hover:text-primary-foreground border border-primary-foreground/25"
               >
                 View Programs
               </a>
               <Link
                 to="/professional-testimonials"
-                className="inline-block px-14 py-[18px] border border-primary-foreground/25 text-primary-foreground/70 font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-primary-foreground/50 hover:text-primary-foreground"
+                className="inline-block px-14 py-[18px] border border-primary-foreground/25 text-primary-foreground/85 font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-primary-foreground/50 hover:text-primary-foreground"
               >
                 Peer Feedback
               </Link>
@@ -146,13 +146,13 @@ const ProfessionalEducation = () => {
       <section id="stable" className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-14">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               One Framework Within STABLE Academy
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-3">
               STABLE IMPLANT <span className="italic">Protocol™</span>
             </h2>
-            <p className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light/50 mb-0">
+            <p className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light/90 mb-0">
               Soft Tissue And Bone Level Esthetics
             </p>
           </motion.div>
@@ -174,7 +174,7 @@ const ProfessionalEducation = () => {
               <li>Full-arch reconstruction</li>
             </ul>
 
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
               Core Principles
             </p>
             <ul className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[2] mb-8 pl-5 space-y-1">
@@ -191,7 +191,7 @@ const ProfessionalEducation = () => {
 
             <div className="text-center">
               <div className="w-10 h-px bg-navy/15 mx-auto mb-5" />
-              <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/40">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/40">
                 Precision &nbsp;·&nbsp; Biology &nbsp;·&nbsp; Stability
               </p>
             </div>
@@ -203,7 +203,7 @@ const ProfessionalEducation = () => {
       <section className="section-padding px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 96%) 0%, hsl(40 20% 98%) 100%)" }}>
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-20">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Curriculum
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -235,7 +235,7 @@ const ProfessionalEducation = () => {
       <section id="gallery" className="section-padding px-6 md:px-8">
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-6">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Programs & Training
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-4">
@@ -246,7 +246,7 @@ const ProfessionalEducation = () => {
           <motion.p
             {...fadeUp}
             transition={{ duration: 0.5 }}
-            className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/50 text-center mb-14"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 text-center mb-14"
           >
             Selected Highlights from Global Courses & Live Surgical Programs
           </motion.p>
@@ -266,7 +266,7 @@ const ProfessionalEducation = () => {
                 />
                 <div className="absolute inset-0 bg-navy/0 group-hover:bg-navy/35 transition-colors duration-500" />
                 <div className="absolute bottom-0 left-0 right-0 p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                  <p className="font-body text-[10px] tracking-[0.2em] uppercase text-primary-foreground/80">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/80">
                     {item.caption}
                   </p>
                 </div>
@@ -280,7 +280,7 @@ const ProfessionalEducation = () => {
       <section id="programs" className="section-padding px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 96%) 0%, hsl(40 20% 98%) 100%)" }}>
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Schedule
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -293,18 +293,18 @@ const ProfessionalEducation = () => {
             <h3 className="font-display text-xl md:text-2xl font-medium text-navy mb-2">
               Mumbai, India
             </h3>
-            <p className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/50 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               Live Clinical Program
             </p>
             <p className="font-body text-xs text-charcoal-light font-light leading-[1.9] mb-1">
               Immediate Implants · Full-Arch Reconstruction · STABLE Protocol™
             </p>
-            <p className="font-body text-xs text-charcoal-light/50 font-light leading-[1.9] mb-6">
+            <p className="font-body text-xs text-charcoal-light/90 font-light leading-[1.9] mb-6">
               Mentorship · Live Cases · Surgical & Prosthetic Integration
             </p>
             <Link
               to="/professional-education#education-enquiry"
-              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
             >
               Request Program Details
             </Link>
@@ -315,18 +315,18 @@ const ProfessionalEducation = () => {
             <h3 className="font-display text-xl md:text-2xl font-medium text-navy mb-2">
               New Jersey, USA
             </h3>
-            <p className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/50 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               Recurring Program
             </p>
             <p className="font-body text-xs text-charcoal-light font-light leading-[1.9] mb-1">
               Hands-On Training · Live Mentorship · Digital Workflows
             </p>
-            <p className="font-body text-xs text-charcoal-light/50 font-light leading-[1.9] mb-6">
+            <p className="font-body text-xs text-charcoal-light/90 font-light leading-[1.9] mb-6">
               Mentorship · Live Cases · Surgical & Prosthetic Integration
             </p>
             <Link
               to="/professional-education#education-enquiry"
-              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+              className="inline-block px-10 py-4 border border-navy/15 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
             >
               Request Program Details
             </Link>
@@ -338,7 +338,7 @@ const ProfessionalEducation = () => {
       <section className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Professional Perspectives
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -358,11 +358,11 @@ const ProfessionalEducation = () => {
                   "{t.quote}"
                 </p>
                 <div className="flex items-center gap-4">
-                  <span className="font-body text-[11px] tracking-[0.1em] text-charcoal font-medium">
+                  <span className="font-body text-[13px] tracking-[0.1em] text-charcoal font-medium">
                     {t.name}
                   </span>
                   <span className="w-px h-3 bg-border" />
-                  <span className="font-body text-[10px] tracking-[0.15em] text-charcoal-light/50">
+                  <span className="font-body text-xs tracking-[0.08em] text-charcoal-light/90">
                     {t.credential}
                   </span>
                 </div>
@@ -376,7 +376,7 @@ const ProfessionalEducation = () => {
       <section id="education-enquiry" className="section-padding px-6 md:px-8">
         <div className="luxury-container max-w-lg">
           <motion.div {...fadeUp} transition={{ duration: 0.6 }} className="text-center mb-12">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Inquire
             </p>
             <h2 className="font-display text-2xl md:text-3xl font-light text-navy">

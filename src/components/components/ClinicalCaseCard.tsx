@@ -47,7 +47,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
           <h3 className="font-display text-xl md:text-2xl font-light text-navy">
             {c.title}
           </h3>
-          <p className="font-body text-[11px] tracking-[0.15em] text-charcoal-light/50 font-light mt-1">
+          <p className="font-body text-[13px] tracking-[0.08em] text-charcoal-light/90 font-light mt-1">
             {c.subtitle}
           </p>
         </div>
@@ -71,7 +71,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-4 md:p-5">
-              <p className="font-body text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-white/75 font-light">
+              <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-white/75 font-light">
                 After
               </p>
             </div>
@@ -85,7 +85,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-3 md:p-4">
-              <p className="font-body text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-white/65 font-light">
+              <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-white/85 font-light">
                 Before
               </p>
             </div>
@@ -106,7 +106,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 md:p-4">
-                  <p className="font-body text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-white/65 font-light">
+                  <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-white/85 font-light">
                     {pair.beforeLabel || "Before"}
                   </p>
                 </div>
@@ -121,7 +121,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 md:p-4">
-                  <p className="font-body text-[9px] md:text-[10px] tracking-[0.3em] uppercase text-white/80 font-light">
+                  <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-white/80 font-light">
                     {pair.afterLabel || "After"}
                   </p>
                 </div>
@@ -135,7 +135,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
       <div className="pl-10 md:pl-12">
         <button
           onClick={() => setExpanded(!expanded)}
-          className="font-body text-[10px] tracking-[0.25em] uppercase text-navy/60 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/40 pb-px"
+          className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 hover:text-navy transition-colors duration-300 border-b border-navy/20 hover:border-navy/40 pb-px"
         >
           {expanded ? "Close" : "Learn More"}
         </button>
@@ -152,7 +152,7 @@ const ClinicalCaseCard = ({ c, index }: { c: ClinicalCase; index: number }) => {
               <div className="pt-6 pb-2 space-y-5">
                 {(c.details || []).map((item, j) => (
                   <div key={j}>
-                    <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/60 mb-2">
+                    <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-2">
                       {item.label}
                     </p>
                     <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">

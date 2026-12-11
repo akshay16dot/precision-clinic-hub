@@ -27,7 +27,7 @@ const FooterSection = () => {
         <div className="luxury-container">
           <div className="max-w-3xl mx-auto text-center md:text-left md:flex md:items-end md:justify-between gap-10">
             <div className="mb-8 md:mb-0">
-              <p className="font-body text-[10px] tracking-[0.35em] uppercase text-primary-foreground/50 mb-3">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/50 mb-3">
                 Get in Touch
               </p>
               <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-light text-primary-foreground leading-tight">
@@ -38,13 +38,13 @@ const FooterSection = () => {
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-3 shrink-0">
               <a
                 href="tel:+16095851616"
-                className="cta-tactile px-6 py-3.5 bg-primary-foreground text-navy font-body text-[11px] tracking-[0.25em] uppercase font-medium transition-all duration-300 hover:bg-primary-foreground/90 text-center"
+                className="cta-tactile px-6 py-3.5 bg-primary-foreground text-navy font-body text-[13px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-primary-foreground/90 text-center"
               >
                 Call (609) 585-1616
               </a>
               <Link
                 to="/contact"
-                className="cta-tactile px-6 py-3.5 border border-primary-foreground/40 text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-primary-foreground hover:text-navy text-center"
+                className="cta-tactile px-6 py-3.5 border border-primary-foreground/40 text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-primary-foreground hover:text-navy text-center"
               >
                 Send a Message
               </Link>
@@ -62,7 +62,7 @@ const FooterSection = () => {
               <Link to="/" className="inline-block">
                 <img src={logoAP} alt="Dr. Akshay Parmar" className="h-32 md:h-44 mb-5" style={{ filter: "invert(1)" }} />
               </Link>
-              <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-4">
                 Board-Certified Prosthodontist
               </p>
               <div className="space-y-2.5">
@@ -89,14 +89,14 @@ const FooterSection = () => {
                   Hamilton, NJ 08619
                 </a>
               </div>
-              <p className="font-body text-[10px] tracking-[0.25em] uppercase text-primary-foreground/40 mt-5">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/40 mt-5">
                 Mon–Fri &nbsp;·&nbsp; By Appointment
               </p>
             </div>
 
             {/* Practice navigation */}
             <div className="space-y-2.5">
-              <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-4">
                 Practice
               </p>
               <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/85 tracking-wide transition-colors">
@@ -122,7 +122,7 @@ const FooterSection = () => {
             {/* Patient pathways + professional */}
             <div className="space-y-8">
               <div className="space-y-2.5">
-                <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-4">
                   Patient Pathways
                 </p>
                 <Link to="/contact" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/85 tracking-wide transition-colors">
@@ -140,7 +140,7 @@ const FooterSection = () => {
               </div>
 
               <div>
-                <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-4">
                   Professional Platforms
                 </p>
                 <div className="space-y-3">
@@ -155,7 +155,7 @@ const FooterSection = () => {
                       <p className="font-body text-xs text-primary-foreground/60 group-hover:text-primary-foreground/85 tracking-wide transition-colors">
                         {link.name}
                       </p>
-                      <p className="font-body text-[10px] text-primary-foreground/40 mt-0.5">
+                      <p className="font-body text-xs text-primary-foreground/40 mt-0.5">
                         {link.description}
                       </p>
                     </a>

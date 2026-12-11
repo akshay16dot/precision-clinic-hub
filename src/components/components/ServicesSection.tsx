@@ -71,7 +71,7 @@ const ServicesSection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-20"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             What Dr. Parmar Treats
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-4">
@@ -101,7 +101,7 @@ const ServicesSection = () => {
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.05]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent" />
-                  <p className="absolute bottom-2.5 left-4 font-body text-[10px] tracking-[0.3em] uppercase text-white/70">
+                  <p className="absolute bottom-2.5 left-4 font-body text-xs tracking-[0.12em] uppercase text-white/85">
                     {service.icon}
                   </p>
                 </div>

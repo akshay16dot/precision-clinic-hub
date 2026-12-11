@@ -98,7 +98,7 @@ const InquiryForm = ({
 
         {fields.includes("name") && (
           <div>
-            <label htmlFor={`${formId}-name`} className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+            <label htmlFor={`${formId}-name`} className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
               Full Name
             </label>
             <input
@@ -115,7 +115,7 @@ const InquiryForm = ({
 
         {fields.includes("email") && (
           <div>
-            <label htmlFor={`${formId}-email`} className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+            <label htmlFor={`${formId}-email`} className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
               Email Address
             </label>
             <input
@@ -132,7 +132,7 @@ const InquiryForm = ({
 
         {fields.includes("phone") && (
           <div>
-            <label htmlFor={`${formId}-phone`} className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+            <label htmlFor={`${formId}-phone`} className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
               Phone Number
             </label>
             <input
@@ -148,7 +148,7 @@ const InquiryForm = ({
 
         {fields.includes("message") && (
           <div>
-            <label htmlFor={`${formId}-message`} className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+            <label htmlFor={`${formId}-message`} className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
               {messageLabel}
             </label>
             <textarea
@@ -174,7 +174,7 @@ const InquiryForm = ({
         <button
           type="submit"
           disabled={formState === "submitting"}
-          className="inline-block px-12 py-4 border border-navy text-navy font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground mt-2 disabled:opacity-50 disabled:cursor-not-allowed"
+          className="inline-block px-12 py-4 border border-navy text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground mt-2 disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {formState === "submitting" ? "Sending..." : submitLabel}
         </button>

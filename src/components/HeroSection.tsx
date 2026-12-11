@@ -27,7 +27,7 @@ const HeroSection = () => (
 
       <p className="mb-4 mt-4 max-w-md font-body text-base leading-relaxed text-charcoal-light sm:mb-5 sm:mt-6">
         Dental implants, veneers, and care for worn or missing teeth.
-        See Dr. Parmar in Hamilton or Jersey City, New Jersey.
+        See Dr. Parmar in Hamilton, New Jersey.
       </p>
 
       <div className="flex flex-col items-start gap-1 sm:gap-3">

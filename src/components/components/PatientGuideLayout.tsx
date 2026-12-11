@@ -70,7 +70,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1 }}
           >
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               {data.subtitle}
             </p>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-light tracking-tight text-navy leading-[0.95] mb-8">
@@ -87,7 +87,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
       <section className="py-14 md:py-20 px-6 md:px-8" style={warmBg}>
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }}>
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
               Overview
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-6">
@@ -109,7 +109,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
       <section className="py-14 md:py-20 px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="mb-12">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
               What to Expect
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -150,7 +150,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
       <section className="py-14 md:py-20 px-6 md:px-8" style={warmBg}>
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }}>
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
               Healing & Recovery
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-6">
@@ -174,7 +174,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
       <section className="py-14 md:py-20 px-6 md:px-8">
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="text-center mb-12">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
               Common Questions
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -206,7 +206,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
       <section className="py-14 md:py-20 px-6 md:px-8" style={warmBg}>
         <div className="luxury-container max-w-3xl">
           <motion.div {...fadeUp} transition={{ duration: 0.7 }} className="mb-12">
-            <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
               Practical Guidance
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy">
@@ -241,7 +241,7 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
                 </p>
               ))}
             </div>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/50">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
               Precision. Authority. Calm Confidence.
             </p>
           </motion.div>
@@ -261,13 +261,13 @@ const PatientGuideLayout = ({ data }: { data: PatientGuideData }) => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/contact"
-                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:bg-navy/90"
+                className="inline-block px-10 py-4 bg-navy text-primary-foreground font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
               >
                 Schedule Consultation
               </Link>
               <Link
                 to="/patient-education"
-                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy/50"
+                className="inline-block px-10 py-4 border border-navy/25 text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy/50"
               >
                 Back to Guide
               </Link>

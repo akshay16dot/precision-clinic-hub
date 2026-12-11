@@ -32,7 +32,7 @@ const EducationSection = () => {
           transition={{ duration: 0.8 }}
           className="max-w-3xl mx-auto text-center mb-16"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             For Dental Professionals
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-5">
@@ -55,7 +55,7 @@ const EducationSection = () => {
               transition={{ duration: 0.6, delay: i * 0.15 }}
               className="p-10 text-center border border-divider bg-background group transition-all duration-500 hover:border-navy/20 hover:shadow-[0_4px_20px_-8px_hsl(220_20%_15%/0.1)]"
             >
-              <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/50 mb-4">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-4">
                 {course.type}
               </p>
               <h3 className="font-display text-xl font-medium text-charcoal group-hover:text-navy transition-colors duration-300">
@@ -66,7 +66,7 @@ const EducationSection = () => {
                   href="https://docs.google.com/forms/d/e/1FAIpQLSfZWiMIyOBL39evfad_BD-9E0qSgf3StwI1zjOel10hQReI-g/viewform"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block mt-5 font-body text-[10px] tracking-[0.2em] uppercase text-navy border-b border-navy/30 pb-0.5 hover:border-navy transition-colors duration-300"
+                  className="inline-block mt-5 font-body text-xs tracking-[0.12em] uppercase text-navy border-b border-navy/30 pb-0.5 hover:border-navy transition-colors duration-300"
                 >
                   Clinical Course Registration
                 </a>

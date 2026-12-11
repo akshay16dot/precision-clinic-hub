@@ -149,7 +149,7 @@ const VirtualConsultation = () => {
 
               <div className="w-8 h-px bg-border mx-auto mb-8" />
 
-              <p className="font-body text-xs text-charcoal-light/50 font-light tracking-wide leading-relaxed mb-16">
+              <p className="font-body text-xs text-charcoal-light/90 font-light tracking-wide leading-relaxed mb-16">
                 Virtual consultations are offered in limited weekly capacity.
               </p>
             </motion.div>
@@ -161,27 +161,27 @@ const VirtualConsultation = () => {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="border border-border/40 p-8 md:p-12 mb-16"
             >
-              <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-8 text-center">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8 text-center">
                 Consultation Outcomes
               </p>
 
               <div className="space-y-8">
                 <div className="border-l-2 border-navy/30 pl-6">
-                  <p className="font-body text-xs tracking-[0.15em] uppercase text-navy mb-2">Suitable Candidate</p>
+                  <p className="font-body text-xs tracking-[0.08em] uppercase text-navy mb-2">Suitable Candidate</p>
                   <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
                     Following clinical review, patients identified as suitable candidates will receive guidance on proceeding with a comprehensive in-office evaluation.
                   </p>
                 </div>
 
                 <div className="border-l-2 border-border pl-6">
-                  <p className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light mb-2">Requires Further Evaluation</p>
+                  <p className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light mb-2">Requires Further Evaluation</p>
                   <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
                     In certain cases, additional diagnostic information or clinical examination may be required before a treatment pathway can be confirmed.
                   </p>
                 </div>
 
                 <div className="border-l-2 border-border pl-6">
-                  <p className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light mb-2">Alternative Care Pathway</p>
+                  <p className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light mb-2">Alternative Care Pathway</p>
                   <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
                     When a case falls outside the scope of specialist prosthodontic care, appropriate referral guidance will be provided.
                   </p>
@@ -196,19 +196,19 @@ const VirtualConsultation = () => {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="text-center"
             >
-              <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-6">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
                 Next Step: Clinical Evaluation
               </p>
               <Link
                 to="/clinical-assessment"
-                className="inline-block px-12 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:bg-navy/90"
+                className="inline-block px-12 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90"
               >
                 Schedule Clinical Evaluation
               </Link>
               <div className="mt-8">
                 <Link
                   to="/"
-                  className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light/60 hover:text-navy transition-colors"
+                  className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light/90 hover:text-navy transition-colors"
                 >
                   Return Home
                 </Link>
@@ -232,7 +232,7 @@ const VirtualConsultation = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-body text-xs tracking-[0.35em] uppercase text-charcoal-light mb-8"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8"
           >
             Board-Certified Prosthodontist · Specialist Evaluation
           </motion.p>
@@ -266,7 +266,7 @@ const VirtualConsultation = () => {
         <div className="luxury-container max-w-3xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="space-y-8">
             <div className="border border-border/40 p-8 md:p-10">
-              <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-5">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
                 Consultation Scope
               </p>
               <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -279,7 +279,7 @@ const VirtualConsultation = () => {
 
             <div className="flex flex-col sm:flex-row gap-6 sm:gap-12">
               <div className="flex-1 border border-border/40 p-8 md:p-10">
-                <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-5">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
                   Virtual Consultation Fee
                 </p>
                 <p className="font-display text-2xl md:text-3xl font-light text-navy mb-6">$195</p>
@@ -291,7 +291,7 @@ const VirtualConsultation = () => {
                 </p>
               </div>
               <div className="flex-1 border border-border/40 p-8">
-                <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
                   Availability
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
@@ -308,7 +308,7 @@ const VirtualConsultation = () => {
         <div className="luxury-container max-w-3xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
             <div className="border border-border/40 p-8 md:p-10">
-              <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-5">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
                 Consultation Fee Policy
               </p>
               <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -330,7 +330,7 @@ const VirtualConsultation = () => {
       <section className="section-padding bg-background">
         <div className="luxury-container max-w-2xl mx-auto">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-6">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
               Consultation Request Review
             </p>
             <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -343,10 +343,10 @@ const VirtualConsultation = () => {
           </motion.div>
 
           <motion.div {...fadeUp} transition={{ duration: 0.8, delay: 0.1 }}>
-            <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4 text-center">
               Available Consultation Windows
             </p>
-            <p className="font-body text-xs text-charcoal-light/50 font-light text-center mb-10">
+            <p className="font-body text-xs text-charcoal-light/90 font-light text-center mb-10">
               Select from currently released specialist consultation windows.
             </p>
 
@@ -358,7 +358,7 @@ const VirtualConsultation = () => {
 
               {/* Name */}
               <div>
-                <label className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+                <label className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
                   Full Name <span className="text-navy">*</span>
                 </label>
                 <input
@@ -373,7 +373,7 @@ const VirtualConsultation = () => {
 
               {/* Email */}
               <div>
-                <label className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+                <label className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
                   Email Address <span className="text-navy">*</span>
                 </label>
                 <input
@@ -388,7 +388,7 @@ const VirtualConsultation = () => {
 
               {/* Primary Concern */}
               <div>
-                <label className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+                <label className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
                   Primary Concern <span className="text-navy">*</span>
                 </label>
                 <select
@@ -406,7 +406,7 @@ const VirtualConsultation = () => {
 
               {/* Clinical Situation */}
               <div>
-                <label className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+                <label className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
                   Which best describes your situation? <span className="text-navy">*</span>
                 </label>
                 <div className="space-y-3 mt-4">
@@ -437,7 +437,7 @@ const VirtualConsultation = () => {
 
               {/* Case Description */}
               <div>
-                <label className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+                <label className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
                   Case Description <span className="text-navy">*</span>
                 </label>
                 <textarea
@@ -453,14 +453,14 @@ const VirtualConsultation = () => {
 
               {/* Clinical Photo Guidance */}
               <div className="border border-border/40 p-8 md:p-10">
-                <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-5">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
                   Clinical Photo Guidance
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-6">
                   If clinical records are unavailable, photographs may assist consultation clarity.
                 </p>
                 <div className="mb-6">
-                  <p className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light mb-3">
+                  <p className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light mb-3">
                     Recommended Views
                   </p>
                   <ul className="space-y-2">
@@ -473,12 +473,12 @@ const VirtualConsultation = () => {
                   </ul>
                 </div>
                 <div>
-                  <p className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light mb-3">
+                  <p className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light mb-3">
                     Instructions
                   </p>
                   <ul className="space-y-2">
                     {["Use natural lighting", "Avoid filters or edited images", "Maintain clear visibility"].map((note) => (
-                      <li key={note} className="font-body text-xs text-charcoal-light/70 font-light flex items-center gap-3">
+                      <li key={note} className="font-body text-xs text-charcoal-light/90 font-light flex items-center gap-3">
                         <div className="w-1 h-1 rounded-full bg-border shrink-0" />
                         {note}
                       </li>
@@ -489,11 +489,11 @@ const VirtualConsultation = () => {
 
               {/* File Upload */}
               <div>
-                <label className="font-body text-xs tracking-[0.15em] uppercase text-charcoal-light block mb-3">
+                <label className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
                   Upload Scans or Radiographs
-                  <span className="normal-case tracking-normal text-charcoal-light/60 ml-2">(recommended)</span>
+                  <span className="normal-case tracking-normal text-charcoal-light/90 ml-2">(recommended)</span>
                 </label>
-                <p className="font-body text-xs text-charcoal-light/50 font-light mb-4">
+                <p className="font-body text-xs text-charcoal-light/90 font-light mb-4">
                   JPEG, PNG, WebP, or PDF · Up to 10 MB per file · Maximum {MAX_FILES} files
                 </p>
 
@@ -527,7 +527,7 @@ const VirtualConsultation = () => {
                           <span className="font-body text-xs text-charcoal font-light truncate">
                             {file.name}
                           </span>
-                          <span className="font-body text-[10px] text-charcoal-light/50 shrink-0">
+                          <span className="font-body text-xs text-charcoal-light/90 shrink-0">
                             {(file.size / 1024 / 1024).toFixed(1)} MB
                           </span>
                         </div>
@@ -546,7 +546,7 @@ const VirtualConsultation = () => {
 
               {/* Consultation Commitment Policy */}
               <div className="border border-border/40 p-8 md:p-10">
-                <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4">
+                <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
                   Consultation Commitment Policy
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-3">
@@ -559,7 +559,7 @@ const VirtualConsultation = () => {
 
               {/* Disclaimer */}
               <div className="border-t border-border/30 pt-8">
-                <p className="font-body text-xs text-charcoal-light/50 font-light leading-relaxed">
+                <p className="font-body text-xs text-charcoal-light/90 font-light leading-relaxed">
                   Virtual consultations are reviewed prior to confirmation. A clinical examination may be required for definitive diagnosis. By submitting this form, you consent to being contacted regarding your consultation request.
                 </p>
               </div>
@@ -574,7 +574,7 @@ const VirtualConsultation = () => {
               <button
                 type="submit"
                 disabled={formState === "submitting" || !primaryConcern || !clinicalSituation}
-                className="w-full sm:w-auto inline-block px-14 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:bg-navy/90 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full sm:w-auto inline-block px-14 py-4 bg-navy text-primary-foreground font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy/90 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {formState === "submitting" ? "Submitting..." : "Reserve Consultation"}
               </button>

@@ -34,7 +34,7 @@ const TreatmentJourney = ({
       >
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5 text-center">
               What to Expect
             </p>
             <h2 className="font-display text-2xl md:text-[34px] font-light text-navy leading-[1.18] mb-10 text-center">
@@ -52,7 +52,7 @@ const TreatmentJourney = ({
                   }`}
                 >
                   <span className="absolute -left-[4.5px] top-[7px] w-[9px] h-[9px] rounded-full bg-navy/30" />
-                  <p className="font-body text-[10px] tracking-[0.24em] uppercase text-navy/60 mb-2.5">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-navy/85 mb-2.5">
                     {phase.label}
                   </p>
                   <p className="font-body text-[15px] text-charcoal-light font-light leading-[1.72]">
@@ -72,7 +72,7 @@ const TreatmentJourney = ({
       >
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5">
               Healing &amp; Recovery
             </p>
             <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-[1.75] mb-7">
@@ -96,7 +96,7 @@ const TreatmentJourney = ({
       <section className="py-16 md:py-24" style={{ background: "hsl(40 20% 98%)" }}>
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-3xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5 text-center">
               Practical Guidance
             </p>
             <h2 className="font-display text-2xl md:text-[32px] font-light text-navy leading-[1.2] mb-10 text-center">
@@ -125,7 +125,7 @@ const TreatmentJourney = ({
       >
         <div className="luxury-container px-6 md:px-8">
           <motion.div {...fade} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light/70 mb-5 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-5 text-center">
               Common Questions
             </p>
             <h2 className="font-display text-2xl md:text-[32px] font-light text-navy leading-[1.2] mb-11 text-center">

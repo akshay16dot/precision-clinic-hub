@@ -5,7 +5,7 @@
 @layer base {
   :root {
     color-scheme: light;
-    --background: 40 20% 98%;
+    --background: 40 33% 96%;
     --foreground: 220 15% 20%;
 
     --card: 40 15% 96%;
@@ -21,7 +21,7 @@
     --secondary-foreground: 220 15% 20%;
 
     --muted: 40 10% 93%;
-    --muted-foreground: 220 10% 50%;
+    --muted-foreground: 220 10% 36%;
 
     --accent: 220 45% 18%;
     --accent-foreground: 40 20% 98%;
@@ -33,16 +33,16 @@
     --input: 220 15% 88%;
     --ring: 220 45% 18%;
 
-    --radius: 0.25rem;
+    --radius: 0.5rem;
 
     /* Custom tokens */
     --navy: 220 45% 18%;
     --navy-light: 220 35% 30%;
     --charcoal: 220 15% 20%;
-    --charcoal-light: 220 10% 40%;
-    --warm-white: 40 20% 98%;
-    --warm-gray: 40 10% 93%;
-    --gold-accent: 38 60% 55%;
+    --charcoal-light: 220 11% 32%;
+    --warm-white: 40 33% 96%;
+    --warm-gray: 38 28% 91%;
+    --gold-accent: 38 40% 54%;
     --divider: 220 15% 90%;
 
     --sidebar-background: 0 0% 98%;
@@ -214,3 +214,8 @@
     background: linear-gradient(90deg, transparent 5%, hsl(var(--divider) / 0.4) 50%, transparent 95%);
   }
 }
+
+/* Readability (2026-12): light-weight body text reads thin on ivory, so the
+   sans body face never goes below regular weight. Display serif keeps its
+   light weight for headings. */
+.font-body.font-light { font-weight: 400; }

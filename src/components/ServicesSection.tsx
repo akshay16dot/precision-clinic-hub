@@ -72,7 +72,7 @@ const ServicesSection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-20"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             What Dr. Parmar Treats
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-4">
@@ -102,12 +102,11 @@ const ServicesSection = () => {
                     loading="lazy"
                     className={`w-full h-full transition-transform duration-700 group-hover:scale-[1.05] ${service.contain ? "object-contain" : "object-cover"}`}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent" />
-                  <p className="absolute bottom-2.5 left-4 font-body text-[10px] tracking-[0.3em] uppercase text-white/70">
-                    {service.icon}
-                  </p>
                 </div>
                 <div className="p-7 md:p-8 flex flex-col flex-1">
+                  <p className="mb-2 font-body text-xs tracking-[0.12em] uppercase text-charcoal-light">
+                    {service.icon}
+                  </p>
                   <h3 className="font-display text-xl md:text-2xl font-medium text-navy mb-4 group-hover:text-charcoal transition-colors duration-300">
                     {service.title}
                   </h3>

@@ -15,7 +15,7 @@ const steps = [
   {
     num: "03",
     title: "Rebuild",
-    body: "Dr. Parmar coordinates your care and follow-up with the team at your chosen office.",
+    body: "Dr. Parmar coordinates your care and follow-up with the team in Hamilton.",
   },
 ];
 
@@ -36,7 +36,7 @@ const HowItWorks = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-14 md:mb-20"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             What to Expect
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.05]">

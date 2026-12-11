@@ -70,7 +70,7 @@ const App = () => (
           <Route path="/contact" element={<Contact />} />
           <Route path="/traveling-for-care" element={<RegionalTravel />} />
           <Route path="/locations/hamilton" element={<PracticeLocation slug="hamilton" />} />
-          <Route path="/locations/jersey-city" element={<PracticeLocation slug="jersey-city" />} />
+          <Route path="/locations/jersey-city" element={<RedirectTo to="/locations/hamilton" />} />
           <Route path="/clinical-cases" element={<ClinicalCases />} />
           <Route path="/professional-education" element={<ProfessionalEducation />} />
           <Route path="/patient-questions" element={<PatientQuestions />} />

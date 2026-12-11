@@ -22,14 +22,14 @@ const GoogleReviewSection = () => (
   <section id="google-reviews" className="section-padding bg-secondary/30" aria-labelledby="public-reviews-heading">
     <div className="luxury-container">
       <div className="max-w-2xl mx-auto text-center mb-10">
-        <p className="font-body text-[10px] tracking-[0.3em] uppercase text-charcoal-light mb-4">From Google &amp; Zocdoc</p>
+        <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">From Google &amp; Zocdoc</p>
         <h2 id="public-reviews-heading" className="font-display text-3xl md:text-4xl font-light text-navy">Patient reviews of Dr. Akshay Parmar</h2>
         <p className="font-body text-sm text-charcoal-light leading-relaxed mt-4">Selected public review excerpts about implant treatment, restorative care and the experience of seeing Dr. Parmar.</p>
       </div>
       <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
         {excerpts.map((review) => (
           <figure key={`${review.source}-${review.name}`} className="border border-divider bg-background p-7 md:p-10 flex flex-col">
-            <p className="text-navy tracking-widest mb-5" aria-label="Individual review: 5 out of 5 stars">★★★★★</p>
+            <p className="text-navy tracking-[0.12em] mb-5" aria-label="Individual review: 5 out of 5 stars">★★★★★</p>
             <p className="font-body text-xs text-charcoal-light mb-3">{review.context}</p>
             <blockquote className="font-display text-xl md:text-2xl text-navy leading-relaxed flex-1"><p>“{review.quote}”</p></blockquote>
             <figcaption className="font-body text-xs text-charcoal-light mt-6 leading-relaxed">
@@ -41,9 +41,9 @@ const GoogleReviewSection = () => (
         ))}
       </div>
       <div className="max-w-2xl mx-auto text-center mt-8">
-        <p className="font-body text-xs text-charcoal-light leading-relaxed">These are selected individual reviews, not an overall practice rating. Brooklyn reviews describe care at Dr. Romano’s practice when Dr. Parmar worked there. Dr. Parmar now sees patients only in Hamilton and Jersey City, New Jersey.</p>
-        <p className="font-body text-[11px] text-charcoal-light mt-4">Latest excerpt verified November 26, 2026. Excerpts are shortened; individual experiences and treatment results vary.</p>
-        <Link to="/contact" className="inline-block mt-5 py-3 font-body text-xs uppercase tracking-widest text-navy underline underline-offset-4">See Dr. Parmar in Hamilton or Jersey City</Link>
+        <p className="font-body text-xs text-charcoal-light leading-relaxed">These are selected individual reviews, not an overall practice rating. Brooklyn reviews describe care at Dr. Romano’s practice when Dr. Parmar worked there. Jersey City reviews describe care at Dental Associates of Jersey City, where Dr. Parmar also works as an associate.</p>
+        <p className="font-body text-[13px] text-charcoal-light mt-4">Latest excerpt verified November 26, 2026. Excerpts are shortened; individual experiences and treatment results vary.</p>
+        <Link to="/contact" className="inline-block mt-5 py-3 font-body text-xs uppercase tracking-[0.12em] text-navy underline underline-offset-4">See Dr. Parmar in Hamilton</Link>
       </div>
     </div>
   </section>

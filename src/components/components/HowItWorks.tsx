@@ -36,7 +36,7 @@ const HowItWorks = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-14 md:mb-20"
         >
-          <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-5">
+          <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
             What to Expect
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.05]">
@@ -76,7 +76,7 @@ const HowItWorks = () => {
         >
           <Link
             to="/contact"
-            className="cta-tactile inline-block px-12 py-[18px] bg-navy text-primary-foreground font-body text-[12px] tracking-[0.25em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
+            className="cta-tactile inline-block px-12 py-[18px] bg-navy text-primary-foreground font-body text-[12px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
           >
             Book a Consultation
           </Link>

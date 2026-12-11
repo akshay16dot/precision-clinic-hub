@@ -61,7 +61,7 @@ const Testimonials = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-            className="font-body text-[10px] tracking-[0.35em] uppercase text-primary-foreground/45 mb-6"
+            className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-6"
           >
             Patient Experience
           </motion.p>
@@ -77,7 +77,7 @@ const Testimonials = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="font-body text-xs md:text-sm text-primary-foreground/55 font-light tracking-wide"
+            className="font-body text-xs md:text-sm text-primary-foreground/85 font-light tracking-wide"
           >
             Reflections on care, comfort, and clinical transformation.
           </motion.p>
@@ -115,13 +115,13 @@ const Testimonials = () => {
                   "{t.quote}"
                 </p>
                 <div className="flex items-center gap-4">
-                  <span className="font-body text-[11px] tracking-[0.1em] text-charcoal font-medium">
+                  <span className="font-body text-[13px] tracking-[0.1em] text-charcoal font-medium">
                     {t.name}
                   </span>
                   {t.tag && (
                     <>
                       <span className="w-px h-3 bg-border" />
-                      <span className="font-body text-[10px] tracking-[0.2em] uppercase text-charcoal-light/50">
+                      <span className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90">
                         {t.tag}
                       </span>
                     </>

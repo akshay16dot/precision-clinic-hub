@@ -61,8 +61,8 @@ const CompareSlider = ({ before, after, label }: { before: string; after: string
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5 3L2 8l3 5M11 3l3 5-3 5" stroke="hsl(215 35% 20%)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </div>
         {/* Labels */}
-        <span className="absolute top-4 left-4 font-body text-[10px] tracking-[0.3em] uppercase text-white/70">Before</span>
-        <span className="absolute top-4 right-4 font-body text-[10px] tracking-[0.3em] uppercase text-white/70">After</span>
+        <span className="absolute top-4 left-4 font-body text-xs tracking-[0.12em] uppercase text-white/85">Before</span>
+        <span className="absolute top-4 right-4 font-body text-xs tracking-[0.12em] uppercase text-white/85">After</span>
       </div>
       <p className="font-body text-xs text-charcoal-light font-light mt-4 tracking-wide">{label}</p>
     </div>
@@ -71,7 +71,7 @@ const CompareSlider = ({ before, after, label }: { before: string; after: string
 
 /* ─── Section helpers ─── */
 const SectionLabel = ({ children }: { children: string }) => (
-  <p className="font-body text-[10px] tracking-[0.35em] uppercase text-charcoal-light mb-6">{children}</p>
+  <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">{children}</p>
 );
 
 const SectionTitle = ({ children }: { children: React.ReactNode }) => (
@@ -111,7 +111,7 @@ const VeneersAesthetic = () => {
               transition={{ duration: 1, delay: 0.5 }}
               className="max-w-lg"
             >
-              <p className="font-body text-[10px] tracking-[0.4em] uppercase text-charcoal-light mb-6">
+              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-6">
                 Veneers &amp; Aesthetic Reconstruction
               </p>
 
@@ -128,10 +128,10 @@ const VeneersAesthetic = () => {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mt-10">
-                <a href="/contact" className="inline-block px-9 py-4 bg-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:opacity-90" style={{ color: "hsl(40 20% 98%)" }}>
+                <a href="/contact" className="inline-block px-9 py-4 bg-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-90" style={{ color: "hsl(40 20% 98%)" }}>
                   Schedule a Consultation
                 </a>
-                <a href="#transformations" className="inline-block px-9 py-4 border border-divider text-navy font-body text-[11px] tracking-[0.25em] uppercase transition-all duration-300 hover:border-navy">
+                <a href="#transformations" className="inline-block px-9 py-4 border border-divider text-navy font-body text-[13px] tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy">
                   View Smile Transformations
                 </a>
               </div>
@@ -280,7 +280,7 @@ const VeneersAesthetic = () => {
           <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
             <Link
               to="/veneers-aesthetic-reconstruction"
-              className="inline-block font-body text-[10px] tracking-[0.25em] uppercase text-navy border-b border-navy/30 pb-0.5 hover:border-navy transition-colors"
+              className="inline-block font-body text-xs tracking-[0.12em] uppercase text-navy border-b border-navy/30 pb-0.5 hover:border-navy transition-colors"
             >
               Learn About the Process
             </Link>

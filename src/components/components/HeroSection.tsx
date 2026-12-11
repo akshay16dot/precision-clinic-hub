@@ -29,7 +29,7 @@ const HeroSection = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           >
-            <p className="font-body text-[10px] sm:text-[11px] tracking-[0.32em] uppercase text-charcoal-light mb-6 sm:mb-8">
+            <p className="font-body text-xs sm:text-[13px] tracking-[0.12em] uppercase text-charcoal-light mb-6 sm:mb-8">
               Board-Certified Prosthodontist · Hamilton Township, NJ
             </p>
 
@@ -48,21 +48,21 @@ const HeroSection = () => {
             <div className="flex flex-col items-center lg:items-start gap-5">
               <Link
                 to="/contact"
-                className="cta-tactile inline-block px-12 py-[18px] bg-navy text-primary-foreground font-body text-[12px] tracking-[0.25em] uppercase font-medium transition-all duration-300 hover:bg-navy/90 shadow-[0_10px_30px_-10px_hsl(220_45%_18%/0.45)] w-full sm:w-auto text-center"
+                className="cta-tactile inline-block px-12 py-[18px] bg-navy text-primary-foreground font-body text-[12px] tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90 shadow-[0_10px_30px_-10px_hsl(220_45%_18%/0.45)] w-full sm:w-auto text-center"
               >
                 Book a Consultation
               </Link>
 
               <Link
                 to="/clinical-assessment"
-                className="font-body text-[11px] tracking-[0.14em] uppercase text-charcoal-light/75 hover:text-navy transition-colors duration-300 border-b border-charcoal-light/25 hover:border-navy/40 pb-0.5"
+                className="font-body text-[13px] tracking-[0.14em] uppercase text-charcoal-light/75 hover:text-navy transition-colors duration-300 border-b border-charcoal-light/25 hover:border-navy/40 pb-0.5"
               >
                 Not ready? Start with a 2-minute online assessment
               </Link>
             </div>
 
             <div className="mt-10 sm:mt-12 pt-6 border-t border-divider max-w-md mx-auto lg:mx-0">
-              <p className="font-body text-[9.5px] sm:text-[10px] tracking-[0.22em] uppercase text-charcoal-light/60 leading-loose">
+              <p className="font-body text-xs sm:text-xs tracking-[0.12em] uppercase text-charcoal-light/90 leading-loose">
                 Trained at Memorial Sloan Kettering &nbsp;·&nbsp; Former NYU Faculty
                 &nbsp;·&nbsp; (609) 585-1616
               </p>

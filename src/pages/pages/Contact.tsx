@@ -28,7 +28,7 @@ const Contact = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="font-body text-xs tracking-[0.35em] uppercase text-charcoal-light mb-8"
+            className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-8"
           >
             Board-Certified Prosthodontist · New Jersey
           </motion.p>
@@ -77,7 +77,7 @@ const Contact = () => {
             <motion.div {...fadeUp} transition={{ duration: 0.8, delay: 0.2 }}>
               <div className="space-y-12 lg:pt-4">
                 <div>
-                  <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
                     Location
                   </p>
                   <p className="font-display text-xl md:text-2xl font-light text-charcoal leading-relaxed">
@@ -99,7 +99,7 @@ const Contact = () => {
                 <div className="w-12 h-px bg-navy" />
 
                 <div>
-                  <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
                     Contact
                   </p>
                   <a
@@ -113,7 +113,7 @@ const Contact = () => {
                 <div className="w-12 h-px bg-navy" />
 
                 <div>
-                  <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
                     Consultation Process
                   </p>
                   <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
@@ -124,7 +124,7 @@ const Contact = () => {
                 <div className="w-12 h-px bg-navy" />
 
                 <div>
-                  <p className="font-body text-xs tracking-[0.2em] uppercase text-charcoal-light mb-4">
+                  <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-4">
                     Virtual Consultation
                   </p>
                   <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
@@ -132,7 +132,7 @@ const Contact = () => {
                   </p>
                   <Link
                     to="/virtual-consultation"
-                    className="inline-block px-8 py-3 border border-navy text-navy font-body text-xs tracking-[0.2em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
+                    className="inline-block px-8 py-3 border border-navy text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:bg-navy hover:text-primary-foreground"
                   >
                     Request Virtual Consultation
                   </Link>

@@ -33,26 +33,26 @@ type SeoEntry = { title: string; description: string };
 
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
-    title: "Dr. Akshay Parmar | Prosthodontist in Hamilton & Jersey City, NJ",
-    description: "Board-certified prosthodontist in Hamilton and Jersey City, welcoming inquiries from New Jersey, NYC and Philadelphia for implant, reconstructive and maxillofacial care.",
+    title: "Dr. Akshay Parmar | Prosthodontist in Hamilton Township, NJ",
+    description: "Board-certified prosthodontist in Hamilton Township, NJ, welcoming inquiries from New Jersey, NYC and Philadelphia for implant, reconstructive and maxillofacial care.",
   },
   "/about": {
     title: "About Dr. Akshay Parmar | Board-Certified Prosthodontist",
-    description: "Explore Dr. Parmar’s training, credentials and treatment philosophy. Seeing patients as an associate prosthodontist in Hamilton and Jersey City, NJ.",
+    description: "Explore Dr. Parmar’s training, credentials and treatment philosophy. Seeing patients in Hamilton, NJ.",
   },
   "/contact": {
-    title: "Book with Dr. Akshay Parmar | Hamilton & Jersey City",
-    description: "Choose Hamilton or Jersey City to schedule with Dr. Akshay Parmar. Practice phone numbers, directions and appointment information.",
+    title: "Book with Dr. Akshay Parmar | Hamilton, NJ",
+    description: "Schedule with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Phone, directions and appointment information.",
   },
 
   // Service pages
   "/dental-implants-new-jersey": {
-    title: "Dental Implants | Dr. Akshay Parmar | Hamilton & Jersey City",
-    description: "Dental implant evaluation, placement and restoration with board-certified prosthodontist Dr. Akshay Parmar. Choose Hamilton or Jersey City for your consultation.",
+    title: "Dental Implants | Dr. Akshay Parmar | Hamilton, NJ",
+    description: "Dental implant evaluation, placement and restoration with board-certified prosthodontist Dr. Akshay Parmar. Consultations in Hamilton, NJ.",
   },
   "/full-arch-implants-new-jersey": {
     title: "All-on-4 & Full-Arch Implants | Dr. Akshay Parmar, NJ",
-    description: "Explore full-arch implant care with Dr. Akshay Parmar, from treatment planning through restoration and maintenance. Consultations in Hamilton and Jersey City.",
+    description: "Explore full-arch implant care with Dr. Akshay Parmar, from treatment planning through restoration and maintenance. Consultations in Hamilton, NJ.",
   },
   "/immediate-implant-rehabilitation": {
     title: "Immediate Dental Implants, Teeth in a Day | Hamilton, NJ",
@@ -72,7 +72,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   },
   "/veneers-aesthetic-reconstruction": {
     title: "Porcelain Veneers | Dr. Akshay Parmar | New Jersey",
-    description: "Natural-looking porcelain veneers and aesthetic reconstruction planned with function and facial harmony in mind. See Dr. Parmar in Hamilton or Jersey City.",
+    description: "Natural-looking porcelain veneers and aesthetic reconstruction planned with function and facial harmony in mind. See Dr. Parmar in Hamilton, NJ.",
   },
   "/maxillofacial-rehabilitation": {
     title: "Maxillofacial Prosthodontics, Oral Cancer Care | NJ",
@@ -243,7 +243,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   },
   "/testimonials": {
     title: "Dr. Akshay Parmar Reviews | Google & Zocdoc Patient Experiences",
-    description: "Read selected Google and Zocdoc reviews of Dr. Akshay Parmar’s implant and restorative care. Now seeing patients in Hamilton and Jersey City, New Jersey.",
+    description: "Read selected Google and Zocdoc reviews of Dr. Akshay Parmar’s implant and restorative care. Now seeing patients in Hamilton, New Jersey.",
   },
   "/professional-testimonials": {
     title: "What Referring Dentists Say | Dr. Akshay Parmar, NJ",

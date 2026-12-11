@@ -31,7 +31,7 @@ const PhilosophySection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-14 md:mb-20 max-w-2xl mx-auto"
         >
-          <p className="font-body text-[10px] md:text-xs tracking-[0.35em] uppercase text-primary-foreground/55 mb-5 md:mb-6">
+          <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-primary-foreground/55 mb-5 md:mb-6">
             How Dr. Parmar Works
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-primary-foreground leading-[1.05] mb-5">
@@ -84,7 +84,7 @@ const PhilosophySection = () => {
                 WebkitMaskImage: "linear-gradient(180deg, transparent 0%, black 7%, black 93%, transparent 100%)",
               }}
             />
-            <p className="font-body text-[9px] tracking-[0.25em] uppercase text-primary-foreground/40 mt-3 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/40 mt-3 text-center">
               STABLE Protocol™ implant surgery, Hamilton Township
             </p>
           </motion.div>

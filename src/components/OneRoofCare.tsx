@@ -28,7 +28,7 @@ const OneRoofCare = ({ dark = false, compact = false }: OneRoofCareProps) => {
           transition={{ duration: 0.75 }}
           className="max-w-4xl mx-auto text-center"
         >
-          <p className={`font-body text-[10px] tracking-[0.38em] uppercase mb-5 ${dark ? "text-white/45" : "text-charcoal-light"}`}>
+          <p className={`font-body text-xs tracking-[0.12em] uppercase mb-5 ${dark ? "text-white/85" : "text-charcoal-light"}`}>
             A Connected Treatment Plan
           </p>
           <h2 className={`font-display text-3xl sm:text-4xl md:text-5xl font-light leading-[1.08] mb-7 ${dark ? "text-white/90" : "text-navy"}`}>
@@ -36,17 +36,17 @@ const OneRoofCare = ({ dark = false, compact = false }: OneRoofCareProps) => {
             <br className="hidden sm:block" />
             <span className="italic"> one considered plan.</span>
           </h2>
-          <p className={`font-body text-sm md:text-base font-light leading-relaxed max-w-3xl mx-auto ${dark ? "text-white/55" : "text-charcoal-light"}`}>
+          <p className={`font-body text-sm md:text-base font-light leading-relaxed max-w-3xl mx-auto ${dark ? "text-white/85" : "text-charcoal-light"}`}>
             Dr. Parmar plans the final teeth from the beginning, connecting diagnosis, surgical planning, restoration and maintenance. He coordinates your care with the team at your treating practice, with the treatment setting and sequence determined by your individual needs.
           </p>
 
           <div className={`grid grid-cols-1 sm:grid-cols-5 gap-px mt-10 md:mt-12 ${dark ? "bg-white/10" : "bg-divider"}`}>
             {stages.map((stage, index) => (
               <div key={stage} className={`px-4 py-5 ${dark ? "bg-[hsl(30_8%_10%)]" : "bg-background"}`}>
-                <p className={`font-body text-[9px] tracking-[0.2em] uppercase mb-2 ${dark ? "text-white/30" : "text-charcoal-light/45"}`}>
+                <p className={`font-body text-xs tracking-[0.12em] uppercase mb-2 ${dark ? "text-white/30" : "text-charcoal-light/45"}`}>
                   {String(index + 1).padStart(2, "0")}
                 </p>
-                <p className={`font-body text-[12px] leading-relaxed ${dark ? "text-white/65" : "text-navy"}`}>
+                <p className={`font-body text-[12px] leading-relaxed ${dark ? "text-white/85" : "text-navy"}`}>
                   {stage}
                 </p>
               </div>

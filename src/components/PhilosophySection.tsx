@@ -31,7 +31,7 @@ const PhilosophySection = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-14 md:mb-20 max-w-2xl mx-auto"
         >
-          <p className="font-body text-[10px] md:text-xs tracking-[0.35em] uppercase text-primary-foreground/55 mb-5 md:mb-6">
+          <p className="font-body text-xs md:text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-5 md:mb-6">
             How Dr. Parmar Works
           </p>
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-primary-foreground leading-[1.05] mb-5">
@@ -39,7 +39,7 @@ const PhilosophySection = () => {
             <br className="hidden sm:block" />
             <span className="italic"> and built around you</span>
           </h2>
-          <p className="font-body text-sm md:text-[15px] text-primary-foreground/65 font-light leading-relaxed max-w-xl mx-auto">
+          <p className="font-body text-sm md:text-[15px] text-primary-foreground/85 font-light leading-relaxed max-w-xl mx-auto">
             Every treatment follows the STABLE Protocol™, Dr. Parmar's system for Soft Tissue And Bone Level Esthetics, taught to surgeons across the USA and India. A few of its principles:
           </p>
         </motion.div>
@@ -58,7 +58,7 @@ const PhilosophySection = () => {
               <h3 className="font-display text-xl md:text-2xl font-light text-primary-foreground mb-3 md:mb-4 leading-snug">
                 {item.title}
               </h3>
-              <p className="font-body text-sm md:text-[15px] text-primary-foreground/65 font-light leading-relaxed">
+              <p className="font-body text-sm md:text-[15px] text-primary-foreground/85 font-light leading-relaxed">
                 {item.text}
               </p>
             </motion.div>
@@ -84,7 +84,7 @@ const PhilosophySection = () => {
                 WebkitMaskImage: "linear-gradient(180deg, transparent 0%, black 7%, black 93%, transparent 100%)",
               }}
             />
-            <p className="font-body text-[9px] tracking-[0.25em] uppercase text-primary-foreground/40 mt-3 text-center">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mt-3 text-center">
               STABLE Protocol™ implant surgery, Hamilton Township
             </p>
           </motion.div>

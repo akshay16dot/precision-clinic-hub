@@ -29,7 +29,7 @@ const PageFooter = () => {
             <Link to="/">
               <img src={logoAP} alt="Dr. Akshay Parmar" className="h-44 md:h-56 mb-6" style={{ filter: "invert(1)" }} />
             </Link>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-3">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-3">
               Board-Certified Prosthodontist
             </p>
             <a
@@ -50,7 +50,7 @@ const PageFooter = () => {
 
           {/* Navigation */}
           <div className="space-y-2.5">
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-4">
               Practice
             </p>
             <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/55 hover:text-primary-foreground/80 tracking-wide transition-colors">Dental Implants</Link>
@@ -64,14 +64,14 @@ const PageFooter = () => {
 
           {/* Professional Links */}
           <div>
-            <p className="font-body text-[10px] tracking-[0.3em] uppercase text-primary-foreground/45 mb-4">
+            <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/45 mb-4">
               Professional Platforms
             </p>
             <div className="space-y-4">
               {professionalLinks.map((link, i) => (
                 <a key={i} href={link.url} target="_blank" rel="noopener noreferrer" className="block group">
                   <p className="font-body text-xs text-primary-foreground/60 group-hover:text-primary-foreground/80 tracking-wide transition-colors">{link.name}</p>
-                  <p className="font-body text-[10px] text-primary-foreground/40 mt-0.5">{link.description}</p>
+                  <p className="font-body text-xs text-primary-foreground/40 mt-0.5">{link.description}</p>
                 </a>
               ))}
             </div>
