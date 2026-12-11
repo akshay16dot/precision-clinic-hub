@@ -1,3 +1,4 @@
+import { acquisitionSourceLabel, recordConsultationForm } from "../_shared/consultation-tracking.ts";
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.49.1";
 
@@ -15,6 +16,7 @@ interface VirtualConsultationPayload {
   caseDescription: string;
   pageUrl?: string;
   honeypot?: string;
+  acquisitionSource?: string;
   fileNames?: string[];
   fileContents?: string[]; // base64 encoded
   fileMimeTypes?: string[];
@@ -101,6 +103,7 @@ serve(async (req) => {
             <tr><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Primary Concern:</td><td style="padding:8px 16px;color:#444;">${escapeHtml(payload.primaryConcern)}</td></tr>
             <tr style="background:#fafafa;"><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Clinical Situation:</td><td style="padding:8px 16px;color:#444;">${escapeHtml(payload.clinicalSituation)}</td></tr>
             <tr><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Case Description:</td><td style="padding:8px 16px;color:#444;white-space:pre-wrap;">${escapeHtml(payload.caseDescription.trim())}</td></tr>
+            <tr><td style="padding:8px 16px;font-weight:600">Discovery source:</td><td style="padding:8px 16px">${acquisitionSourceLabel(payload.acquisitionSource)}</td></tr>
             ${filesNote}
           </table>
         </div>
@@ -193,6 +196,8 @@ serve(async (req) => {
     } catch (ackErr) {
       console.error("Acknowledgement email error:", ackErr);
     }
+
+    await recordConsultationForm("virtual", payload.acquisitionSource);
 
     return new Response(
       JSON.stringify({ success: true }),

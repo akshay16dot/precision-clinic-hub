@@ -42,17 +42,17 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   },
   "/contact": {
     title: "Book with Dr. Akshay Parmar | Hamilton, NJ",
-    description: "Schedule with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Phone, directions and appointment information.",
+    description: "Schedule with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Call the office or send a consultation request.",
   },
 
   // Service pages
   "/dental-implants-new-jersey": {
-    title: "Dental Implants | Dr. Akshay Parmar | Hamilton, NJ",
-    description: "Dental implant evaluation, placement and restoration with board-certified prosthodontist Dr. Akshay Parmar. Consultations in Hamilton, NJ.",
+    title: "Dental Implants in Hamilton Township, NJ | Dr. Akshay Parmar",
+    description: "Replace missing teeth with dental implants in Hamilton Township, NJ. Explore single-tooth implants, bridges, and implant dentures with Dr. Akshay Parmar.",
   },
   "/full-arch-implants-new-jersey": {
-    title: "All-on-4 & Full-Arch Implants | Dr. Akshay Parmar, NJ",
-    description: "Explore full-arch implant care with Dr. Akshay Parmar, from treatment planning through restoration and maintenance. Consultations in Hamilton, NJ.",
+    title: "All-on-4 & All-on-X Implants in Hamilton Township, NJ",
+    description: "Explore fixed full-arch teeth with All-on-4 and All-on-X dental implants. See board-certified prosthodontist Dr. Akshay Parmar in Hamilton Township, NJ.",
   },
   "/immediate-implant-rehabilitation": {
     title: "Immediate Dental Implants, Teeth in a Day | Hamilton, NJ",
@@ -71,8 +71,8 @@ const PAGE_SEO: Record<string, SeoEntry> = {
       "Severe wear, erosion and collapsed bite. Recovering lost vertical dimension with restorations planned around how your jaw actually works.",
   },
   "/veneers-aesthetic-reconstruction": {
-    title: "Porcelain Veneers | Dr. Akshay Parmar | New Jersey",
-    description: "Natural-looking porcelain veneers and aesthetic reconstruction planned with function and facial harmony in mind. See Dr. Parmar in Hamilton, NJ.",
+    title: "Porcelain Veneers in Hamilton Township, NJ | Dr. Akshay Parmar",
+    description: "Considering porcelain veneers in Hamilton Township, NJ? See a before-and-after case and learn how Dr. Akshay Parmar evaluates your smile, teeth, and bite.",
   },
   "/maxillofacial-rehabilitation": {
     title: "Maxillofacial Prosthodontics, Oral Cancer Care | NJ",

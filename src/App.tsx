@@ -5,6 +5,8 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { lazy, Suspense } from "react";
 
+import ConsultationTracking from "@/components/ConsultationTracking";
+
 const Index = lazy(() => import("./pages/Index"));
 const DentalImplants = lazy(() => import("./pages/DentalImplants"));
 const FullArchImplants = lazy(() => import("./pages/FullArchImplants"));
@@ -52,6 +54,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <ConsultationTracking />
         <Suspense fallback={<div className="min-h-screen bg-background" aria-hidden="true" />}>
         <Routes>
           <Route path="/" element={<Index />} />

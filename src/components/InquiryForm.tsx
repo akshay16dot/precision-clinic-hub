@@ -1,3 +1,4 @@
+import { consultationSource, isSitePreview } from "@/lib/consultationTracking";
 import { useId, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 
@@ -32,6 +33,11 @@ const InquiryForm = ({
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (honeypot || formState === "submitting" || formState === "success") return;
+    if (isSitePreview) {
+      setFormState("success");
+      return;
+    }
     setFormState("submitting");
 
     try {
@@ -40,10 +46,11 @@ const InquiryForm = ({
           name: name.trim(),
           email: email.trim(),
           phone: phone.trim() || undefined,
-          message: message.trim(),
+          message: fields.includes("message") ? message.trim() : "Please contact me to arrange a consultation.",
           formType,
           pageSource,
-          pageUrl: window.location.href,
+          pageUrl: window.location.origin + window.location.pathname,
+          acquisitionSource: formType === "Consultation Request" ? consultationSource() : undefined,
           honeypot,
         },
       });
@@ -65,7 +72,9 @@ const InquiryForm = ({
           Thank You
         </h3>
         <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
-          Your message was sent to Dr. Parmar’s inquiry inbox. This does not confirm an appointment.
+          {isSitePreview ? "Preview only. No request was sent." : formType === "Consultation Request"
+            ? "Your request has been sent. The office will contact you to arrange an appointment."
+            : "Your message was sent to Dr. Parmar’s inquiry inbox. This does not confirm an appointment."}
         </p>
       </div>
     );
@@ -82,7 +91,7 @@ const InquiryForm = ({
         </p>
       )}
 
-      <p className="font-body text-xs text-charcoal-light leading-relaxed mb-6">This message goes to Dr. Parmar’s inquiry inbox; it does not book an appointment. For scheduling and fees, <a href="/contact" className="text-navy underline">contact your preferred practice</a>. Please do not include medical records or sensitive clinical details here.</p>
+      {fields.includes("message") ? <p className="font-body text-xs text-charcoal-light leading-relaxed mb-6">This message goes to Dr. Parmar’s inquiry inbox; it does not book an appointment. For scheduling and fees, <a href="/contact" className="text-navy underline">contact your preferred practice</a>. Please do not include medical records or sensitive clinical details here.</p> : <p className="mb-6 font-body text-sm text-charcoal-light">The office will contact you to arrange a time. For the quickest response, call the office above.</p>}
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* Honeypot */}
         <div className="absolute opacity-0 pointer-events-none" aria-hidden="true" tabIndex={-1}>

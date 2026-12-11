@@ -1,3 +1,4 @@
+import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import dentureBefore from "@/assets/case5-before.png";
 import dentureAfter from "@/assets/case5-after.png";
@@ -72,9 +73,9 @@ const DentalImplants = () => {
       <SiteNavigation />
 
       <PageHero
-        subtitle="Board-Certified Prosthodontist · New Jersey"
-        title="Advanced Dental Implant"
-        titleItalic="Rehabilitation"
+        subtitle="Board-Certified Prosthodontist · Hamilton Township, NJ"
+        title="Dental Implants"
+        titleItalic="in Hamilton Township"
         paragraphs={[
           "Dental implants can replace one missing tooth or support a full row of teeth. When appropriate, Dr. Akshay Parmar and the Hamilton team coordinate planning, implant placement, and restoration.",
         ]}
@@ -194,6 +195,9 @@ const DentalImplants = () => {
       <PageCTA
         description="Begin with a comprehensive evaluation to determine the most appropriate implant rehabilitation pathway for your clinical needs."
       />
+      <HamiltonVisit treatment="Dental implant consultations">
+        Meet with Dr. Akshay Parmar at 1544 Kuser Road. He’ll assess whether a single implant, an implant-supported bridge, or another option can replace your missing teeth.
+      </HamiltonVisit>
       <PageFooter />
     </main>
   );

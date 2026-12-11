@@ -1,3 +1,4 @@
+import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import smileBefore from "@/assets/all-on-four-smile-before.webp";
 import smileAfter from "@/assets/all-on-four-smile-after.webp";
@@ -77,9 +78,9 @@ const FullArchImplants = () => {
       <SiteNavigation />
 
       <PageHero
-        subtitle="Board-Certified Prosthodontist · New Jersey"
-        title="All-on-4 & Full-Arch"
-        titleItalic="Implant Rehabilitation"
+        subtitle="Board-Certified Prosthodontist · Hamilton Township, NJ"
+        title="Full-Arch Dental Implants"
+        titleItalic="All-on-4 & All-on-X"
         paragraphs={[
           "All-on-4, All-on-6 and All-on-X replace a full row of teeth with a fixed bridge supported by dental implants.",
           "Dr. Akshay Parmar coordinates care with the treating team in Hamilton, from planning through follow-up. Some patients can receive temporary teeth on the day of surgery.",
@@ -475,6 +476,9 @@ const FullArchImplants = () => {
           </motion.div>
         </div>
       </section>
+      <HamiltonVisit treatment="All-on-X consultations">
+        At our Kuser Road office, Dr. Parmar can assess whether fixed full-arch teeth are right for you and explain how bone, bite, and your goals help determine the number of implants.
+      </HamiltonVisit>
       <PageFooter />
     </main>
   );

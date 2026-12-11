@@ -1,3 +1,4 @@
+import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import veneersBefore from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-before.webp";
 import veneersAfter from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-after.webp";
@@ -104,7 +105,7 @@ const VeneersAesthetic = () => {
               className="max-w-lg"
             >
               <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
-                Veneers &amp; Aesthetic Reconstruction
+                Board-Certified Prosthodontist · Hamilton Township, NJ
               </p>
 
               <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[1.08] mb-8">
@@ -282,6 +283,9 @@ const VeneersAesthetic = () => {
         title="A Smile Designed for Long-Term Stability"
         description="Every smile is unique. Treatment begins with comprehensive evaluation, digital planning, and biologically respectful design."
       />
+      <HamiltonVisit treatment="Porcelain veneer consultations">
+        At our Kuser Road office, Dr. Parmar reviews your bite, tooth structure, and smile goals to help you choose among veneers, bonding, or other options.
+      </HamiltonVisit>
       <PageFooter />
     </main>
   );

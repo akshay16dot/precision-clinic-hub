@@ -1,3 +1,4 @@
+import { consultationSource, isSitePreview } from "@/lib/consultationTracking";
 import { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -74,7 +75,11 @@ const VirtualConsultation = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (honeypot) return;
+    if (honeypot || formState === "submitting") return;
+    if (isSitePreview) {
+      setFormState("success");
+      return;
+    }
     setFormState("submitting");
 
     try {
@@ -98,7 +103,8 @@ const VirtualConsultation = () => {
           primaryConcern,
           clinicalSituation,
           caseDescription: caseDescription.trim(),
-          pageUrl: window.location.href,
+          pageUrl: window.location.origin + window.location.pathname,
+          acquisitionSource: consultationSource(),
           honeypot,
           fileNames: fileNames.length > 0 ? fileNames : undefined,
           fileContents: fileContents.length > 0 ? fileContents : undefined,
@@ -137,7 +143,7 @@ const VirtualConsultation = () => {
 
               <div className="space-y-6 max-w-lg mx-auto mb-12">
                 <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                  Thank you for submitting your Virtual Consultation request.
+                  {isSitePreview ? "Preview only. No request was sent." : "Thank you for submitting your Virtual Consultation request."}
                 </p>
                 <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
                   Each request is personally reviewed to ensure appropriate case preparation and clinical suitability.

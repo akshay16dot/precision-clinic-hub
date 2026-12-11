@@ -1,3 +1,4 @@
+import { acquisitionSourceLabel, recordConsultationForm } from "../_shared/consultation-tracking.ts";
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 
 const corsHeaders = {
@@ -15,6 +16,7 @@ interface ContactPayload {
   pageSource: string;
   pageUrl?: string;
   honeypot?: string;
+  acquisitionSource?: string;
 }
 
 serve(async (req) => {
@@ -73,6 +75,10 @@ serve(async (req) => {
       ? `<tr style="background:#fafafa;"><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Page:</td><td style="padding:8px 16px;color:#444;"><a href="${escapeHtml(payload.pageUrl)}" style="color:#1a2942;">${escapeHtml(payload.pageUrl)}</a></td></tr>`
       : "";
 
+    const isHamiltonRequest = payload.formType === "Consultation Request" && payload.pageSource === "Hamilton Contact";
+    const sourceLine = isHamiltonRequest
+      ? `<tr><td style="padding:8px 16px;font-weight:600">Discovery source:</td><td style="padding:8px 16px">${acquisitionSourceLabel(payload.acquisitionSource)}</td></tr>`
+      : "";
     const htmlBody = `
       <div style="font-family: 'Helvetica Neue', Arial, sans-serif; max-width: 600px; margin: 0 auto;">
         <div style="background: #1a2942; padding: 32px; text-align: center;">
@@ -88,6 +94,7 @@ serve(async (req) => {
             <tr><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Name:</td><td style="padding:8px 16px;color:#444;">${escapeHtml(payload.name.trim())}</td></tr>
             <tr style="background:#fafafa;"><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Email:</td><td style="padding:8px 16px;color:#444;"><a href="mailto:${escapeHtml(payload.email.trim())}" style="color:#1a2942;">${escapeHtml(payload.email.trim())}</a></td></tr>
             ${phoneLine}
+            ${sourceLine}
             <tr style="background:#fafafa;"><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Message:</td><td style="padding:8px 16px;color:#444;white-space:pre-wrap;">${escapeHtml(payload.message.trim())}</td></tr>
             ${pageUrlLine}
             <tr><td style="padding:8px 16px;font-weight:600;color:#1a2942;vertical-align:top;">Submitted:</td><td style="padding:8px 16px;color:#444;">${escapeHtml(timestamp)}</td></tr>
@@ -131,6 +138,10 @@ serve(async (req) => {
         JSON.stringify({ success: false, error: "Failed to send email" }),
         { status: 500, headers: { ...corsHeaders, "Content-Type": "application/json" } }
       );
+    }
+
+    if (isHamiltonRequest) {
+      await recordConsultationForm("hamilton", payload.acquisitionSource);
     }
 
     return new Response(

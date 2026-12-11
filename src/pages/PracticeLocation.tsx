@@ -3,6 +3,12 @@ import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
 import { practiceLocations, type LocationSlug } from "@/data/practiceLocations";
 import { usePageSEO } from "@/hooks/usePageSEO";
+const treatments = [
+  { name: "All-on-4 and All-on-X", to: "/full-arch-implants-new-jersey", description: "Explore fixed teeth for an entire upper or lower arch.", caseTo: "/clinical-case/full-arch-implant-reconstruction", caseLabel: "See a full-arch case" },
+  { name: "Dental implants", to: "/dental-implants-new-jersey", description: "Replace a missing tooth or use implants to stabilize a denture.", caseTo: "/clinical-case/implant-overdenture", caseLabel: "See an implant denture case" },
+  { name: "Porcelain veneers", to: "/veneers-aesthetic-reconstruction", description: "Discuss options for changing the shape or color of your front teeth.", caseTo: "/clinical-cases#veneers-crowns-intrinsic-staining", caseLabel: "See a veneers and crowns case" },
+];
+
 export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
  const location = practiceLocations.find(item => item.slug === slug)!;
  usePageSEO({ title: `Dr. Akshay Parmar | Prosthodontist in ${location.city}, NJ`, description: `See Dr. Akshay Parmar, board-certified prosthodontist, at ${location.address} in ${location.city}, NJ. ${location.days}, by appointment only. Call ${location.phone}.` });
@@ -11,7 +17,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
    <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">Request a consultation</Link>
    <p className="font-body text-xs uppercase tracking-[0.12em] text-brass mt-8 mb-5">Board-certified prosthodontist · {location.city}, NJ</p>
    <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Dr. Akshay Parmar<br /><span className="italic">in {location.city}.</span></h1>
-   <div className="grid gap-10 md:grid-cols-2 mt-10">
+   <div className="grid gap-10 md:grid-cols-2 mt-8">
     <div className="font-body text-sm leading-relaxed text-charcoal-light space-y-6">
      <p>{location.description}</p>
      <p>His clinical work includes dental implants, full-arch rehabilitation, veneers, full-mouth reconstruction and maxillofacial prosthetics. An evaluation establishes the appropriate treatment, setting and sequence for your individual needs.</p>
@@ -28,6 +34,21 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
      <div className="flex flex-wrap gap-5 font-body text-sm text-navy underline underline-offset-4"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address}, ${location.locality}`)}`} target="_blank" rel="noopener noreferrer">Directions</a></div>
     </aside>
    </div>
-  </div></section><PageFooter />
+  </div></section>
+  <section className="border-t border-divider bg-warm-gray px-5 py-10 sm:px-6 md:py-14" aria-labelledby="hamilton-treatments">
+   <div className="luxury-container max-w-5xl">
+    <h2 id="hamilton-treatments" className="font-display text-3xl text-navy md:text-4xl">Implants and veneers in Hamilton Township</h2>
+    <div className="mt-6 grid gap-4 md:grid-cols-3">
+     {treatments.map(treatment => (
+      <article key={treatment.to} className="flex flex-col gap-3 border border-divider bg-card p-5">
+       <h3 className="font-display text-2xl leading-tight text-navy"><Link to={treatment.to} className="underline decoration-1 underline-offset-4">{treatment.name}</Link></h3>
+       <p className="font-body text-sm leading-relaxed text-charcoal-light">{treatment.description}</p>
+       <Link to={treatment.caseTo} className="mt-auto py-1 font-body text-sm text-navy underline underline-offset-4">{treatment.caseLabel}</Link>
+      </article>
+     ))}
+    </div>
+   </div>
+  </section>
+  <PageFooter />
  </main>;
 }
