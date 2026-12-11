@@ -106,7 +106,7 @@ const mobileQuickLinks = [
 
 const mobileResources = patients.links?.filter(({ to }) => to !== "/patient-questions" && to !== "/contact") ?? [];
 
-const SiteNavigation = ({ dark = false }: { dark?: boolean }) => {
+const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const dropdownTimeout = useRef<NodeJS.Timeout | null>(null);

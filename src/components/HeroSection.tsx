@@ -12,15 +12,15 @@ const trustPoints = [
 ];
 
 const HeroSection = () => (
-  <section className="relative overflow-hidden bg-background lg:grid lg:grid-cols-[54%_46%]">
+  <section className="relative overflow-hidden bg-navy lg:grid lg:grid-cols-[54%_46%]">
     <div className="mx-auto flex w-full max-w-2xl flex-col justify-center px-5 pb-8 pt-7 sm:px-10 sm:py-12 lg:px-14 lg:py-20 xl:px-20">
       <div className="grid grid-cols-[minmax(0,1fr)_88px] items-center gap-3 sm:grid-cols-[minmax(0,1fr)_112px] lg:block">
         <div>
-          <p className="mb-2 font-body text-xs font-medium leading-relaxed text-charcoal-light sm:mb-4">
+          <p className="mb-2 font-body text-xs font-medium uppercase leading-relaxed tracking-[0.14em] text-gold sm:mb-4">
             Hamilton, New Jersey
           </p>
-          <h1 className="font-display text-[clamp(2rem,7vw,3.5rem)] font-light leading-[1.04] tracking-tight text-navy lg:text-6xl">
-            Restoring what you’ve lost, <span className="italic text-brass">with heart.</span>
+          <h1 className="font-display text-[clamp(2rem,7vw,3.5rem)] font-light leading-[1.04] tracking-tight text-primary-foreground lg:text-6xl">
+            Restoring what you’ve lost, <span className="italic text-moss">with heart.</span>
           </h1>
         </div>
         <img
@@ -33,11 +33,11 @@ const HeroSection = () => (
         />
       </div>
 
-      <p className="mt-4 max-w-md font-body text-base leading-relaxed text-charcoal-light sm:mt-6">
+      <p className="mt-4 max-w-md font-body text-base leading-relaxed text-primary-foreground/85 sm:mt-6">
         Implants, full-arch teeth, veneers and facial prosthetics, planned, placed and finished by one specialist.
       </p>
 
-      <ul className="mb-5 mt-4 max-w-md space-y-2 font-body text-sm leading-snug text-navy sm:mb-6">
+      <ul className="mb-5 mt-4 max-w-md space-y-2 font-body text-sm leading-snug text-primary-foreground sm:mb-6">
         {trustPoints.map((point) => (
           <li key={point} className="flex gap-3">
             <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" />
@@ -48,13 +48,13 @@ const HeroSection = () => (
 
       <div className="flex flex-col items-start gap-1 sm:gap-3">
         <ConsultationLink className="w-full sm:w-auto" />
-        <p className="max-w-md font-body text-sm leading-relaxed text-charcoal-light">{consultInfo.short}</p>
-        <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center font-body text-sm text-navy underline underline-offset-4">
+        <p className="max-w-md font-body text-sm leading-relaxed text-primary-foreground/80">{consultInfo.short}</p>
+        <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center font-body text-sm text-primary-foreground underline underline-offset-4">
           Take a 2-minute online assessment
         </Link>
       </div>
 
-      <Link to="/full-arch-implants-new-jersey" className="mt-4 flex min-h-16 max-w-sm items-center overflow-hidden rounded-sm border border-divider text-navy hover:border-navy sm:mt-6">
+      <Link to="/full-arch-implants-new-jersey" className="mt-4 flex min-h-16 max-w-sm items-center overflow-hidden rounded-sm border border-white/20 text-primary-foreground hover:border-white/60 sm:mt-6">
         <img src={fullArchFeature} alt="" width="1440" height="960" className="aspect-[4/3] w-20 shrink-0 self-stretch bg-black object-cover object-top" />
         <span className="px-3 py-2 text-sm font-medium leading-snug">Explore All-on-4 and full-arch implants</span>
       </Link>
@@ -62,7 +62,7 @@ const HeroSection = () => (
 
     <div className="relative hidden lg:block">
       <img src={heroPortrait} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-[center_25%]" />
-      <div className="absolute inset-0 bg-gradient-to-r from-background via-background/0 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/0 to-transparent" />
     </div>
   </section>
 );
