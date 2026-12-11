@@ -58,11 +58,12 @@ try {
         assert.deepEqual(issues, [], `${route} at ${viewport.width}×${viewport.height}: ${issues.join(", ")}`);
         if (route === "/maxillofacial-rehabilitation/") {
           const treatment = await header.evaluate((nav) => {
-            const logo = nav.querySelector("a:not([aria-label]) img");
-            return [getComputedStyle(nav).backgroundColor, getComputedStyle(logo).filter];
+            const mark = nav.querySelector("a svg");
+            return [getComputedStyle(nav).backgroundColor, mark?.querySelector("path")?.getAttribute("stroke") ?? ""];
           });
+          // Dark header, with the Meraki mark drawn in cream.
           assert.match(treatment[0], /^rgb\(\d{1,2}, \d{1,2}, \d{1,2}\)$/);
-          assert.match(treatment[1], /invert\(1\)/);
+          assert.equal(treatment[1].toUpperCase(), "#F4EEE2");
         }
       }
     } finally {
