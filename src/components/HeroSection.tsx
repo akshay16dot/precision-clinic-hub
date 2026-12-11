@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import heroCutout from "@/assets/dr-parmar-hero-cutout.webp";
-import fullArchFeature from "@/assets/full-arch-restoration-feature.webp";
 import ConsultationLink from "@/components/ConsultationLink";
 import { consultInfo } from "@/data/practiceLocations";
 
@@ -39,18 +38,15 @@ const HeroSection = () => (
         ))}
       </ul>
 
-      <div className="flex flex-col items-start gap-1 sm:gap-3">
-        <ConsultationLink className="w-full sm:w-auto" />
-        <p className="max-w-md font-body text-sm leading-relaxed text-primary-foreground/80">{consultInfo.short}</p>
-        <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center font-body text-sm text-primary-foreground underline underline-offset-4">
-          Take a 2-minute online assessment
-        </Link>
+      <div className="flex flex-col items-start gap-3">
+        <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-6">
+          <ConsultationLink className="w-full sm:w-auto" />
+          <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center justify-center font-body text-sm text-primary-foreground/80 underline decoration-primary-foreground/30 underline-offset-[6px] transition-colors hover:text-primary-foreground hover:decoration-primary-foreground sm:justify-start">
+            or start with a 2-minute assessment
+          </Link>
+        </div>
+        <p className="max-w-sm font-body text-[13px] italic leading-relaxed text-primary-foreground/60">{consultInfo.short}</p>
       </div>
-
-      <Link to="/full-arch-implants-new-jersey" className="mt-4 flex min-h-16 max-w-sm items-center overflow-hidden rounded-sm border border-white/20 text-primary-foreground hover:border-white/60 sm:mt-6">
-        <img src={fullArchFeature} alt="" width="1440" height="960" className="aspect-[4/3] w-20 shrink-0 self-stretch bg-black object-cover object-top" />
-        <span className="px-3 py-2 text-sm font-medium leading-snug">Explore All-on-4 and full-arch implants</span>
-      </Link>
     </div>
 
     {/* Arch with Dr. Parmar stepping out of it: the head rises above the arch line for depth. */}
@@ -59,7 +55,7 @@ const HeroSection = () => (
         <motion.div
           initial={{ opacity: 0, scaleY: 0.86 }}
           animate={{ opacity: 1, scaleY: 1 }}
-          transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 1.4, delay: 0.9, ease: [0.22, 1, 0.36, 1] }}
           style={{ transformOrigin: "bottom" }}
           className="h-full w-full rounded-t-[999px] border border-gold/70 bg-navy-light/50"
         />
@@ -68,7 +64,7 @@ const HeroSection = () => (
         <motion.img
           initial={{ opacity: 0, y: 36 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.6, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 1.6, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
           src={heroCutout}
           alt="Dr. Akshay Parmar, board-certified prosthodontist in Hamilton Township, NJ"
           width="1359"

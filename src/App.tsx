@@ -10,6 +10,7 @@ const Router = import.meta.env.VITE_PREVIEW ? HashRouter : BrowserRouter;
 import { lazy, Suspense } from "react";
 
 import ConsultationTracking from "@/components/ConsultationTracking";
+import MerakiIntro from "@/components/MerakiIntro";
 
 const Index = lazy(() => import("./pages/Index"));
 const DentalImplants = lazy(() => import("./pages/DentalImplants"));
@@ -60,6 +61,7 @@ const App = () => (
       <Sonner />
       <Router>
         <ConsultationTracking />
+        <MerakiIntro />
         <Suspense fallback={<div className="min-h-screen bg-background" aria-hidden="true" />}>
         <Routes>
           <Route path="/" element={<Index />} />

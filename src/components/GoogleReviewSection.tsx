@@ -17,7 +17,7 @@ const excerpts = [
 ];
 
 const GoogleReviewSection = ({ limit }: { limit?: number }) => (
-  <section id="google-reviews" className="section-padding bg-warm-gray" aria-labelledby="public-reviews-heading">
+  <section id="google-reviews" className="section-padding !pt-4 md:!pt-8 bg-warm-gray" aria-labelledby="public-reviews-heading">
     <div className="luxury-container">
       <div className="max-w-2xl mx-auto text-center mb-10">
         <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4">From Google &amp; Zocdoc</p>

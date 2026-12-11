@@ -70,7 +70,7 @@ const ServicesSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8 }}
-          className="text-center mb-20"
+          className="text-center mb-10 md:mb-16"
         >
           <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
             Treatments
@@ -81,7 +81,7 @@ const ServicesSection = () => {
           <div className="w-12 h-px bg-gold mx-auto" />
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 lg:gap-7 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 lg:gap-7 max-w-5xl mx-auto">
           {coreServices.map((service, i) => (
             <motion.div
               key={i}
@@ -93,21 +93,21 @@ const ServicesSection = () => {
             >
               <Link
                 to={service.link}
-                className="flex flex-col h-full border border-divider bg-background hover:bg-card group transition-all duration-500 hover:border-navy/20 overflow-hidden"
+                className="flex flex-row md:flex-col h-full border border-divider bg-background hover:bg-card group transition-all duration-500 hover:border-navy/20 overflow-hidden"
               >
-                <div className={`relative aspect-[16/9] overflow-hidden shrink-0 ${service.contain ? "bg-navy-deep" : ""}`}>
+                <div className={`relative w-28 shrink-0 self-stretch overflow-hidden sm:w-36 md:w-auto md:self-auto md:aspect-[16/9] ${service.contain ? "bg-black" : ""}`}>
                   <img
                     src={service.img}
                     alt={service.title}
                     loading="lazy"
-                    className={`w-full h-full transition-transform duration-700 group-hover:scale-[1.05] ${service.contain ? "object-contain" : "object-cover"}`}
+                    className={`absolute inset-0 md:static w-full h-full transition-transform duration-700 group-hover:scale-[1.05] ${service.contain ? "object-contain" : "object-cover"}`}
                   />
                 </div>
-                <div className="p-7 md:p-8 flex flex-col flex-1">
+                <div className="p-4 sm:p-5 md:p-8 flex flex-col flex-1">
                   <p className="mb-2 font-body text-xs tracking-[0.12em] uppercase text-brass">
                     {service.icon}
                   </p>
-                  <h3 className="font-display text-xl md:text-2xl font-medium text-navy mb-4 group-hover:text-charcoal transition-colors duration-300">
+                  <h3 className="font-display text-lg md:text-2xl font-medium text-navy mb-1.5 md:mb-4 group-hover:text-charcoal transition-colors duration-300">
                     {service.title}
                   </h3>
                   <p className="font-body text-sm text-charcoal-light leading-relaxed">
