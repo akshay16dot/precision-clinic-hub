@@ -16,7 +16,7 @@ const AuthoritySection = () => {
       className="section-padding overflow-hidden"
       style={{
         background:
-          "linear-gradient(180deg, hsl(40 10% 95%) 0%, hsl(40 12% 93%) 100%)",
+          "hsl(var(--warm-gray))",
       }}
     >
       <div className="luxury-container">
@@ -33,21 +33,9 @@ const AuthoritySection = () => {
               <img
                 src={drParmar}
                 alt="Dr. Akshay Parmar, Board-Certified Prosthodontist"
-                className="w-72 md:w-80 lg:w-96 object-cover"
+                className="w-72 md:w-80 lg:w-96 object-cover rounded-t-[999px]"
                 style={{
-                  filter: "contrast(1.04) brightness(0.97) saturate(0.7) sepia(0.08)",
-                  maskImage:
-                    "radial-gradient(ellipse 90% 82% at 50% 35%, black 45%, transparent 85%)",
-                  WebkitMaskImage:
-                    "radial-gradient(ellipse 90% 82% at 50% 35%, black 45%, transparent 85%)",
-                }}
-              />
-              {/* Soft shadow beneath for dimensional separation */}
-              <div
-                className="absolute inset-0 -z-10 scale-105 translate-y-2"
-                style={{
-                  background:
-                    "radial-gradient(ellipse at center 50%, hsl(220 20% 15% / 0.12) 0%, transparent 65%)",
+                  
                 }}
               />
             </div>
@@ -61,7 +49,7 @@ const AuthoritySection = () => {
             transition={{ duration: 1 }}
           >
             <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
-              Why patients choose Dr. Parmar
+              Why patients choose Meraki
             </p>
             <h2 className="font-display text-3xl md:text-4xl font-light text-navy mb-2">
               Specialist Care You <span className="italic">Can Trust</span>

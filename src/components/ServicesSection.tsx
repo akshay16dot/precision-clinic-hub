@@ -61,7 +61,7 @@ const ServicesSection = () => {
       className="section-padding"
       style={{
         background:
-          "linear-gradient(180deg, hsl(40 15% 97%) 0%, hsl(40 10% 94%) 50%, hsl(40 15% 97%) 100%)",
+          "hsl(var(--background))",
       }}
     >
       <div className="luxury-container">
@@ -73,7 +73,7 @@ const ServicesSection = () => {
           className="text-center mb-20"
         >
           <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-5">
-            What Dr. Parmar Treats
+            Treatments
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-light text-navy mb-4">
             Specialist <span className="italic">Treatments</span>
@@ -93,7 +93,7 @@ const ServicesSection = () => {
             >
               <Link
                 to={service.link}
-                className="flex flex-col h-full border border-divider bg-background hover:bg-card group transition-all duration-500 hover:border-navy/20 hover:shadow-[0_8px_30px_-12px_hsl(220_20%_15%/0.12)] overflow-hidden"
+                className="flex flex-col h-full border border-divider bg-background hover:bg-card group transition-all duration-500 hover:border-navy/20 overflow-hidden"
               >
                 <div className={`relative aspect-[16/9] overflow-hidden shrink-0 ${service.contain ? "bg-navy-deep" : ""}`}>
                   <img

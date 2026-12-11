@@ -71,22 +71,12 @@ const navItems = [
     ],
   },
   {
-    label: "Education",
-    links: [
-      { to: "/professional-education", label: "STABLE Academy" },
-      { to: "/stable-protocol", label: "The STABLE Protocol™" },
-      { to: "/professional-testimonials", label: "Peer Feedback" },
-    ],
-  },
-  {
     label: "About",
     links: [
       { to: "/about", label: "About Dr. Parmar" },
+      { to: "/professional-education", label: "STABLE Academy" },
+      { to: "/contact", label: "Locations & Appointments" },
     ],
-  },
-  {
-    label: "Locations",
-    to: "/contact",
   },
 ] satisfies NavItem[];
 
@@ -209,7 +199,7 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 4 }}
                       transition={{ duration: 0.2 }}
-                      className={`absolute top-full mt-1 w-[260px] max-h-[calc(100dvh-6rem)] overflow-y-auto bg-background border border-border/60 rounded-sm shadow-lg z-[70] py-4 px-1 ${item.label === "About" ? "right-0" : "left-0"}`}
+                      className={`absolute top-full mt-1 w-[260px] max-h-[calc(100dvh-6rem)] overflow-y-auto bg-background border border-border/60 rounded-sm z-[70] py-4 px-1 ${item.label === "About" ? "right-0" : "left-0"}`}
                     >
                       {item.links.map((link) =>
                         link.isAnchor ? (
@@ -246,6 +236,9 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
             <Phone aria-hidden="true" size={15} strokeWidth={1.8} />
             {hamilton.phone}
           </a>
+          <Link to="/contact" className="inline-flex min-h-11 items-center rounded-sm bg-moss px-5 font-body text-sm font-semibold text-navy hover:brightness-95">
+            Book a consultation
+          </Link>
           </div>
 
           {/* Mobile menu toggle */}
@@ -266,7 +259,7 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
       </nav>
 
       {/* Phone and tablet: call or book from anywhere on the page. */}
-      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-divider bg-background/95 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] backdrop-blur xl:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-divider bg-background px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] xl:hidden">
         <a href={hamilton.telephone} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-navy font-body text-sm font-medium text-navy">
           <Phone aria-hidden="true" size={16} strokeWidth={1.8} />
           Call {hamilton.phone}

@@ -20,7 +20,7 @@ const HeroSection = () => (
             Hamilton, New Jersey
           </p>
           <h1 className="font-display text-[clamp(2rem,7vw,3.5rem)] font-light leading-[1.04] tracking-tight text-primary-foreground lg:text-6xl">
-            Restoring what you’ve lost, <span className="italic text-moss">with heart.</span>
+            Restoring what you’ve lost, <span className="italic text-gold">with heart.</span>
           </h1>
         </div>
         <img
@@ -60,9 +60,10 @@ const HeroSection = () => (
       </Link>
     </div>
 
-    <div className="relative hidden lg:block">
-      <img src={heroPortrait} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full object-cover object-[center_25%]" />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/0 to-transparent" />
+    <div className="relative hidden items-center justify-center py-16 pr-10 lg:flex">
+      <div className="rounded-t-[999px] border border-gold p-3">
+        <img src={heroPortrait} alt="" aria-hidden="true" className="h-[600px] w-[440px] rounded-t-[999px] object-cover object-[center_22%]" />
+      </div>
     </div>
   </section>
 );
