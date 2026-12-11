@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    color-scheme: light;
+    color-scheme: only light;
     --background: 40 33% 96%;
     --foreground: 220 15% 20%;
 
@@ -93,6 +93,9 @@
   }
 
   html {
+    /* No night mode: tells phone browsers that auto-darken pages (Chrome,
+       Samsung Internet) to leave the ivory and navy palette alone. */
+    color-scheme: only light;
     scroll-padding-top: calc(7rem + env(safe-area-inset-top));
   }
 
