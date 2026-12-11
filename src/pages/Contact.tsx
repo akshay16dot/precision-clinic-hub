@@ -6,7 +6,7 @@ import { usePageSEO } from "@/hooks/usePageSEO";
 export default function Contact() {
   usePageSEO({
     title: "Book with Dr. Akshay Parmar | Hamilton, NJ",
-    description: "Request an appointment with Dr. Akshay Parmar in Hamilton, NJ. Monday to Friday, by appointment. Call (609) 585-1616 for availability, consultation fees and directions.",
+    description: "Request an appointment with Dr. Akshay Parmar in Hamilton, NJ. Monday to Friday, by appointment. Consultation $250, credited toward treatment. CareCredit and Cherry financing. Call (609) 585-1616.",
   });
 
   return (
@@ -27,7 +27,7 @@ export default function Contact() {
           <section className="mx-auto mt-8 max-w-3xl border-t border-divider pt-7 font-body text-sm leading-relaxed text-charcoal-light">
             <h2 className="mb-2 font-display text-2xl text-navy md:text-3xl">What to expect at your first visit</h2>
             <p>Dr. Parmar will ask about your concerns, examine your teeth and discuss possible next steps.</p>
-            <p className="mt-3">When you call, ask about availability, the consultation fee, and whether to bring records or X-rays.</p>
+            <p className="mt-3">The consultation is $250, and it is credited toward your treatment if you go ahead. Financing is available through CareCredit and Cherry. When you call, ask whether to bring records or X-rays.</p>
             <p className="mt-4">For general questions, email <a href="mailto:drparmardds@gmail.com" className="text-navy underline underline-offset-4">drparmardds@gmail.com</a>.</p>
           </section>
         </div>

@@ -562,7 +562,7 @@ export const QUESTIONS: PatientQuestion[] = [
   {
     cat: "cost", stage: "before",
     q: "Are there financing options?",
-    a: "Yes, and most patients use them. Third-party healthcare financing is widely available and many practices offer payment plans. Compare the total cost of financing rather than only the monthly payment, since terms vary considerably and long low-payment plans can cost far more overall.",
+    a: "Yes, and most patients use them. The practice offers financing through CareCredit and Cherry. Compare the total cost of financing rather than only the monthly payment, since terms vary considerably and long low-payment plans can cost far more overall.",
   },
   {
     cat: "cost", stage: "before",

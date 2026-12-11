@@ -5,3 +5,9 @@ export type LocationSlug = typeof practiceLocations[number]["slug"];
 
 /** Dr. Parmar also works as an associate in Jersey City; the site mentions it in one line, not as a location. */
 export const associateNote = { text: "Dr. Parmar also sees patients as an associate at Dental Associates of Jersey City.", phone: "(201) 433-0773", telephone: "tel:+12014330773" };
+
+/** Consultation fee and financing, shown wherever a patient decides whether to call. */
+export const consultInfo = {
+  fee: "$250",
+  short: "Consultation $250, credited toward your treatment if you go ahead. Financing with CareCredit and Cherry.",
+};

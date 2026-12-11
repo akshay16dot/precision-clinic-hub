@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import heroPortrait from "@/assets/dr-parmar-hero.jpg";
 import fullArchFeature from "@/assets/full-arch-restoration-feature.webp";
 import ConsultationLink from "@/components/ConsultationLink";
+import { consultInfo } from "@/data/practiceLocations";
 
 const HeroSection = () => (
   <section className="relative overflow-hidden bg-background lg:grid lg:grid-cols-[54%_46%]">
@@ -32,6 +33,7 @@ const HeroSection = () => (
 
       <div className="flex flex-col items-start gap-1 sm:gap-3">
         <ConsultationLink className="w-full sm:w-auto" />
+        <p className="max-w-md font-body text-sm leading-relaxed text-charcoal-light">{consultInfo.short}</p>
         <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center font-body text-sm text-navy underline underline-offset-4">
           Take a 2-minute online assessment
         </Link>

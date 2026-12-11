@@ -189,7 +189,7 @@ const AllOnFourCost = () => {
             },
             {
               q: "Are there financing options?",
-              a: "Yes, and most patients use them. Third-party healthcare financing is widely available and many practices including ours offer payment plans. It is worth comparing the total cost of financing rather than only the monthly payment, since terms vary considerably.",
+              a: "Yes, and most patients use them. The practice offers financing through CareCredit and Cherry. It is worth comparing the total cost of financing rather than only the monthly payment, since terms vary considerably.",
             },
             {
               q: "Is treatment abroad worth considering?",
