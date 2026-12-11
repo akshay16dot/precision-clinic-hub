@@ -32,13 +32,19 @@ import patientDAfter from "@/assets/patientD-after.jpg";
 import patientEBefore from "@/assets/patientE-before.jpg";
 import patientEAfter from "@/assets/patientE-after.jpg";
 import outcome3After from "@/assets/outcome-3-after.png";
+import allxSmileBefore from "@/assets/allx-both-jaws-smile-before.webp";
+import allxSmileAfter from "@/assets/allx-both-jaws-smile-after.webp";
+import allxIntraBefore from "@/assets/dual-arch-zirconia-before.webp";
+import allxIntraAfter from "@/assets/dual-arch-zirconia-final.webp";
 import outcome3Before from "@/assets/outcome-3-before.png";
 
 const featured = {
-  after: patientCAfterFace,
-  before: patientCBeforeFace,
-  title: "Complete Smile Rehabilitation",
-  caption: "She stopped smiling for photographs. This is her now.",
+  before: allxSmileBefore,
+  after: allxSmileAfter,
+  closeBefore: allxIntraBefore,
+  closeAfter: allxIntraAfter,
+  title: "All-on-X, upper and lower jaws",
+  caption: "Failing teeth in both jaws, replaced with one fixed, natural smile.",
 };
 
 const GallerySection = () => {
@@ -77,15 +83,25 @@ const GallerySection = () => {
           transition={{ duration: 0.8 }}
           className="max-w-5xl mx-auto mb-5 md:mb-6"
         >
-          <div className="grid grid-cols-2 rounded-sm overflow-hidden border border-divider">
-            <div className="relative aspect-[3/4] sm:aspect-[4/4]">
-              <img src={featured.before} alt={`${featured.title}, before treatment`} loading="lazy" className="absolute inset-0 w-full h-full object-cover object-[center_30%]" />
-              <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm bg-black/55 text-white/90">Before</span>
+          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-divider bg-divider">
+            <div className="relative aspect-[3/2]">
+              <img src={featured.before} alt={`${featured.title}: smile before treatment`} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              <span className="absolute left-3 top-3 rounded-sm bg-black/55 px-2.5 py-1 font-body text-xs uppercase tracking-[0.12em] text-white/90">Before</span>
             </div>
-            <div className="relative aspect-[3/4] sm:aspect-[4/4]">
-              <img src={featured.after} alt={`${featured.title}, after treatment`} loading="lazy" className="absolute inset-0 w-full h-full object-cover object-[center_30%]" />
-              <span className="absolute top-3 left-3 px-2.5 py-1 font-body text-xs tracking-[0.12em] uppercase rounded-sm bg-white/80 text-navy/85">After</span>
+            <div className="relative aspect-[3/2]">
+              <img src={featured.after} alt={`${featured.title}: smile after treatment`} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              <span className="absolute left-3 top-3 rounded-sm bg-white/80 px-2.5 py-1 font-body text-xs uppercase tracking-[0.12em] text-navy/85">After</span>
             </div>
+          </div>
+          <div className="mx-auto mt-3 grid max-w-3xl grid-cols-2 gap-3">
+            <figure className="m-0">
+              <img src={featured.closeBefore} alt={`${featured.title}: teeth before treatment, close-up`} loading="lazy" className="aspect-[3/2] w-full rounded-sm object-cover" />
+              <figcaption className="mt-1.5 text-center font-body text-[11px] uppercase tracking-[0.12em] text-charcoal-light">Close-up, before</figcaption>
+            </figure>
+            <figure className="m-0">
+              <img src={featured.closeAfter} alt={`${featured.title}: final teeth, close-up`} loading="lazy" className="aspect-[3/2] w-full rounded-sm object-cover" />
+              <figcaption className="mt-1.5 text-center font-body text-[11px] uppercase tracking-[0.12em] text-charcoal-light">Close-up, after</figcaption>
+            </figure>
           </div>
           <p className="mt-8 text-center font-display text-3xl italic leading-snug text-navy md:text-[40px]">{featured.caption}</p>
           <p className="mt-3 text-center font-body text-xs uppercase tracking-[0.12em] text-brass">{featured.title}</p>

@@ -7,6 +7,10 @@ import bridgeHealing from "@/assets/lower-front-bridge-healing.webp";
 import bridgeFinal from "@/assets/lower-front-bridge-final.webp";
 import zirconiaBefore from "@/assets/dual-arch-zirconia-before.webp";
 import zirconiaFinal from "@/assets/dual-arch-zirconia-final.webp";
+import allxSmileBefore from "@/assets/allx-both-jaws-smile-before.webp";
+import allxSmileAfter from "@/assets/allx-both-jaws-smile-after.webp";
+import faceBefore from "@/assets/patientC-before-face.jpg";
+import faceAfter from "@/assets/patientC-after-face.jpg";
 import overdenture from "@/assets/fibula-overdenture-detail.webp";
 import overdentureVideo from "@/assets/lower-jaw-overdenture-demonstration.mp4";
 
@@ -21,6 +25,17 @@ interface ClinicalCase {
 }
 
 const cases: ClinicalCase[] = [
+  {
+    id: "complete-smile-rehabilitation",
+    title: "Complete smile rehabilitation",
+    summary: "She stopped smiling for photographs. This is her now.",
+    treatment: "/full-mouth-reconstruction-new-jersey",
+    linkLabel: "Explore full-mouth reconstruction",
+    photos: [
+      { src: faceBefore, caption: "Before treatment" },
+      { src: faceAfter, caption: "After treatment" },
+    ],
+  },
   {
     id: "all-on-4-from-dentures",
     title: "From dentures to fixed All-on-4 teeth",
@@ -64,6 +79,8 @@ const cases: ClinicalCase[] = [
     treatment: "/full-arch-implants-new-jersey",
     linkLabel: "Explore All-on-X treatment",
     photos: [
+      { src: allxSmileBefore, caption: "Smile before treatment" },
+      { src: allxSmileAfter, caption: "Smile with the final zirconia teeth" },
       { src: zirconiaBefore, caption: "Before treatment with missing and damaged teeth" },
       { src: zirconiaFinal, caption: "Final upper and lower zirconia teeth in place" },
     ],
