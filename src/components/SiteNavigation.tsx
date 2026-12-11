@@ -151,7 +151,7 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
             className="flex justify-start transition-opacity duration-300 hover:opacity-80 xl:hidden"
             aria-label="Meraki, home"
           >
-            <MerakiMark inverted={dark} className="h-10 w-auto" />
+            <MerakiMark inverted={dark} animate className="h-10 w-auto" />
           </Link>
 
           <Link

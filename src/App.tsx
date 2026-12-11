@@ -2,6 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { MotionConfig } from "framer-motion";
 import { BrowserRouter, HashRouter, Routes, Route } from "react-router-dom";
 
 // The private preview is served from a sub-folder, so it routes by hash; the real site keeps clean URLs.
@@ -52,6 +53,7 @@ const ClinicalCaseDetail = lazy(() => import("./pages/ClinicalCaseDetail"));
 const queryClient = new QueryClient();
 
 const App = () => (
+  <MotionConfig reducedMotion="user">
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
@@ -138,6 +140,7 @@ const App = () => (
       </Router>
     </TooltipProvider>
   </QueryClientProvider>
+  </MotionConfig>
 );
 
 export default App;

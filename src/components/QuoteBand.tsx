@@ -3,7 +3,7 @@ import MerakiMark from "@/components/MerakiMark";
 const QuoteBand = () => (
   <section className="bg-navy px-6 py-16 md:py-24" aria-label="Why we are called Meraki">
     <figure className="mx-auto flex max-w-3xl flex-col items-center text-center">
-      <MerakiMark inverted className="mb-6 h-20 w-auto" />
+      <MerakiMark inverted animate className="mb-6 h-20 w-auto" />
       <p className="font-body text-xs uppercase tracking-[0.16em] text-[#C9A57A]">Why we are called Meraki</p>
       <p className="mt-4 font-display text-2xl italic text-[#C9A57A]">me·ra·ki (may-RAH-kee)</p>
       <p className="mt-3 max-w-xl font-body text-base leading-relaxed text-primary-foreground/90">A Greek word for doing something with your whole soul. Putting a piece of yourself into your work.</p>

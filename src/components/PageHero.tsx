@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
+import MerakiMark from "@/components/MerakiMark";
 
 interface PageHeroProps {
   subtitle: string;
@@ -12,6 +13,11 @@ interface PageHeroProps {
 const PageHero = ({ subtitle, title, titleItalic, paragraphs, children }: PageHeroProps) => {
   return (
     <section className="relative overflow-hidden pt-10 pb-10 md:pt-20 md:pb-16 px-6 md:px-8 bg-background">
+      <div aria-hidden="true" className="pointer-events-none absolute left-[74%] top-[55%] -translate-x-1/2 -translate-y-1/2 opacity-[0.05] md:left-[78%]">
+        <div className="meraki-watermark">
+          <MerakiMark className="h-[22rem] w-auto md:h-[34rem]" />
+        </div>
+      </div>
       <div className="luxury-container relative z-10 text-center">
         <motion.p
           initial={{ opacity: 0, y: 20 }}

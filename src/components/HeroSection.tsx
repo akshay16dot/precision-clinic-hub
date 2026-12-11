@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
 import heroCutout from "@/assets/dr-parmar-hero-cutout.webp";
 import fullArchFeature from "@/assets/full-arch-restoration-feature.webp";
 import ConsultationLink from "@/components/ConsultationLink";
@@ -13,7 +14,7 @@ const trustPoints = [
 
 const HeroSection = () => (
   <section className="relative overflow-hidden bg-navy lg:grid lg:min-h-[calc(100vh-77px)] lg:grid-cols-[52%_48%]">
-    <div className="mx-auto flex w-full max-w-2xl flex-col justify-center px-5 pb-8 pt-7 sm:px-10 sm:py-12 lg:px-14 lg:py-20 xl:px-20">
+    <div className="hero-stagger mx-auto flex w-full max-w-2xl flex-col justify-center px-5 pb-8 pt-7 sm:px-10 sm:py-12 lg:px-14 lg:py-20 xl:px-20">
       <div className="block">
         <div>
           <p className="mb-2 font-body text-xs font-medium uppercase leading-relaxed tracking-[0.14em] text-gold sm:mb-4">
@@ -54,15 +55,28 @@ const HeroSection = () => (
 
     {/* Arch with Dr. Parmar stepping out of it: the head rises above the arch line for depth. */}
     <div className="relative h-[420px] sm:h-[520px] lg:h-auto">
-      <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[74%] w-[70%] max-w-[520px] -translate-x-1/2 rounded-t-[999px] border border-gold/70 bg-navy-light/50" />
-      <img
-        src={heroCutout}
-        alt="Dr. Akshay Parmar, board-certified prosthodontist in Hamilton Township, NJ"
-        width="1359"
-        height="1240"
-        fetchPriority="high"
-        className="absolute bottom-0 left-[44%] h-[92%] w-auto max-w-none -translate-x-1/2 object-contain object-bottom lg:h-[84%]"
-      />
+      <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[74%] w-[70%] max-w-[520px] -translate-x-1/2">
+        <motion.div
+          initial={{ opacity: 0, scaleY: 0.86 }}
+          animate={{ opacity: 1, scaleY: 1 }}
+          transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}
+          style={{ transformOrigin: "bottom" }}
+          className="h-full w-full rounded-t-[999px] border border-gold/70 bg-navy-light/50"
+        />
+      </div>
+      <div className="absolute bottom-0 left-[44%] h-[92%] -translate-x-1/2 lg:h-[84%]">
+        <motion.img
+          initial={{ opacity: 0, y: 36 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.6, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+          src={heroCutout}
+          alt="Dr. Akshay Parmar, board-certified prosthodontist in Hamilton Township, NJ"
+          width="1359"
+          height="1240"
+          fetchPriority="high"
+          className="h-full w-auto max-w-none object-contain object-bottom"
+        />
+      </div>
     </div>
   </section>
 );
