@@ -25,7 +25,7 @@ const HeroSection = () => (
       </div>
 
       <p className="mt-4 max-w-md font-body text-base leading-relaxed text-primary-foreground/85 sm:mt-6">
-        Implants, full-arch teeth, veneers and facial prosthetics, planned, placed and finished by one specialist.
+        Implants, All-on-4 and full-arch teeth, veneers and facial prosthetics, planned, placed and finished by one specialist.
       </p>
 
       <ul className="mb-5 mt-4 max-w-md space-y-2 font-body text-sm leading-snug text-primary-foreground sm:mb-6">
