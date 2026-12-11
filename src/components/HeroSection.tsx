@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import heroCutout from "@/assets/dr-parmar-hero-cutout.webp";
 import ConsultationLink from "@/components/ConsultationLink";
-import { consultInfo } from "@/data/practiceLocations";
 
 const trustPoints = [
   "Led by Dr. Akshay Parmar, board-certified prosthodontist",
@@ -38,14 +37,13 @@ const HeroSection = () => (
         ))}
       </ul>
 
-      <div className="flex flex-col items-start gap-3">
+      <div className="flex flex-col items-start">
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-6">
           <ConsultationLink className="w-full sm:w-auto" />
           <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center justify-center font-body text-sm text-primary-foreground/80 underline decoration-primary-foreground/30 underline-offset-[6px] transition-colors hover:text-primary-foreground hover:decoration-primary-foreground sm:justify-start">
             or start with a 2-minute assessment
           </Link>
         </div>
-        <p className="max-w-sm font-body text-[13px] italic leading-relaxed text-primary-foreground/60">{consultInfo.short}</p>
       </div>
     </div>
 

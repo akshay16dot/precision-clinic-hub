@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import BrandLockup from "@/components/BrandLockup";
+import { consultInfo } from "@/data/practiceLocations";
 
 const professionalLinks = [
   {
@@ -45,6 +46,7 @@ const PageFooter = () => {
             </a>
             <div className="font-body text-xs text-primary-foreground/75 space-y-3 leading-relaxed">
               <p>Hamilton · 1544 Kuser Road, Suite C3<br /><a href="tel:+16095851616" className="underline">(609) 585-1616</a> · <Link to="/locations/hamilton" className="underline">Location details</Link></p>
+              <p className="italic text-primary-foreground/60">{consultInfo.short}</p>
             </div>
           </div>
 
