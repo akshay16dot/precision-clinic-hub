@@ -1,0 +1,9 @@
+{
+  "name": "meraki-social",
+  "private": true,
+  "description": "Meraki Instagram content kit: reel and carousel templates, renderers, calendar and performance log.",
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/inter": "^5.3.1"
+  }
+}

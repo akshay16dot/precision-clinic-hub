@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/social/fonts.css">
+<style>
+  /* Meraki carousel template: 1080 x 1350 slides. Edit the SLIDES array at the bottom only. */
+  html,body{margin:0}
+  .slide{position:relative;width:1080px;height:1350px;overflow:hidden;display:none;flex-direction:column;justify-content:center;box-sizing:border-box;padding:110px 96px 170px;font-family:'Cormorant Garamond',serif}
+  .dark{background:radial-gradient(ellipse 85% 60% at 50% 40%,#1F3B2D 0%,#16291F 55%,#0E1C15 100%);color:#F4EEE2}
+  .light{background:#F4EEE2;color:#16291F}
+  .eyebrow{font-family:Inter,sans-serif;font-weight:600;font-size:24px;letter-spacing:.22em;text-transform:uppercase;color:#C9A57A}
+  .light .eyebrow{color:#9C7A4E}
+  .num{font-weight:300;font-size:220px;line-height:.9;color:#C9A57A}
+  .light .num{color:#9C7A4E}
+  .h{font-weight:400;font-size:104px;line-height:1.0;letter-spacing:-.01em;margin-top:28px}
+  .h i{color:#C9A57A}.light .h i{color:#9C7A4E}
+  .sub{font-style:italic;font-size:50px;line-height:1.2;margin-top:26px;color:#C9A57A}.light .sub{color:#9C7A4E}
+  .body{font-family:Inter,sans-serif;font-size:36px;line-height:1.5;margin-top:44px;max-width:860px;opacity:.9}
+  .list{margin-top:50px;font-size:58px;line-height:1.15}
+  .list div{padding:22px 0;border-top:1.5px solid rgba(156,122,78,.45)}
+  .list div:last-child{border-bottom:1.5px solid rgba(156,122,78,.45)}
+  .foot{position:absolute;left:96px;right:96px;bottom:64px;display:flex;justify-content:space-between;font-family:Inter,sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em;opacity:.6}
+  .center{align-items:center;text-align:center;padding-bottom:110px}
+  .btn{margin-top:60px;background:#C7D36F;color:#16291F;font-family:Inter,sans-serif;font-weight:600;font-size:40px;padding:30px 60px;border-radius:8px}
+  .small{font-family:Inter,sans-serif;font-size:30px;margin-top:34px}
+  .sig{font-family:Inter,sans-serif;font-size:24px;letter-spacing:.06em;margin-top:56px;opacity:.7}
+</style></head>
+<body>
+<div id="deck"></div>
+<script>
+const MARK = (w) => `<svg viewBox="6 34 116 128" width="${w}" height="${Math.round(w*1.103)}"><path d="M20 120V66a21 21 0 0 1 42 0v54M62 66a21 21 0 0 1 42 0v38" stroke="currentColor" stroke-width="11" fill="none"/><g fill="#C9A57A"><path d="M93 104 H115 L113 111 H95 Z"/><path d="M94.0 117.6 L114.0 115.0 L114.0 119.0 L94.0 121.6 Z"/><path d="M95.6 125.0 L112.4 122.4 L112.4 126.4 L95.6 129.0 Z"/><path d="M97.2 132.4 L110.8 129.8 L110.8 133.8 L97.2 136.4 Z"/><path d="M98.8 139.8 L109.2 137.2 L109.2 141.2 L98.8 143.8 Z"/><path d="M100.4 147.2 L107.6 144.6 L107.6 148.6 L100.4 151.2 Z"/><path d="M100.5 152 L107.5 150.5 L104 156 Z"/></g></svg>`;
+
+// ---- Content: one object per slide. tone: "dark" or "light". ----
+const SERIES = "Meraki · Patient guide";
+const SLIDE_DATA = [
+  { tone:"dark", html:`<div style="color:#F4EEE2">${MARK(110)}</div><div class="eyebrow" style="margin-top:70px">${SERIES}</div>
+     <div class="h" style="font-size:132px">Your first<br>two visits.</div><div class="sub">No surprises. No pressure.</div>` },
+  { tone:"light", html:`<div class="eyebrow">Visit one</div><div class="num" style="margin-top:40px">01</div>
+     <div class="h">We talk <i>first.</i></div>
+     <div class="body">You tell us what bothers you and what you want. We examine, we listen, and we explain your options in plain words. No scans. No pressure.</div>` },
+  { tone:"dark", html:`<div class="eyebrow">Visit two</div><div class="num" style="margin-top:40px">02</div>
+     <div class="h">Then we <i>plan.</i></div>
+     <div class="body">3D scans, a CBCT and photos. Your treatment is designed digitally, so every step is mapped before anything begins.</div>` },
+  { tone:"light", html:`<div class="eyebrow">What you leave with</div>
+     <div class="list"><div>A clear plan</div><div>Every step, in order</div><div>The full cost, before you commit</div><div>Time to think it over</div></div>` },
+  { tone:"dark", html:`<div class="eyebrow">Why two visits?</div>
+     <div class="h">Good treatment starts with <i>listening.</i></div>
+     <div class="body">The plan comes after we understand you, not before.</div>` },
+  { tone:"dark", cls:"center", html:`<div style="color:#F4EEE2">${MARK(170)}</div>
+     <div style="font-size:72px;letter-spacing:.34em;padding-left:.34em;margin-top:30px">MERAKI</div>
+     <div class="sub" style="font-size:46px">Start with a conversation.</div>
+     <div class="btn">Book a consultation</div><div class="small">Link in bio · (609) 585-1616</div>
+     <div class="sig">Dr. Akshay Parmar, Prosthodontist · Hamilton, NJ</div>` },
+];
+// ---------------------------------------------------------------
+
+const deck = document.getElementById("deck");
+deck.innerHTML = SLIDE_DATA.map((s, i) => `<div class="slide ${s.tone} ${s.cls || ""}" id="s${i}">${s.html}
+  ${s.cls === "center" ? "" : `<div class="foot"><span>MERAKI</span><span>${i + 1} / ${SLIDE_DATA.length}</span></div>`}</div>`).join("");
+window.SLIDES = SLIDE_DATA.length;
+window.show = (i) => document.querySelectorAll(".slide").forEach((el, j) => (el.style.display = j === i ? "flex" : "none"));
+show(0);
+</script></body></html>

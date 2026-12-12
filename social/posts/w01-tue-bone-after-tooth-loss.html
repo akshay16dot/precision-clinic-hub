@@ -1,0 +1,180 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/social/fonts.css">
+<style>
+  html,body{margin:0;background:#0F1E16}
+  #c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Cormorant Garamond',serif;color:#F4EEE2;
+     background:radial-gradient(ellipse 80% 55% at 50% 42%,#1F3B2D 0%,#16291F 45%,#0E1C15 100%)}
+  .rings{position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 46%,rgba(244,238,226,.025) 0 2px,transparent 2px 34px)}
+  .float{position:absolute;filter:blur(2px)}
+  #card{position:absolute;left:56px;top:250px;width:968px;height:1380px;border-radius:52px;
+        background:linear-gradient(180deg,rgba(244,238,226,.075),rgba(244,238,226,.035));
+        border:1.5px solid rgba(244,238,226,.16);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+        box-shadow:0 40px 120px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.08)}
+  #sheen{position:absolute;left:24px;right:24px;top:18px;height:90px;border-radius:40px;background:linear-gradient(180deg,rgba(255,255,255,.07),transparent)}
+  .eyebrow{position:absolute;left:0;right:0;top:66px;text-align:center;font-family:Inter,sans-serif;font-weight:600;font-size:26px;letter-spacing:.22em;color:#C9A57A}
+  .title{position:absolute;left:40px;right:40px;top:120px;text-align:center}
+  .title .h{font-weight:400;font-size:96px;line-height:1.02;letter-spacing:-.01em}
+  .title .s{margin-top:18px;font-style:italic;font-weight:400;font-size:46px;color:#C9A57A;line-height:1.15}
+  #dia{position:absolute;left:44px;top:470px;width:880px;height:704px}
+  .chip{position:absolute;font-family:Inter,sans-serif;border-radius:18px;padding:14px 22px;background:rgba(14,28,21,.82);opacity:0}
+  .chip .k{font-size:21px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+  .chip .v{font-size:36px;font-weight:600;margin-top:4px;color:#F4EEE2}
+  .cite{position:absolute;left:0;right:0;bottom:118px;text-align:center;font-family:Inter,sans-serif;font-size:20px;color:rgba(244,238,226,.55);opacity:0}
+  .sig{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-family:Inter,sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em;color:rgba(244,238,226,.55)}
+  #end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;
+       background:radial-gradient(ellipse 80% 55% at 50% 45%,#1F3B2D 0%,#16291F 55%,#0E1C15 100%)}
+</style></head>
+<body><div id="c">
+
+<!-- floating implants behind the card -->
+<svg width="0" height="0" style="position:absolute"><defs>
+  <linearGradient id="ti" x1="0" x2="1"><stop offset="0" stop-color="#8E979C"/><stop offset=".45" stop-color="#E7ECEE"/><stop offset="1" stop-color="#7D868B"/></linearGradient>
+  <linearGradient id="oak" x1="0" x2="1"><stop offset="0" stop-color="#9C7A4E"/><stop offset=".5" stop-color="#E2C48F"/><stop offset="1" stop-color="#8C6C42"/></linearGradient>
+  <symbol id="imp" viewBox="0 0 80 260"><rect x="14" y="0" width="52" height="34" rx="6" fill="url(#oak)"/>
+    <path d="M10 34 H70 L66 50 L74 58 L64 70 L72 78 L62 90 L70 98 L60 110 L68 118 L58 130 L66 138 L56 150 L64 158 L54 170 L60 178 L50 196 L40 214 L30 196 L20 178 L26 170 L16 158 L24 150 L14 138 L22 130 L12 118 L20 110 L10 98 L18 90 L8 78 L16 70 L6 58 L14 50 Z" fill="url(#ti)"/></symbol>
+</defs></svg>
+
+<div id="card">
+  <div id="sheen"></div>
+  <div class="eyebrow">MERAKI · IMPLANT BASICS</div>
+  <div class="title" id="T"></div>
+
+  <svg id="dia" viewBox="0 0 800 640">
+    <defs>
+      <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="2.6" fill="#B8925C" opacity=".55"/><circle cx="16" cy="15" r="2" fill="#B8925C" opacity=".45"/></pattern>
+      <linearGradient id="enamel" x1="0" x2="1"><stop offset="0" stop-color="#E9E1D0"/><stop offset=".5" stop-color="#FBF7EE"/><stop offset="1" stop-color="#DDD3BF"/></linearGradient>
+      <linearGradient id="rootg" x1="0" x2="1"><stop offset="0" stop-color="#D8C9A8"/><stop offset=".5" stop-color="#EDE2C8"/><stop offset="1" stop-color="#CDBD9A"/></linearGradient>
+      <clipPath id="boneclip"><path id="boneclipPath"/></clipPath>
+    </defs>
+    <path id="gum" fill="#E59CA8"/>
+    <path id="gumhi" fill="none" stroke="#F4BCC4" stroke-width="3" opacity=".7"/>
+    <path id="bone" fill="#E2C79B"/>
+    <path id="bonedots" fill="url(#dots)"/>
+    <path id="socket" fill="#2A1F17" opacity="0"/>
+    <text id="lblGum" x="70" y="292" font-family="Inter" font-weight="700" font-size="26" letter-spacing="4" fill="#F4BCC4">GUM</text><path id="lblGumLine" d="M140 300 L196 330" stroke="#F4BCC4" stroke-width="2.5"/>
+    <text id="lblBone" x="400" y="608" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" letter-spacing="4" fill="#7A5A30">BONE</text>
+    <g id="tooth">
+      <path id="root" fill="url(#rootg)"/>
+      <path id="crown" fill="url(#enamel)"/>
+    </g>
+    <g id="implant" opacity="0">
+      <use href="#imp" id="impuse" x="358" width="84" height="273"/>
+    </g>
+    <path id="icrown" fill="url(#enamel)" opacity="0"/>
+    <!-- width bracket -->
+    <g id="bracket" opacity="0" stroke="#C9A57A" stroke-width="4" fill="none">
+      <path id="brk"/>
+    </g>
+  </svg>
+
+  <div class="chip" id="ch1" style="left:46px;top:470px;border:2px solid #C9A57A"><div class="k" style="color:#C9A57A">3 months</div><div class="v">Most of the loss</div></div>
+  <div class="chip" id="ch2" style="right:46px;top:590px;border:2px solid #F4EEE2"><div class="k" style="color:#F4EEE2">12 months</div><div class="v">Up to half the width</div></div>
+  <div class="chip" id="ch3" style="right:46px;top:500px;border:2px solid #C9A57A"><div class="k" style="color:#C9A57A">Implant</div><div class="v">Replaces the root</div></div>
+  <div class="cite" id="cite">Schropp et al., Int J Periodontics Restorative Dent, 2003</div>
+  <div class="sig">DR. AKSHAY PARMAR, PROSTHODONTIST</div>
+</div>
+
+<div id="intro" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#16291F">
+  <div id="introInner" style="display:flex;flex-direction:column;align-items:center">
+  <svg viewBox="6 34 116 128" width="260" height="287"><path id="im" pathLength="1" d="M20 120V66a21 21 0 0 1 42 0v54M62 66a21 21 0 0 1 42 0v38" stroke="#F4EEE2" stroke-width="11" fill="none" stroke-dasharray="1" stroke-dashoffset="1"/><g id="iimp" fill="#C9A57A"><path d="M93 104 H115 L113 111 H95 Z"/><path d="M94.0 117.6 L114.0 115.0 L114.0 119.0 L94.0 121.6 Z"/><path d="M95.6 125.0 L112.4 122.4 L112.4 126.4 L95.6 129.0 Z"/><path d="M97.2 132.4 L110.8 129.8 L110.8 133.8 L97.2 136.4 Z"/><path d="M98.8 139.8 L109.2 137.2 L109.2 141.2 L98.8 143.8 Z"/><path d="M100.4 147.2 L107.6 144.6 L107.6 148.6 L100.4 151.2 Z"/><path d="M100.5 152 L107.5 150.5 L104 156 Z"/></g></svg>
+  <div id="iword" style="font-size:44px;letter-spacing:.6em;padding-left:.6em;margin-top:34px;opacity:0">MERAKI</div>
+  </div>
+</div>
+<div id="end">
+  <svg viewBox="6 34 116 128" width="210" height="232"><path id="em" pathLength="1" d="M20 120V66a21 21 0 0 1 42 0v54M62 66a21 21 0 0 1 42 0v38" stroke="#F4EEE2" stroke-width="11" fill="none" stroke-dasharray="1" stroke-dashoffset="1"/><g id="eimp" fill="#C9A57A"><path d="M93 104 H115 L113 111 H95 Z"/><path d="M94.0 117.6 L114.0 115.0 L114.0 119.0 L94.0 121.6 Z"/><path d="M95.6 125.0 L112.4 122.4 L112.4 126.4 L95.6 129.0 Z"/><path d="M97.2 132.4 L110.8 129.8 L110.8 133.8 L97.2 136.4 Z"/><path d="M98.8 139.8 L109.2 137.2 L109.2 141.2 L98.8 143.8 Z"/><path d="M100.4 147.2 L107.6 144.6 L107.6 148.6 L100.4 151.2 Z"/><path d="M100.5 152 L107.5 150.5 L104 156 Z"/></g></svg>
+  <div id="eword" style="font-size:76px;letter-spacing:.34em;padding-left:.34em;margin-top:30px">MERAKI</div>
+  <div id="eline" style="margin-top:26px;font-style:italic;font-size:46px;color:#C9A57A">Missing a tooth? Let's plan it early.</div>
+  <div id="cta" style="margin-top:64px;background:#C7D36F;color:#16291F;font-family:Inter,sans-serif;font-weight:600;font-size:36px;padding:28px 56px;border-radius:8px">Book a consultation</div>
+  <div id="eurl" style="margin-top:34px;font-family:Inter,sans-serif;font-size:30px">drparmardds.com · (609) 585-1616</div>
+  <div id="esig" style="margin-top:56px;font-family:Inter,sans-serif;font-size:24px;letter-spacing:.06em;color:rgba(244,238,226,.7)">Dr. Akshay Parmar, Prosthodontist · Hamilton, NJ</div>
+</div>
+</div>
+<script>
+window.CUTS=[0,1.7,5.3,9.7,14.7,20.2,24.1,28.2]; // scene boundaries in seconds; last value is the total length
+
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x));
+const r=(t,a,b)=>cl((t-a)/(b-a));
+const ease=x=>1-Math.pow(1-x,3);
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const lerp=(a,b,k)=>a+(b-a)*k;
+
+const titles=[
+  [0.0,3.6,"Lost a tooth?","Here's what happens next."],
+  [3.6,8.0,"The tooth comes out.","The bone that held it loses its job."],
+  [8.0,13.0,"Then the bone shrinks.","Most of it in the first 3 months."],
+  [13.0,18.5,"An implant changes that.","It replaces the root, so the bone keeps working."],
+  [18.5,22.4,"Plan early.<br>Keep more bone.","The sooner it's planned, the more there is to work with."],
+];
+const T=$('T');
+T.innerHTML=titles.map((x,i)=>`<div id="t${i}" style="position:absolute;left:0;right:0;opacity:0"><div class="h">${x[2]}</div><div class="s">${x[3]}</div></div>`).join('');
+
+function ridge(hc,yc){ // bone mound, buccolingual section
+  return `M40 640 L40 560 C40 420 ${400-hc-70} ${yc+40} ${400-hc} ${yc+8} Q400 ${yc-26} ${400+hc} ${yc+8} C${400+hc+70} ${yc+40} 760 420 760 560 L760 640 Z`;
+}
+function gum(hc,yc){ return ridge(hc+26,yc-34); }
+function gumTop(hc,yc){ const g=hc+26, y=yc-34; return `M40 560 C40 420 ${400-g-70} ${y+40} ${400-g} ${y+8} Q400 ${y-26} ${400+g} ${y+8} C${400+g+70} ${y+40} 760 420 760 560`; }
+
+const CROWN=o=>`M348 ${236+o} C340 ${200+o} 322 ${160+o} 326 ${120+o} C330 ${86+o} 350 ${70+o} 372 ${74+o} C386 ${76+o} 392 ${88+o} 400 ${88+o} C408 ${88+o} 414 ${76+o} 428 ${74+o} C450 ${70+o} 470 ${86+o} 474 ${120+o} C478 ${160+o} 460 ${200+o} 452 ${236+o} Z`;
+const INTRO=1.7;
+function lesson(t){
+  // card entrance and exit
+  const cin=ease(r(t,-0.2,0.7)), cout=r(t,22.4,23.0);
+  $('card').style.opacity=cin*(1-cout);
+  $('card').style.transform=`translateY(${(1-cin)*40}px) scale(${1-0.03*cout})`;
+  $('end').style.opacity=ease(r(t,22.6,23.3));
+  // titles
+  titles.forEach((x,i)=>{ const [a,b]=x; const fin=ease(r(t,a+0.15,a+0.75)), fout=r(t,b-0.35,b);
+    const el=$('t'+i); el.style.opacity=fin*(1-fout); el.style.transform=`translateY(${(1-fin)*26}px)`; });
+
+  // ridge state: full -> shrinks (8.4..12.4) -> back to full for the implant story (13.0..13.8)
+  const shrink=io(r(t,8.4,12.4))*(1-io(r(t,13.0,13.9)));
+  const hc=lerp(170,80,shrink), yc=lerp(250,330,shrink);
+  $('bone').setAttribute('d',ridge(hc,yc)); $('bonedots').setAttribute('d',ridge(hc,yc));
+  $('gum').setAttribute('d',gum(hc,yc)); $('gumhi').setAttribute('d',gumTop(hc,yc));
+  const lg=ease(r(t,1.2,1.8))*(1-r(t,3.6,4.0)); $('lblGum').style.opacity=lg; $('lblGumLine').style.opacity=lg;
+  $('lblBone').style.opacity=ease(r(t,1.5,2.1))*(1-r(t,3.6,4.0));
+
+  // tooth: in place, then lifts out (4.4..6.2)
+  const ycFull=250;
+  $('root').setAttribute('d',`M354 226 L446 226 L430 505 Q400 548 370 505 Z`);
+  $('crown').setAttribute('d',CROWN(0));
+  const out=io(r(t,4.4,6.2));
+  $('tooth').setAttribute('transform',`translate(0 ${-out*420})`); $('tooth').style.opacity=1-r(t,5.6,6.4);
+  // socket appears when tooth leaves, fades as bone remodels
+  const sock=r(t,4.8,5.6)*(1-r(t,8.2,9.3));
+  const sw=Math.min(40,hc*0.45); $('socket').setAttribute('d',`M${400-sw} ${yc+6} L${400+sw} ${yc+6} L${400+sw*0.65} 505 Q400 540 ${400-sw*0.65} 505 Z`); $('socket').style.opacity=sock*0.9;
+
+  // width bracket during shrink
+  const bx=$('brk'); const by=yc+30; bx.setAttribute('d',`M${400-hc} ${by} L${400+hc} ${by} M${400-hc} ${by-14} L${400-hc} ${by+14} M${400+hc} ${by-14} L${400+hc} ${by+14}`);
+  $('bracket').style.opacity=ease(r(t,8.6,9.2))*(1-r(t,12.8,13.2));
+  // chips
+  const c1=ease(r(t,9.4,10.0))*(1-r(t,12.7,13.1)); $('ch1').style.opacity=c1; $('ch1').style.transform=`translateY(${(1-ease(r(t,9.4,10.0)))*16}px)`;
+  const c2=ease(r(t,10.8,11.4))*(1-r(t,12.7,13.1)); $('ch2').style.opacity=c2; $('ch2').style.transform=`translateY(${(1-ease(r(t,10.8,11.4)))*16}px)`;
+  $('cite').style.opacity=ease(r(t,9.0,9.6))*(1-r(t,12.7,13.1));
+
+  // implant goes in (14.0..15.8), crown on (16.0..16.8)
+  const dn=io(r(t,14.0,15.8));
+  $('implant').style.opacity=r(t,13.9,14.3)*(1-r(t,22.2,22.4));
+  $('impuse').setAttribute('y', lerp(-300, ycFull-14, dn));
+  const ic=ease(r(t,16.0,16.8));
+  $('icrown').setAttribute('d',CROWN(14));
+  $('icrown').style.opacity=ic; $('icrown').setAttribute('transform',`translate(0 ${(1-ic)*-30})`);
+  const c3=ease(r(t,16.6,17.2))*(1-r(t,18.3,18.6)); $('ch3').style.opacity=c3; $('ch3').style.transform=`translateY(${(1-ease(r(t,16.6,17.2)))*16}px)`;
+}
+window.render=function(T){
+  // 1 website intro: m draws, implant settles, word breathes in, then lifts away
+  $('im').setAttribute('stroke-dashoffset',1-io(r(T,0.1,0.95)));
+  const ip=ease(r(T,0.65,1.05)); $('iimp').style.opacity=ip; $('iimp').style.transform=`translateY(${(1-ip)*-8}px)`;
+  const iw=ease(r(T,0.5,1.1)); $('iword').style.opacity=iw*0.85; $('iword').style.letterSpacing=(0.9-0.3*iw)+'em';
+  const lift=r(T,1.35,1.85); $('intro').style.opacity=1-lift; $('introInner').style.transform=`translateY(${-12*ease(lift)}px)`;
+  const t=T-INTRO; lesson(t);
+  // end card: mark draws, implant settles, then the rest
+  $('em').setAttribute('stroke-dashoffset',1-io(r(t,23.2,24.1)));
+  const ei=ease(r(t,23.8,24.2)); $('eimp').style.opacity=ei; $('eimp').style.transform=`translateY(${(1-ei)*-8}px)`;
+  const ew=ease(r(t,23.9,24.5)); $('eword').style.opacity=ew; $('eword').style.letterSpacing=(0.5-0.16*ew)+'em';
+  [['eline',24.2],['cta',24.5],['eurl',24.75],['esig',24.95]].forEach(([id,a])=>{const k=ease(r(t,a,a+0.5)); $(id).style.opacity=k; $(id).style.transform=`translateY(${(1-k)*18}px)`;});
+};
+render(0);
+</script></body></html>

@@ -1,0 +1,12 @@
+# Meraki content calendar
+
+Status: `planned`, `delivered`, `posted`.
+
+| Week | Dates | Tuesday reel (Implant Basics) | Thursday carousel (Patient Guide) | Sunday reel (Real Results) | Status |
+|---|---|---|---|---|---|
+| 1 | Dec 15 to 20, 2026 | Why bone shrinks after a tooth is lost (`posts/w01-tue-bone-after-tooth-loss.html`) | Your first two visits (`posts/w01-thu-first-two-visits.html`) | All-on-X, both jaws (`posts/w01-sun-allx-before-after.html`) | delivered |
+| 2 | Dec 22 to 27, 2026 | Dentures vs All-on-X: palate, chewing, bone over time | Myth or fact: 5 things people believe about implants | Veneer smile makeover (veneer cases on the site) | planned |
+| 3 | Dec 29, 2026 to Jan 3, 2027 | Same-day implant, done right: tooth out, implant in, gap grafted, soft tissue managed, contour kept (his STABLE approach, told for patients; do NOT claim an implant alone stops bone remodelling) | Veneers vs crowns: how much tooth each removes | Implant-retained silicone ear (`ear-case-before/after.webp`) | planned |
+| 4 | Jan 5 to 10, 2027 | Why see a prosthodontist: extra years of specialty training, one specialist start to finish | Caring for your All-on-X teeth at home | Immediate implant case (immediate-case photos on the site) | planned |
+
+The launch post (Parmar Smiles is now Meraki) goes first, before week 1.
