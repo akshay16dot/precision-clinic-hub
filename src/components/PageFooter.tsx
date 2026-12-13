@@ -5,11 +5,6 @@ import InstagramLinks from "@/components/InstagramLinks";
 
 const professionalLinks = [
   {
-    name: "Parmar Smiles (YouTube)",
-    description: "Patient Education",
-    url: "https://www.youtube.com/@ParmarSmiles",
-  },
-  {
     name: "Decoded Weekly",
     description: "Professional Newsletter",
     url: "https://substack.com/@decodedweekly",

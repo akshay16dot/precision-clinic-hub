@@ -125,7 +125,7 @@ const GallerySection = () => {
             </Link>
           </div>
           <p className="mt-10 font-body text-xs uppercase tracking-[0.12em] text-brass">More on Instagram</p>
-          <InstagramLinks className="mx-auto mt-4 max-w-3xl text-left sm:grid-cols-3" />
+          <InstagramLinks className="mx-auto mt-4 max-w-2xl text-left sm:grid-cols-2" />
         </motion.div>
       </div>
     </section>
