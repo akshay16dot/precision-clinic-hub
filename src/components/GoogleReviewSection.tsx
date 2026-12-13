@@ -7,6 +7,7 @@ const brooklyn = "https://www.google.com/maps/place/Dr.+Richard+A.+Romano/data=!
 // Individual five-star reviews checked at their public sources. Never combine
 // host-practice ratings or imply the former Brooklyn office is a current location.
 const excerpts = [
+  { name: "Margette C.", quote: "Dr. Parmar is very kind and attentive.", source: "Google", location: "Hamilton", context: "Care with Dr. Parmar", url: "https://maps.app.goo.gl/9twRVghGbw82Jruh6" },
   { name: "Priscilla R.", quote: "He made every step of the process easy and comfortable.", source: "Google", location: "Hamilton", context: "Care with Dr. Parmar", url: "https://maps.app.goo.gl/X3TmoeDe6FjruywV6" },
   { name: "Krystyna Zakoscielny", quote: "Dr Parmar is a perfectionist in his work.", source: "Google", location: "Hamilton", context: "Care with Dr. Parmar", url: hamiltonReviewLinks.read },
   { name: "carol rooney", quote: "On my first visit with Dr Parmar, he immediately made me feel comfortable", source: "Google", location: "Hamilton", context: "Dental implant care", url: hamiltonReviewLinks.read },
