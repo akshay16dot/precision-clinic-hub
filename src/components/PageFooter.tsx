@@ -41,7 +41,7 @@ const PageFooter = () => {
             </div>
             <div className="mx-auto mt-6 max-w-md text-left md:mx-0">
               <p className="mb-3 font-body text-xs uppercase tracking-[0.12em] text-primary-foreground/85">Follow on Instagram</p>
-              <InstagramLinks onDark className="sm:grid-cols-1 lg:grid-cols-1" />
+              <InstagramLinks onDark />
             </div>
           </div>
 

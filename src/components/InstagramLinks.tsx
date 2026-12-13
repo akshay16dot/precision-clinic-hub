@@ -1,9 +1,9 @@
 import { Instagram } from "lucide-react";
 import { instagramAccounts } from "@/data/social";
 
-/** The two Instagram accounts, as quiet tappable cards. */
+/** The Instagram accounts, as quiet tappable cards. */
 const InstagramLinks = ({ onDark = false, className = "" }: { onDark?: boolean; className?: string }) => (
-  <ul className={`m-0 grid list-none gap-3 p-0 sm:grid-cols-2 ${className}`}>
+  <ul className={`m-0 grid list-none gap-3 p-0 ${className}`}>
     {instagramAccounts.map((a) => (
       <li key={a.handle}>
         <a
@@ -16,7 +16,7 @@ const InstagramLinks = ({ onDark = false, className = "" }: { onDark?: boolean; 
           }`}
         >
           <Instagram aria-hidden="true" size={20} strokeWidth={1.6} className={onDark ? "shrink-0 text-gold" : "shrink-0 text-brass"} />
-          <span className="min-w-0">
+          <span className="min-w-0 break-words">
             <span className={`block font-body text-sm font-medium ${onDark ? "text-primary-foreground" : "text-navy"}`}>@{a.handle}</span>
             <span className={`block font-body text-xs ${onDark ? "text-primary-foreground/65" : "text-charcoal-light"}`}>
               {a.label} · {a.detail}
