@@ -66,7 +66,7 @@ const MaxillofacialRehabilitation = () => {
 
       {/* ═══════ CINEMATIC HERO ═══════ */}
       <section
-        className="relative hero-min-h hero-navy-fallback overflow-hidden"
+        className="relative hero-min-h maxfac-opening hero-navy-fallback overflow-hidden"
         style={{
           background: "linear-gradient(160deg, hsl(220 20% 7%) 0%, hsl(220 18% 10%) 40%, hsl(220 15% 12%) 70%, hsl(220 20% 8%) 100%)",
         }}
@@ -129,7 +129,7 @@ const MaxillofacialRehabilitation = () => {
         />
 
         {/* Content */}
-        <div className="relative z-10 hero-min-h flex flex-col justify-end px-6 md:px-12 lg:px-24 pt-12 pb-16 md:pb-24">
+        <div className="relative z-10 hero-min-h maxfac-opening flex flex-col justify-end px-6 md:px-12 lg:px-24 pt-8 pb-10 xl:pt-12 xl:pb-24">
           <div className="max-w-3xl">
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -145,7 +145,7 @@ const MaxillofacialRehabilitation = () => {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.4 }}
-              className="font-display text-4xl md:text-6xl lg:text-7xl font-light tracking-tight leading-[0.93] mb-8"
+              className="font-display text-4xl md:text-6xl lg:text-7xl font-light tracking-tight leading-[1.06] mb-6"
               style={{ color: "hsl(40 15% 92%)" }}
             >
               Maxillofacial &amp; Oncology
@@ -157,13 +157,13 @@ const MaxillofacialRehabilitation = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
-              className="font-display text-lg md:text-xl font-light leading-relaxed mb-12 max-w-2xl"
+              className="font-display text-lg md:text-xl font-light leading-relaxed xl:mb-12 max-w-2xl"
               style={{ color: "hsl(40 15% 90% / 0.9)" }}
             >
               Intraoral prostheses, implant reconstruction and facial prostheses after cancer treatment, surgery or injury.
             </motion.p>
 
-            <ConsultationLink onDark />
+            <ConsultationLink onDark className="max-xl:hidden" />
           </div>
         </div>
       </section>
