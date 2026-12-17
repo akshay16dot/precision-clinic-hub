@@ -1,76 +1,26 @@
-import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
-import heroCutout from "@/assets/dr-parmar-hero-cutout.webp";
 import ConsultationLink from "@/components/ConsultationLink";
-
-const trustPoints = [
-  "Led by Dr. Akshay Parmar, board-certified prosthodontist",
-  "Straumann and MegaGen implant systems",
-  "In-house digital design and fabrication",
-  "Fellowship-trained at Memorial Sloan Kettering",
-];
+import CraftBand from "@/components/CraftBand";
 
 const HeroSection = () => (
-  <section className="relative overflow-hidden bg-navy lg:grid lg:min-h-[calc(100vh-77px)] lg:grid-cols-[52%_48%]">
-    <div className="hero-stagger mx-auto flex w-full max-w-2xl flex-col justify-center px-5 pb-8 pt-7 sm:px-10 sm:py-12 lg:px-14 lg:py-20 xl:px-20">
-      <div className="block">
-        <div>
-          <p className="mb-2 font-body text-xs font-medium uppercase leading-relaxed tracking-[0.14em] text-gold sm:mb-4">
-            Hamilton, New Jersey
-          </p>
-          <h1 className="font-display text-[clamp(2.4rem,8vw,4.75rem)] font-light leading-[1.04] tracking-tight text-primary-foreground lg:text-7xl">
-            Restoring what you’ve lost, <span className="italic text-gold">with heart.</span>
-          </h1>
-        </div>
+  <section className="bg-black text-primary-foreground">
+    <div className="mx-auto grid max-w-[1480px] max-md:min-h-[calc(100svh-8.875rem-env(safe-area-inset-bottom)-env(safe-area-inset-top))] items-center gap-3 px-5 py-6 min-[370px]:gap-5 min-[370px]:py-10 sm:px-10 md:grid-cols-[44%_1fr] md:py-14 lg:gap-8 lg:px-14 lg:py-20 xl:px-20">
+      <div className="mx-auto max-w-xl text-center md:text-left">
+        <p className="font-body text-xs uppercase leading-relaxed tracking-[0.16em] text-gold">
+          Hamilton, New Jersey
+        </p>
+        <h1 className="mt-4 text-balance font-display text-[clamp(1.95rem,9.6vw,2.4rem)] md:text-[clamp(2.4rem,5vw,4.75rem)] font-light leading-[1.08] tracking-tight">
+          Dental implants <span className="italic text-gold">and facial prosthetics</span>
+        </h1>
+        <p className="mx-auto mt-3 min-[370px]:mt-5 max-w-md text-pretty font-body text-base leading-relaxed text-primary-foreground/85 lg:mx-0">
+          Dr. Akshay Parmar replaces missing teeth and restores facial features after surgery or injury.
+        </p>
+        <p className="mt-3 font-body text-sm leading-relaxed text-gold">Board-certified prosthodontist</p>
+        <a href="/immediate-implant-rehabilitation/" className="mt-3 block text-balance py-2 font-body text-sm text-primary-foreground underline decoration-gold/60 underline-offset-4">
+          Can I go home with a temporary front tooth?
+        </a>
+        <ConsultationLink className="mt-5 max-xl:hidden" />
       </div>
-
-      <p className="mt-4 max-w-md font-body text-base leading-relaxed text-primary-foreground/85 sm:mt-6">
-        Implants, All-on-4 and full-arch teeth, veneers and facial prosthetics, planned, placed and finished by one specialist.
-      </p>
-
-      <ul className="mb-5 mt-4 max-w-md space-y-2 font-body text-sm leading-snug text-primary-foreground sm:mb-6">
-        {trustPoints.map((point) => (
-          <li key={point} className="flex gap-3">
-            <span aria-hidden="true" className="mt-[7px] h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" />
-            <span>{point}</span>
-          </li>
-        ))}
-      </ul>
-
-      <div className="flex flex-col items-start">
-        <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center sm:gap-6">
-          <ConsultationLink className="w-full sm:w-auto" />
-          <Link to="/clinical-assessment" className="inline-flex min-h-11 items-center justify-center font-body text-sm text-primary-foreground/80 underline decoration-primary-foreground/30 underline-offset-[6px] transition-colors hover:text-primary-foreground hover:decoration-primary-foreground sm:justify-start">
-            or start with a 2-minute assessment
-          </Link>
-        </div>
-      </div>
-    </div>
-
-    {/* Arch with Dr. Parmar stepping out of it: the head rises above the arch line for depth. */}
-    <div className="relative h-[420px] sm:h-[520px] lg:h-auto">
-      <div aria-hidden="true" className="absolute bottom-0 left-1/2 h-[74%] w-[70%] max-w-[520px] -translate-x-1/2">
-        <motion.div
-          initial={{ opacity: 0, scaleY: 0.86 }}
-          animate={{ opacity: 1, scaleY: 1 }}
-          transition={{ duration: 1.4, delay: 0.9, ease: [0.22, 1, 0.36, 1] }}
-          style={{ transformOrigin: "bottom" }}
-          className="h-full w-full rounded-t-[999px] border border-gold/70 bg-navy-light/50"
-        />
-      </div>
-      <div className="absolute bottom-0 left-[44%] h-[92%] -translate-x-1/2 lg:h-[84%]">
-        <motion.img
-          initial={{ opacity: 0, y: 36 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.6, delay: 1.15, ease: [0.22, 1, 0.36, 1] }}
-          src={heroCutout}
-          alt="Dr. Akshay Parmar, board-certified prosthodontist in Hamilton Township, NJ"
-          width="1359"
-          height="1240"
-          fetchPriority="high"
-          className="h-full w-auto max-w-none object-contain object-bottom"
-        />
-      </div>
+      <CraftBand />
     </div>
   </section>
 );

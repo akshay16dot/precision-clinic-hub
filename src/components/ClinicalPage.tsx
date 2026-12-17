@@ -25,12 +25,14 @@ export const ClinicalPage = ({
   title,
   titleItalic,
   standfirst,
+  actionLabel,
   children,
 }: {
   eyebrow: string;
   title: string;
   titleItalic?: string;
   standfirst: string;
+  actionLabel?: string;
   children: ReactNode;
 }) => (
   <main className="bg-background">
@@ -59,7 +61,11 @@ export const ClinicalPage = ({
           <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto">
             {standfirst}
           </p>
-          <div className="w-12 h-px bg-gold mx-auto mt-10" />
+          {actionLabel ? (
+            <ConsultationLink label={actionLabel} className="mt-6" />
+          ) : (
+            <div className="w-12 h-px bg-gold mx-auto mt-10" />
+          )}
         </motion.div>
       </div>
     </section>

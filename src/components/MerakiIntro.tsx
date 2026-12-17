@@ -21,7 +21,7 @@ const MerakiIntro = () => {
     return () => clearTimeout(t);
   }, [pathname]);
 
-  if (!shown) return null;
+  if (!shown || pathname === "/" || /^\/contact\/?$/.test(pathname)) return null;
   return (
     <div key={shown.key} aria-hidden="true" className={`meraki-intro${shown.quick ? " meraki-intro--quick" : ""}`}>
       <div className="meraki-intro__inner">

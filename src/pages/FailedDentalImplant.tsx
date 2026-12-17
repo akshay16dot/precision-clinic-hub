@@ -24,10 +24,11 @@ const FailedDentalImplant = () => {
 
   return (
     <ClinicalPage
-      eyebrow="Revision and Second Opinions"
-      title="Your implant failed."
-      titleItalic="Here is what happens next."
-      standfirst="Implants fail for reasons that are usually identifiable and often correctable. This page explains what actually goes wrong, what can be saved, and what a revision realistically involves. Written by a board-certified prosthodontist in Hamilton Township, New Jersey."
+      eyebrow="Hamilton, New Jersey"
+      title="Failed dental implant?"
+      titleItalic="Get a second opinion."
+      standfirst="Dr. Parmar checks your implant, the tooth or bridge attached to it and your bite. He’ll explain what can be kept and what may need replacing. Bring any X-rays, implant details or paperwork you have."
+      actionLabel="Request a second opinion"
     >
       <TreatmentCasePreview
         title="Rebuilding a failing implant restoration"

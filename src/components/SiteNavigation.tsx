@@ -67,7 +67,7 @@ const navItems = [
       { to: "/virtual-consultation", label: "Virtual Consultation" },
       { to: "/traveling-for-care", label: "Travel from NJ, NYC & Philadelphia" },
       { to: "/patients-traveling-to-hamilton", label: "Hamilton Travel Guide" },
-      { to: "/contact", label: "Locations & Appointments" },
+      { to: "/contact", label: "Hamilton office & appointments" },
     ],
   },
   {
@@ -75,7 +75,7 @@ const navItems = [
     links: [
       { to: "/about", label: "About Dr. Parmar" },
       { to: "/professional-education", label: "STABLE Academy" },
-      { to: "/contact", label: "Locations & Appointments" },
+      { to: "/contact", label: "Hamilton office & appointments" },
     ],
   },
 ] satisfies NavItem[];
@@ -91,7 +91,7 @@ const mobileTreatmentGroups = [
 const mobileQuickLinks = [
   { to: "/clinical-cases/#featured-cases", label: "Before & After" },
   { to: "/patient-questions", label: "Patient Questions" },
-  { to: "/contact", label: "Locations" },
+  { to: "/contact", label: "Hamilton office" },
 ];
 
 const mobileResources = patients.links?.filter(({ to }) => to !== "/patient-questions" && to !== "/contact") ?? [];
@@ -118,6 +118,10 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
     }
     return () => { document.body.style.overflow = ""; };
   }, [menuOpen]);
+
+  const returnToForm = () => {
+    document.getElementById("consultation-request")?.scrollIntoView();
+  };
 
   const handleAnchorClick = (anchor: string) => {
     setMenuOpen(false);
@@ -236,8 +240,8 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
             <Phone aria-hidden="true" size={15} strokeWidth={1.8} />
             {hamilton.phone}
           </a>
-          <Link to="/contact" className="inline-flex min-h-11 items-center rounded-sm bg-moss px-5 font-body text-sm font-semibold text-navy hover:brightness-95">
-            Book a consultation
+          <Link to="/contact#consultation-request" onClick={returnToForm} className="inline-flex min-h-11 items-center rounded-sm bg-moss px-5 font-body text-sm font-semibold text-navy hover:brightness-95">
+            Request a consultation
           </Link>
           </div>
 
@@ -259,15 +263,17 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
       </nav>
 
       {/* Phone and tablet: call or book from anywhere on the page. */}
+      {location.pathname.replace(/\/$/, "") !== "/contact" && (
       <div className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 gap-2 border-t border-divider bg-background px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] xl:hidden">
         <a href={hamilton.telephone} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-navy font-body text-sm font-medium text-navy">
           <Phone aria-hidden="true" size={16} strokeWidth={1.8} />
-          Call {hamilton.phone}
+          <span className="hidden min-[370px]:inline">Call</span> {hamilton.phone}
         </a>
-        <Link to="/contact" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss font-body text-sm font-semibold text-navy">
-          Book a consultation
+        <Link to="/contact#consultation-request" onClick={returnToForm} className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss px-1 text-center font-body text-xs min-[390px]:text-sm font-semibold text-navy">
+          Request a consultation
         </Link>
       </div>
+      )}
 
       <dialog
         ref={mobileMenu}

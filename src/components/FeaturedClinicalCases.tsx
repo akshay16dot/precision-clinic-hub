@@ -158,6 +158,11 @@ const FeaturedClinicalCases = () => (
             <Link to={clinicalCase.treatment} className="mt-2 inline-flex min-h-11 items-center text-sm text-navy underline underline-offset-4">
               {clinicalCase.linkLabel}
             </Link>
+            {clinicalCase.id === "all-on-4-from-dentures" && (
+              <Link to="/contact#consultation-request" className="flex min-h-11 w-fit items-center font-body text-sm font-medium text-navy underline underline-offset-4">
+                Ask about full-arch implants in Hamilton
+              </Link>
+            )}
           </article>
         ))}
       </div>

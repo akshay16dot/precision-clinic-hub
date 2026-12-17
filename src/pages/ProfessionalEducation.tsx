@@ -162,7 +162,7 @@ const ProfessionalEducation = () => {
               The STABLE IMPLANT Protocol™ is a biologically driven treatment philosophy centered on long-term tissue stability, structural preservation, and prosthetic predictability.
             </p>
             <p className="font-body text-sm md:text-[15px] text-charcoal font-light leading-[2] mb-6">
-              STABLE Academy covers all areas of prosthodontics. The STABLE IMPLANT Protocol™ is one framework within that broader educational scope.
+              STABLE Academy covers all areas of prosthodontics. <a href="/stable-protocol/" className="underline underline-offset-4">Explore the STABLE IMPLANT Protocol™</a>.
             </p>
             <p className="font-body text-sm md:text-[15px] text-charcoal font-light leading-[2] mb-3">
               It is a comprehensive framework applicable across:

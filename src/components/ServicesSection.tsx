@@ -19,7 +19,7 @@ const coreServices = [
   },
   {
     title: "Same-Day Implants",
-    description: "For eligible patients, an implant can be placed the day a tooth is removed.",
+    description: "See how we plan a temporary front tooth for the day of surgery.",
     link: "/immediate-implant-rehabilitation",
     icon: "02",
     img: imgImmediate,
@@ -95,7 +95,7 @@ const ServicesSection = () => {
                 to={service.link}
                 className="flex flex-row md:flex-col h-full border border-divider bg-background hover:bg-card group transition-all duration-500 hover:border-navy/20 overflow-hidden"
               >
-                <div className={`relative w-28 shrink-0 self-stretch overflow-hidden sm:w-36 md:w-auto md:self-auto md:aspect-[16/9] ${service.contain ? "bg-black" : ""}`}>
+                <div className={`relative w-20 min-[375px]:w-28 shrink-0 self-stretch overflow-hidden sm:w-36 md:w-auto md:self-auto md:aspect-[16/9] ${service.contain ? "bg-black" : ""}`}>
                   <img
                     src={service.img}
                     alt={service.title}
@@ -103,7 +103,7 @@ const ServicesSection = () => {
                     className={`absolute inset-0 md:static w-full h-full transition-transform duration-700 group-hover:scale-[1.05] ${service.contain ? "object-contain" : "object-cover"}`}
                   />
                 </div>
-                <div className="p-4 sm:p-5 md:p-8 flex flex-col flex-1">
+                <div className="min-w-0 break-words p-3 min-[375px]:p-4 sm:p-5 md:p-8 flex flex-col flex-1">
                   <p className="mb-2 font-body text-xs tracking-[0.12em] uppercase text-brass">
                     {service.icon}
                   </p>

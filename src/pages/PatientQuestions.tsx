@@ -128,8 +128,8 @@ const PatientQuestions = () => {
     const schema = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "@id": "https://drparmardds.com/patient-questions#faq",
-      url: "https://drparmardds.com/patient-questions",
+      "@id": "https://drparmardds.com/patient-questions/#faq",
+      url: "https://drparmardds.com/patient-questions/",
       name: "Patient Dental Questions Answered by Dr. Akshay Parmar",
       author: { "@id": "https://drparmardds.com/#akshay-parmar" },
       mainEntity: QUESTIONS.map((item) => ({
@@ -236,12 +236,10 @@ const PatientQuestions = () => {
               Patient Questions
             </p>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-light text-navy leading-[1.12] mb-7">
-              Ask anything. <em className="italic">Here are the answers.</em>
+              Dental implants, veneers and more. <em className="italic">Your questions answered.</em>
             </h1>
             <p className="font-body text-[15px] md:text-base text-charcoal-light font-light leading-relaxed max-w-2xl mx-auto">
-              {QUESTIONS.length} questions patients actually ask, answered plainly.
-              Including the ones where the honest answer is that you may not need
-              the treatment you came in asking about.
+              Search {QUESTIONS.length} answers from Dr. Akshay Parmar, a board-certified prosthodontist in Hamilton, NJ. Start with a topic or type your question below.
             </p>
           </motion.div>
         </div>
@@ -398,15 +396,13 @@ const PatientQuestions = () => {
               Your question isn't here?
             </h2>
             <p className="font-body text-[15px] text-charcoal-light font-light leading-relaxed mb-9">
-              Send it. If it is something patients are asking, it belongs on this
-              page and we will add the answer. If it is specific to your own
-              situation, a consultation will answer it properly.
+              Browse our <Link to="/patient-education/" className="text-navy underline underline-offset-4">patient education guides</Link> or request a consultation to discuss your own situation with Dr. Parmar.
             </p>
             <Link
               to="/contact"
               className="cta-tactile inline-block px-11 py-[17px] bg-navy text-primary-foreground font-body text-xs tracking-[0.12em] uppercase font-medium transition-all duration-300 hover:bg-navy/90"
             >
-              Ask a Question
+              Request a consultation
             </Link>
             <p className="font-body text-[12px] text-charcoal-light/90 font-light mt-6 leading-relaxed">
               Answers here are general information, not a diagnosis. Your own case

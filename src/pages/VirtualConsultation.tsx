@@ -350,10 +350,10 @@ const VirtualConsultation = () => {
 
           <motion.div {...fadeUp} transition={{ duration: 0.8, delay: 0.1 }}>
             <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4 text-center">
-              Available Consultation Windows
+              Request a virtual consultation
             </p>
             <p className="font-body text-xs text-charcoal-light/90 font-light text-center mb-10">
-              Select from currently released specialist consultation windows.
+              Tell Dr. Parmar what you’d like to discuss. He’ll review your request before scheduling.
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-8">

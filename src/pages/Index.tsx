@@ -3,11 +3,8 @@ import SiteNavigation from "@/components/SiteNavigation";
 import HeroSection from "@/components/HeroSection";
 import CredentialStrip from "@/components/CredentialStrip";
 import QuoteBand from "@/components/QuoteBand";
-import HowItWorks from "@/components/HowItWorks";
 import MaxfacStrip from "@/components/MaxfacStrip";
-import AuthoritySection from "@/components/AuthoritySection";
 import ServicesSection from "@/components/ServicesSection";
-import CraftBand from "@/components/CraftBand";
 import GallerySection from "@/components/GallerySection";
 import FooterSection from "@/components/FooterSection";
 import LocationsSection from "@/components/LocationsSection";
@@ -23,15 +20,12 @@ const Index = () => {
     <main className="bg-background">
       <SiteNavigation />
       <HeroSection />
-      <CredentialStrip />
-      <QuoteBand />
-      <ServicesSection />
-      <CraftBand />
-      <GallerySection />
-      <GoogleReviewSection limit={4} />
       <MaxfacStrip />
-      <AuthoritySection />
-      <HowItWorks />
+      <QuoteBand />
+      <GoogleReviewSection limit={2} />
+      <ServicesSection />
+      <GallerySection />
+      <CredentialStrip />
       <LocationsSection />
       <FooterSection />
     </main>

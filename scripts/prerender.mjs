@@ -10,6 +10,7 @@ import { chromium } from "playwright";
 
 const DIST = new URL("../dist", import.meta.url).pathname;
 const PORT = 4173;
+const shell = readFileSync(join(DIST, "index.html"));
 
 const ROUTES = [
   "/",
@@ -84,7 +85,7 @@ const server = createServer((req, res) => {
   let file = join(DIST, urlPath);
   if (!existsSync(file) || statSync(file).isDirectory()) file = join(DIST, "index.html");
   res.setHeader("content-type", MIME[extname(file)] ?? "application/octet-stream");
-  res.end(readFileSync(file));
+  res.end(file === join(DIST, "index.html") ? shell : readFileSync(file));
 });
 
 await new Promise((r) => server.listen(PORT, r));
@@ -106,7 +107,24 @@ for (const route of ROUTES) {
     await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "networkidle", timeout: 30000 });
     // let framer-motion entrance animations settle so text is in the DOM
     await page.waitForTimeout(700);
-    let html = await page.content();
+    // Each page already has its own HTML. Keep it readable before JavaScript runs.
+    await page.evaluate(() => {
+      document.querySelector("body > noscript")?.remove();
+      document.querySelector(".meraki-intro")?.remove();
+      for (const element of document.querySelectorAll("main [style]")) {
+        if (element.style.opacity === "0" && !element.closest("dialog, form, [aria-hidden=true]")) {
+          element.style.removeProperty("opacity");
+          element.style.removeProperty("transform");
+        }
+      }
+      for (const anchor of document.querySelectorAll('a[href^="/"]')) {
+        const url = new URL(anchor.href);
+        if (url.origin === location.origin && !url.pathname.endsWith("/") && !url.pathname.includes(".")) {
+          anchor.setAttribute("href", url.pathname + "/" + url.search + url.hash);
+        }
+      }
+    });
+    const html = await page.content();
     // absolute-ify nothing; asset URLs are already root-relative from Vite
     const outDir = route === "/" ? DIST : join(DIST, route);
     mkdirSync(outDir, { recursive: true });

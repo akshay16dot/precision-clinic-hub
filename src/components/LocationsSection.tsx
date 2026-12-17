@@ -1,12 +1,29 @@
-import LocationCards from "@/components/LocationCards";
-import { consultInfo } from "@/data/practiceLocations";
+import { Link } from "react-router-dom";
+import ConsultationLink from "@/components/ConsultationLink";
+import { consultInfo, practiceLocations } from "@/data/practiceLocations";
+
+const office = practiceLocations[0];
+
 export default function LocationsSection() {
- return <section className="px-6 pb-16 pt-4 md:px-8 md:pb-24 md:pt-8 bg-background" id="locations"><div className="luxury-container max-w-5xl">
-  <div className="text-center max-w-2xl mx-auto mb-10">
-   <p className="font-body text-xs uppercase tracking-[0.12em] text-brass mb-4">Hamilton, New Jersey</p>
-   <h2 className="font-display text-4xl md:text-5xl font-light text-navy">Visit the practice in <span className="italic">Hamilton.</span></h2>
-   <p className="font-body text-sm text-charcoal-light leading-relaxed mt-5">Dr. Parmar sees patients at 1544 Kuser Road, Monday to Friday, by appointment. Call the practice to arrange your consultation.</p>
-   <p className="font-body text-[13px] italic text-charcoal-light leading-relaxed mt-3">{consultInfo.short}</p>
-  </div><LocationCards />
- </div></section>;
+  return (
+    <section className="bg-background px-5 py-12 md:py-16" id="locations">
+      <div className="mx-auto grid max-w-4xl gap-8 md:grid-cols-2 md:gap-14">
+        <div>
+          <h2 className="font-display text-4xl text-navy">Your first visit</h2>
+          <p className="mt-4 font-body text-base leading-relaxed text-charcoal-light">
+            Dr. Parmar will listen to your concerns, examine you and explain your options.
+          </p>
+          <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{consultInfo.short}</p>
+          <ConsultationLink className="mt-5" />
+        </div>
+        <div className="border-t border-divider pt-6 font-body leading-relaxed text-charcoal-light md:border-l md:border-t-0 md:pl-10 md:pt-0">
+          <h2 className="font-display text-3xl text-navy">Meraki in Hamilton</h2>
+          <p className="mt-4">{office.address}<br />{office.locality}</p>
+          <p className="mt-2">{office.days} by appointment</p>
+          <a href={office.telephone} className="mt-3 block text-navy underline underline-offset-4">{office.phone}</a>
+          <Link to="/locations/hamilton/" className="inline-block py-3 text-navy underline underline-offset-4">Directions and visit details</Link>
+        </div>
+      </div>
+    </section>
+  );
 }

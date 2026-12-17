@@ -27,68 +27,22 @@ const ImmediateImplants = () => {
     <main className="bg-background">
       <SiteNavigation dark />
 
-      {/* ─── HERO ─── */}
-      <section
-        className="relative hero-min-h hero-navy-fallback flex items-center justify-center px-6 md:px-8 py-12 md:py-20"
-        style={{
-          background:
-            "linear-gradient(180deg, hsl(30 8% 8%) 0%, hsl(28 6% 12%) 40%, hsl(30 8% 10%) 100%)",
-        }}
-      >
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.2, ease: "easeOut" }}
-          className="text-center max-w-3xl mx-auto"
-        >
-          <p
-            className="font-body text-xs tracking-[0.12em] uppercase mb-8"
-            style={{ color: "hsl(30 6% 45%)" }}
-          >
-            Board-Certified Prosthodontist · New Jersey
+      <section className="bg-navy px-5 py-12 text-center text-primary-foreground md:py-20">
+        <div className="mx-auto max-w-3xl">
+          <p className="font-body text-xs uppercase leading-relaxed tracking-[0.12em] text-gold">
+            Same-day dental implants · Hamilton, NJ
           </p>
-          <h1
-            className="font-display text-4xl md:text-6xl lg:text-7xl font-light tracking-tight leading-[0.95] mb-8"
-            style={{ color: "hsl(40 15% 92%)" }}
-          >
-            Immediate Implant
-            <br />
-            <span className="italic">Rehabilitation</span>
+          <h1 className="mt-5 text-balance font-display text-4xl font-light leading-[1.1] md:text-6xl">
+            Can I leave with a temporary tooth <span className="italic text-gold">the same day?</span>
           </h1>
-          <p
-            className="font-body text-sm md:text-base font-light leading-relaxed max-w-xl mx-auto mb-10"
-            style={{ color: "hsl(30 8% 55%)" }}
-          >
-            When clinically appropriate, extraction, implant placement, a same-day
-            provisional tooth and the final restoration are coordinated by one
-            specialist-led team in the Hamilton office.
+          <p className="mx-auto mt-5 max-w-xl font-body text-base leading-relaxed text-primary-foreground/90">
+            For a front tooth, we plan ahead so you can go home with a tooth in place. If the implant is stable enough, Dr. Parmar can attach a temporary crown that day. Otherwise, a temporary bridge or retainer can fill the gap while you heal.
           </p>
-          <div
-            className="w-12 h-px mx-auto mb-8"
-            style={{ backgroundColor: "hsl(40 15% 92% / 0.15)" }}
-          />
-          <p
-            className="font-body text-xs tracking-[0.12em] uppercase mb-14"
-            style={{ color: "hsl(30 6% 40%)" }}
-          >
-            Stability is engineered, not assumed.
-          </p>
-
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-            <ConsultationLink onDark />
-            <a
-              href="#same-day-outcomes"
-              className="font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:opacity-70"
-              style={{
-                color: "hsl(30 8% 55%)",
-                borderBottom: "1px solid hsl(30 8% 55% / 0.3)",
-                paddingBottom: "2px",
-              }}
-            >
-              See Same-Day Transformations
-            </a>
+          <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
+            <ConsultationLink />
+            <a href="#same-day-outcomes" className="py-3 font-body text-sm underline underline-offset-4">See same-day implant cases</a>
           </div>
-        </motion.div>
+        </div>
       </section>
 
       {/* ─── SECTION 4: SAME-DAY OUTCOMES ─── */}
@@ -123,16 +77,11 @@ const ImmediateImplants = () => {
                 className="font-body text-sm md:text-base font-light leading-relaxed"
                 style={{ color: "hsl(30 8% 55%)" }}
               >
-                In many cases, a stable implant and a carefully designed
-                temporary restoration can be completed the same day.
+                Dr. Parmar offers immediate loading when the implants are stable enough to support temporary teeth. For a front tooth, Dr. Parmar shapes the temporary crown to support the gumline and keeps it out of your bite while the implant heals.
               </p>
-              <p
-                className="font-body text-sm md:text-base font-light leading-relaxed"
-                style={{ color: "hsl(30 8% 55%)" }}
-              >
-                The purpose is not speed. The purpose is stability, tissue
-                preservation, and a natural-looking result from the beginning.
-              </p>
+              <Link to="/front-tooth-implant-new-jersey" className="inline-block py-2 font-body text-sm text-gold underline underline-offset-4">
+                See how a front tooth is replaced
+              </Link>
             </div>
             <div
               className="w-12 h-px mx-auto mb-8"

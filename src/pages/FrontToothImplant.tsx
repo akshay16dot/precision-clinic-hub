@@ -24,10 +24,11 @@ const FrontToothImplant = () => {
 
   return (
     <ClinicalPage
-      eyebrow="Anterior Aesthetics"
-      title="Front teeth are the hardest thing"
-      titleItalic="in implant dentistry"
-      standfirst="A molar implant has to work. A front tooth implant has to work and be invisible, in the one part of the mouth everyone sees, where a millimetre of gum in the wrong place is the difference between a result nobody notices and one nobody stops noticing."
+      eyebrow="Front tooth implants · Hamilton, NJ"
+      title="Will I go home"
+      titleItalic="with a front tooth?"
+      standfirst="We plan a temporary tooth before your visit. If the implant is stable enough, Dr. Parmar can fit a temporary crown the same day. A temporary bridge or retainer can fill the space if the implant needs more time to heal."
+      actionLabel="Request a consultation"
     >
       <TreatmentCasePreview
         title="Restoring a front tooth and its gumline"

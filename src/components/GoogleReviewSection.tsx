@@ -18,18 +18,22 @@ const excerpts = [
 ];
 
 const GoogleReviewSection = ({ limit }: { limit?: number }) => (
-  <section id="google-reviews" className="section-padding !pt-4 md:!pt-8 bg-warm-gray" aria-labelledby="public-reviews-heading">
+  <section id="google-reviews" className={limit ? "bg-warm-gray px-5 py-10 md:py-16" : "section-padding !pt-4 md:!pt-8 bg-warm-gray"} aria-labelledby="public-reviews-heading">
     <div className="luxury-container">
+      {limit ? (
+        <h2 id="public-reviews-heading" className="mb-6 text-center font-display text-3xl text-navy md:text-4xl">What our patients say</h2>
+      ) : (
       <div className="max-w-2xl mx-auto text-center mb-10">
         <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-4">From Google &amp; Zocdoc</p>
         <h2 id="public-reviews-heading" className="font-display text-3xl md:text-4xl font-light text-navy">“Perfectionist.” “Comfortable.” “Compassion.”</h2>
         <p className="font-body text-sm text-charcoal-light leading-relaxed mt-4">Words patients used in their own reviews of Dr. Akshay Parmar.</p>
       </div>
-      <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      )}
+      <div className="grid sm:grid-cols-2 gap-4 max-w-4xl mx-auto">
         {(limit ? excerpts.slice(0, limit) : excerpts).map((review) => (
-          <figure key={`${review.source}-${review.name}`} className="border border-divider bg-background p-7 md:p-10 flex flex-col">
+          <figure key={`${review.source}-${review.name}`} className={limit ? "flex flex-col border-t border-divider py-4" : "border border-divider bg-background p-7 md:p-10 flex flex-col"}>
             <p className="text-navy tracking-[0.12em] mb-5" aria-label="Individual review: 5 out of 5 stars">★★★★★</p>
-            <p className="font-body text-xs text-charcoal-light mb-3">{review.context}</p>
+            {!limit && <p className="font-body text-xs text-charcoal-light mb-3">{review.context}</p>}
             <blockquote className="font-display text-xl md:text-2xl text-navy leading-relaxed flex-1"><p>“{review.quote}”</p></blockquote>
             <figcaption className="font-body text-xs text-charcoal-light mt-6 leading-relaxed">
               <span className="block font-medium text-navy">{review.name}</span>
@@ -40,7 +44,7 @@ const GoogleReviewSection = ({ limit }: { limit?: number }) => (
         ))}
       </div>
       {limit ? (
-        <div className="max-w-2xl mx-auto text-center mt-8">
+        <div className="max-w-2xl mx-auto text-center mt-2">
           <Link to="/testimonials" className="inline-block py-3 font-body text-sm text-navy underline underline-offset-4">Read all patient reviews</Link>
         </div>
       ) : (

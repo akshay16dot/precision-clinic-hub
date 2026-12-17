@@ -99,7 +99,7 @@ const InquiryForm = ({
         </p>
       )}
 
-      {fields.includes("message") ? <p className="font-body text-xs text-charcoal-light leading-relaxed mb-6">This message goes to Dr. Parmar’s inquiry inbox; it does not book an appointment. For scheduling and fees, <a href="/contact" className="text-navy underline">contact your preferred practice</a>. Please do not include medical records or sensitive clinical details here.</p> : <p className="mb-6 font-body text-sm text-charcoal-light">The office will contact you to arrange a time. For the quickest response, call the office above.</p>}
+      {fields.includes("message") ? <p className="font-body text-xs text-charcoal-light leading-relaxed mb-6">This message goes to Dr. Parmar’s inquiry inbox; it does not book an appointment. For scheduling and fees, <a href="/contact" className="text-navy underline">contact your preferred practice</a>. Please do not include medical records or sensitive clinical details here.</p> : <p className="mb-6 font-body text-sm text-charcoal-light">The office will contact you to arrange a time. For a faster response, <a className="text-navy underline" href="tel:+16095851616">call (609) 585-1616</a>.</p>}
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* Honeypot */}
         <div className="absolute opacity-0 pointer-events-none" aria-hidden="true" tabIndex={-1}>
@@ -120,6 +120,7 @@ const InquiryForm = ({
             </label>
             <input
               id={`${formId}-name`}
+              autoComplete="name"
               type="text"
               required
               maxLength={100}
@@ -138,6 +139,7 @@ const InquiryForm = ({
             <input
               id={`${formId}-email`}
               type="email"
+              autoComplete="email"
               required
               maxLength={255}
               value={email}
@@ -150,11 +152,12 @@ const InquiryForm = ({
         {fields.includes("phone") && (
           <div>
             <label htmlFor={`${formId}-phone`} className="font-body text-xs tracking-[0.08em] uppercase text-charcoal-light block mb-3">
-              Phone Number
+              Phone number (optional)
             </label>
             <input
               id={`${formId}-phone`}
               type="tel"
+              autoComplete="tel"
               maxLength={20}
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
@@ -163,7 +166,7 @@ const InquiryForm = ({
           </div>
         )}
 
-        {fields.includes("phone") && (
+        {hasPhone && (
           <fieldset className="space-y-3 border-0 p-0">
             <legend className="sr-only">Phone and text consent</legend>
             <label className="flex cursor-pointer items-start gap-3 font-body text-xs leading-relaxed text-charcoal-light">

@@ -26,23 +26,23 @@ interface PageSEO {
 }
 
 const BASE_URL = "https://drparmardds.com";
-const SITE_NAME = "Dr. Akshay Parmar, BDS, DDS, MDSc, FACP, FAAMP";
-const DEFAULT_IMAGE = "/og-image.png";
+const SITE_NAME = "Meraki, Dr. Akshay Parmar, Prosthodontist";
+const DEFAULT_IMAGE = "/og-image.png?v=3";
 
 type SeoEntry = { title: string; description: string };
 
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
-    title: "Dr. Akshay Parmar | Prosthodontist in Hamilton Township, NJ",
-    description: "Board-certified prosthodontist in Hamilton Township, NJ, welcoming inquiries from New Jersey, NYC and Philadelphia for implant, reconstructive and maxillofacial care.",
+    title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
+    description: "Meraki in Hamilton Township, NJ offers dental implants, All-on-X, veneers and maxillofacial prosthetics with Dr. Akshay Parmar, board-certified prosthodontist.",
   },
   "/about": {
     title: "About Dr. Akshay Parmar | Board-Certified Prosthodontist",
     description: "Explore Dr. Parmar’s training, credentials and treatment philosophy. Seeing patients in Hamilton, NJ.",
   },
   "/contact": {
-    title: "Book with Dr. Akshay Parmar | Hamilton, NJ",
-    description: "Schedule with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Call the office or send a consultation request.",
+    title: "Request a Consultation | Meraki, Hamilton, NJ",
+    description: "Request a visit with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Call the office or send a consultation request.",
   },
 
   // Service pages
@@ -55,9 +55,9 @@ const PAGE_SEO: Record<string, SeoEntry> = {
     description: "Explore fixed full-arch teeth with All-on-4 and All-on-X dental implants. See board-certified prosthodontist Dr. Akshay Parmar in Hamilton Township, NJ.",
   },
   "/immediate-implant-rehabilitation": {
-    title: "Immediate Dental Implants, Teeth in a Day | Hamilton, NJ",
+    title: "Same-Day Dental Implants & Temporary Teeth | Hamilton, NJ",
     description:
-      "Immediate implants and same-day provisional teeth under one roof when appropriate, from extraction and implant placement through the final restoration.",
+      "Can you get a temporary tooth the day your implant is placed? Dr. Parmar explains when this is possible and how healing affects your final tooth.",
   },
   "/full-mouth-reconstruction-new-jersey": {
     title: "Full Mouth Reconstruction in Hamilton Township, NJ",
@@ -129,9 +129,9 @@ const PAGE_SEO: Record<string, SeoEntry> = {
 
   // Anterior aesthetics
   "/front-tooth-implant-new-jersey": {
-    title: "Front Tooth Implant: The Hardest Case in Implant Dentistry | NJ",
+    title: "Front Tooth Implants & Same-Day Temporary Teeth | Hamilton, NJ",
     description:
-      "Why replacing a front tooth is the most demanding case in implant dentistry, what goes wrong, and how anterior cases should actually be planned.",
+      "Learn how Dr. Parmar plans a temporary front tooth for the day of surgery, protects your gumline and fits the final crown after healing.",
   },
 
   // The STABLE Protocol. Brand asset: establishes authorship without
@@ -150,9 +150,9 @@ const PAGE_SEO: Record<string, SeoEntry> = {
 
   // Revision and specialist choice
   "/failed-dental-implant-revision": {
-    title: "Failed Dental Implant? Revision and Second Opinions | NJ Prosthodontist",
+    title: "Failed Dental Implant Second Opinion | Hamilton, NJ",
     description:
-      "What to do when an implant fails, loosens or was placed wrong. Revision options, what can be saved, and honest second opinions in Hamilton Township, NJ.",
+      "See Dr. Akshay Parmar in Hamilton for a dental implant second opinion. Learn what to bring, how he checks your implant and which parts may be saved.",
   },
   "/prosthodontist-vs-oral-surgeon": {
     title: "Prosthodontist vs Oral Surgeon vs Periodontist for Implants",
@@ -341,7 +341,7 @@ export function usePageSEO({
     upsertMeta("property", "og:description", finalDescription);
     upsertMeta("property", "og:url", url);
     upsertMeta("property", "og:image", imageUrl);
-    upsertMeta("property", "og:image:alt", finalTitle);
+    upsertMeta("property", "og:image:alt", image === DEFAULT_IMAGE ? SITE_NAME : finalTitle);
     upsertMeta("property", "og:type", ogType);
     upsertMeta("property", "og:site_name", SITE_NAME);
     upsertMeta("property", "og:locale", "en_US");
@@ -351,6 +351,23 @@ export function usePageSEO({
     upsertMeta("name", "twitter:title", finalTitle);
     upsertMeta("name", "twitter:description", finalDescription);
     upsertMeta("name", "twitter:image", imageUrl);
+
+    const pageSchema = document.getElementById("meraki-page") ?? document.createElement("script");
+    pageSchema.id = "meraki-page";
+    pageSchema.setAttribute("type", "application/ld+json");
+    pageSchema.textContent = JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": url + "#webpage",
+      url,
+      name: finalTitle,
+      description: finalDescription,
+      inLanguage: "en-US",
+      isPartOf: { "@id": BASE_URL + "/#website" },
+      publisher: { "@id": BASE_URL + "/#hamilton-practice" },
+      about: { "@id": BASE_URL + "/#akshay-parmar" },
+    });
+    document.head.appendChild(pageSchema);
 
     // Robots. Keep "follow" even when noindex so link equity still flows.
     upsertMeta(
