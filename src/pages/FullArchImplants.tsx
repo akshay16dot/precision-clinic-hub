@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import smileBefore from "@/assets/all-on-four-smile-before.webp";
@@ -7,7 +8,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageHero from "@/components/PageHero";
-import PageCTA from "@/components/PageCTA";
 import PageFooter from "@/components/PageFooter";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import TreatmentJourney from "@/components/TreatmentJourney";
@@ -95,7 +95,7 @@ const FullArchImplants = () => {
           { src: smileBefore, alt: "Smile with the original dentures", label: "Before" },
           { src: smileAfter, alt: "Smile with the final All-on-4 teeth", label: "After" },
         ]}
-        caption="An existing denture was replaced with fixed implant-supported teeth."
+        caption="This patient switched from removable dentures to a fixed bridge. The new teeth stay in place for daily brushing."
         to="/clinical-cases#all-on-4-from-dentures"
       />
 
@@ -450,32 +450,7 @@ const FullArchImplants = () => {
 
       <TreatmentJourney data={fullArchJourney} />
 
-      {/* Editorial – Consultation CTA */}
-      <section className="py-28 md:py-40 px-6 md:px-8" style={{ background: 'linear-gradient(180deg, hsl(40 18% 97%) 0%, hsl(40 12% 95%) 100%)' }}>
-        <div className="luxury-container">
-          <motion.div {...fadeUp} transition={{ duration: 1 }} className="max-w-2xl mx-auto text-center">
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-6">
-              Next Step
-            </p>
-            <h2 className="font-display text-3xl md:text-5xl font-light text-navy leading-tight mb-10">
-              Begin With a Comprehensive <span className="italic">Evaluation</span>
-            </h2>
-            <div className="space-y-6 mb-12">
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Full-arch implant rehabilitation begins with a detailed clinical assessment designed to evaluate biological, functional, and structural factors unique to each patient.
-              </p>
-              <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                This diagnostic phase allows treatment options to be discussed with clarity, precision, and clinical discretion.
-              </p>
-            </div>
-            <div className="w-12 h-px bg-gold mx-auto mb-8" />
-            <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-12">
-              Every recommendation is diagnosis-driven.
-            </p>
-            <ConsultationLink />
-          </motion.div>
-        </div>
-      </section>
+      <PatientVoice id="visit" />
       <HamiltonVisit treatment="All-on-X consultations">
         At our Kuser Road office, Dr. Parmar can assess whether fixed full-arch teeth are right for you and explain how bone, bite, and your goals help determine the number of implants.
       </HamiltonVisit>

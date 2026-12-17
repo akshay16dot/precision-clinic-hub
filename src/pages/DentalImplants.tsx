@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import dentureBefore from "@/assets/case5-before.png";
@@ -7,7 +8,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageHero from "@/components/PageHero";
-import PageCTA from "@/components/PageCTA";
 import PageFooter from "@/components/PageFooter";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import TreatmentJourney from "@/components/TreatmentJourney";
@@ -89,7 +89,7 @@ const DentalImplants = () => {
           { src: dentureBefore, alt: "Before implant-assisted overdenture rehabilitation", label: "Before" },
           { src: dentureAfter, alt: "After implant-assisted overdenture rehabilitation", label: "After" },
         ]}
-        caption="Dental implants helped secure a removable denture."
+        caption="This denture still comes out for cleaning. Implants help hold it in place while the patient eats and speaks."
         to="/clinical-case/implant-overdenture"
       />
 
@@ -192,9 +192,7 @@ const DentalImplants = () => {
 
       <TreatmentJourney data={dentalImplantsJourney} />
 
-      <PageCTA
-        description="Begin with a comprehensive evaluation to determine the most appropriate implant rehabilitation pathway for your clinical needs."
-      />
+      <PatientVoice id="implant" />
       <HamiltonVisit treatment="Dental implant consultations">
         Meet with Dr. Akshay Parmar at 1544 Kuser Road. He’ll assess whether a single implant, an implant-supported bridge, or another option can replace your missing teeth.
       </HamiltonVisit>

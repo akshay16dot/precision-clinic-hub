@@ -4,7 +4,7 @@ import SiteNavigation from "@/components/SiteNavigation";
 import PageCTA from "@/components/PageCTA";
 import PageFooter from "@/components/PageFooter";
 import PracticeAffiliations from "@/components/PracticeAffiliations";
-import TestimonialsSection from "@/components/TestimonialsSection";
+import GoogleReviewSection from "@/components/GoogleReviewSection";
 import drParmar from "@/assets/dr-parmar-color-headshot.jpg";
 import { usePageSEO } from "@/hooks/usePageSEO";
 
@@ -281,7 +281,7 @@ const About = () => {
       <PracticeAffiliations />
 
       {/* ═══════ TESTIMONIALS ═══════ */}
-      <TestimonialsSection />
+      <GoogleReviewSection limit={2} />
 
       <PageCTA
         title="Schedule a Consultation"

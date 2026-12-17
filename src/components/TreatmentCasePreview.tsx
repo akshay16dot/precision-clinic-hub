@@ -22,6 +22,7 @@ const TreatmentCasePreview = ({ title, photos, caption, to }: {
     <Link to={to} className="inline-flex min-h-11 items-center font-body text-sm font-medium text-navy underline underline-offset-4">
       View the full case
     </Link>
+    <Link to="/testimonials/" className="ml-5 inline-flex min-h-11 items-center font-body text-sm text-navy underline underline-offset-4">Patient reviews</Link>
   </section>
 );
 

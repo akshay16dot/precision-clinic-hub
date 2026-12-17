@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import {
@@ -35,7 +36,7 @@ const FullMouthReconstruction = () => {
           { src: fullmouthBefore, alt: "Full-mouth reconstruction before treatment", label: "Before" },
           { src: fullmouthAfter, alt: "Full-mouth reconstruction after treatment", label: "After" },
         ]}
-        caption="The existing teeth and bite were rebuilt as part of a full-mouth treatment plan."
+        caption="Severe wear left the back teeth without enough support. Implants and crowns helped rebuild the bite."
         to="/clinical-cases#full-mouth-reconstruction-bite-collapse"
       />
 
@@ -203,6 +204,7 @@ const FullMouthReconstruction = () => {
         />
       </Section>
 
+      <PatientVoice id="comfort" />
       <PageCTA
         heading="Start with a written plan, not a quote"
         body="A consultation includes full records, an assessment of what is actually driving the breakdown, and a staged written plan with the sequence and pricing set out. If a less extensive treatment would serve you better, we will tell you that."

@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import veneersBefore from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-before.webp";
@@ -7,7 +8,6 @@ import { motion } from "framer-motion";
 import { useState, useRef } from "react";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
-import PageCTA from "@/components/PageCTA";
 import PageFooter from "@/components/PageFooter";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import TreatmentJourney from "@/components/TreatmentJourney";
@@ -142,7 +142,7 @@ const VeneersAesthetic = () => {
                   { src: veneersBefore, alt: "Front teeth before veneers and crowns", label: "Before" },
                   { src: veneersAfter, alt: "Front teeth after veneers and crowns", label: "After" },
                 ]}
-                caption="Veneers and crowns were used together to address tooth discoloration and alignment."
+                caption="Some front teeth were discolored or out of line. Dr. Parmar used veneers on some teeth and crowns on others to bring the smile together."
                 to="/clinical-cases#veneers-crowns-intrinsic-staining"
               />
             </motion.div>
@@ -279,10 +279,7 @@ const VeneersAesthetic = () => {
       {/* ═══════ CTA ═══════ */}
       <TreatmentJourney data={veneersJourney} />
 
-      <PageCTA
-        title="A Smile Designed for Long-Term Stability"
-        description="Every smile is unique. Treatment begins with comprehensive evaluation, digital planning, and biologically respectful design."
-      />
+      <PatientVoice id="precision" />
       <HamiltonVisit treatment="Porcelain veneer consultations">
         At our Kuser Road office, Dr. Parmar reviews your bite, tooth structure, and smile goals to help you choose among veneers, bonding, or other options.
       </HamiltonVisit>

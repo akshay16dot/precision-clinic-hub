@@ -61,7 +61,7 @@ const navItems = [
     label: "Patients",
     links: [
       { to: "/clinical-assessment", label: "Clinical Self-Assessment" },
-      { to: "/testimonials", label: "Patient Testimonials" },
+      { to: "/testimonials", label: "Patient Reviews" },
       { to: "/leave-review", label: "Leave a Review" },
       { to: "/patient-questions", label: "Questions Answered" },
       { to: "/virtual-consultation", label: "Virtual Consultation" },
@@ -89,12 +89,13 @@ const mobileTreatmentGroups = [
 ];
 
 const mobileQuickLinks = [
+  { to: "/testimonials", label: "Patient Reviews" },
   { to: "/clinical-cases/#featured-cases", label: "Before & After" },
   { to: "/patient-questions", label: "Patient Questions" },
   { to: "/contact", label: "Hamilton office" },
 ];
 
-const mobileResources = patients.links?.filter(({ to }) => to !== "/patient-questions" && to !== "/contact") ?? [];
+const mobileResources = patients.links?.filter(({ to }) => to !== "/testimonials" && to !== "/patient-questions" && to !== "/contact") ?? [];
 
 const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
   const [menuOpen, setMenuOpen] = useState(false);

@@ -242,8 +242,8 @@ const PAGE_SEO: Record<string, SeoEntry> = {
       "A documented anterior aesthetic correction case addressing grey shadowing, thin soft tissue and compromised restorative contours.",
   },
   "/testimonials": {
-    title: "Dr. Akshay Parmar Reviews | Google & Zocdoc Patient Experiences",
-    description: "Read selected Google and Zocdoc reviews of Dr. Akshay Parmar’s implant and restorative care. Now seeing patients in Hamilton, New Jersey.",
+    title: "Dr. Akshay Parmar Patient Reviews | Meraki, Hamilton NJ",
+    description: "Read selected Google reviews of Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ. Visit the original listings or explore before and after treatment photos.",
   },
   "/professional-testimonials": {
     title: "What Referring Dentists Say | Dr. Akshay Parmar, NJ",

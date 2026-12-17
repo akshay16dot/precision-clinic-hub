@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import biteBefore from "@/assets/case2-before-left.png";
 import biteAfter from "@/assets/case2-after-left.png";
@@ -38,7 +39,7 @@ const ToothWearRehabilitation = () => {
           { src: biteBefore, alt: "Side view of severe tooth wear before bite reconstruction", label: "Before" },
           { src: biteAfter, alt: "Side view after the bite was rebuilt", label: "After" },
         ]}
-        caption="Implants and restorations helped rebuild support across a worn bite."
+        caption="Look at the length of the worn teeth and how they meet. This treatment combined implants and restorations to rebuild the bite."
         to="/clinical-case/bite-reconstruction"
       />
 
@@ -193,6 +194,7 @@ const ToothWearRehabilitation = () => {
         />
       </Section>
 
+      <PatientVoice id="attentive" />
       <PageCTA
         heading="Find out how much has actually been lost"
         body="An assessment establishes the cause, measures what has been lost, and sets out whether this is a case for monitoring, conservative additive treatment, or a full rebuild. Many patients need considerably less than they expect."

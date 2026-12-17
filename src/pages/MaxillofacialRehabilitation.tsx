@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import overdenture from "@/assets/fibula-overdenture-detail.webp";
 import ConsultationLink from "@/components/ConsultationLink";
@@ -172,7 +173,7 @@ const MaxillofacialRehabilitation = () => {
         photos={[
           { src: overdenture, alt: "Underside of the removable lower-jaw implant overdenture", label: "Implant overdenture" },
         ]}
-        caption="See the underside of a removable denture supported by implants and a titanium framework, plus a video of the attachments."
+        caption="After lower jaw reconstruction, this patient needed a way to hold removable teeth in place. See how the denture connects to the implants in the video."
         to="/clinical-cases#lower-jaw-resection-overdenture"
       />
 
@@ -390,8 +391,8 @@ const MaxillofacialRehabilitation = () => {
                 </Link>
               ))}
             </div>
-            <a href="/clinical-cases/#lower-jaw-resection-overdenture" className="mt-7 inline-block text-sm text-navy underline underline-offset-4">
-              See the lower jaw reconstruction case
+            <a href="/clinical-cases/#implant-retained-ear" className="mt-7 inline-block text-sm text-navy underline underline-offset-4">
+              See how a custom silicone ear attaches to implants
             </a>
           </motion.div>
         </div>
@@ -413,6 +414,7 @@ const MaxillofacialRehabilitation = () => {
 
       <TreatmentJourney data={maxillofacialJourney} />
 
+      <PatientVoice id="attentive" />
       <PageCTA
         title="Begin the Conversation"
         description="If you or a loved one requires maxillofacial or oncologic rehabilitation, we welcome the opportunity to discuss how we can help. Every recommendation is diagnosis-driven."

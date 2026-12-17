@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
@@ -381,6 +382,7 @@ const ImmediateImplants = () => {
         </div>
       </section>
 
+      <PatientVoice id="comfort" />
       <TreatmentJourney data={immediateImplantsJourney} />
 
       {/* ─── SECTION 8: FINAL CTA ─── */}

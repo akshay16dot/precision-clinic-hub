@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import caseBefore from "@/assets/case4-before.png";
 import caseAfter from "@/assets/case4-after.png";
@@ -36,7 +37,7 @@ const FailedDentalImplant = () => {
           { src: caseBefore, alt: "Rebuilding a failing implant restoration before treatment", label: "Before" },
           { src: caseAfter, alt: "Rebuilding a failing implant restoration after treatment", label: "After" },
         ]}
-        caption="The existing implant-supported teeth were rebuilt to address fit and stability."
+        caption="The replacement teeth did not fit securely. Dr. Parmar rebuilt the teeth supported by the implants to improve their fit and stability."
         to="/clinical-case/failed-implant-rehabilitation"
       />
 
@@ -186,6 +187,7 @@ const FailedDentalImplant = () => {
         />
       </Section>
 
+      <PatientVoice id="visit" />
       <PageCTA
         heading="Bring us the case someone else could not fix"
         body="Revision and complex reconstruction is a substantial part of what this practice does. If you have an implant problem, a failing full-arch case, or a result you were told could not be improved, we will give you an honest assessment of what is achievable."

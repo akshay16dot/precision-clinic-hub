@@ -1,3 +1,4 @@
+import PatientVoice from "@/components/PatientVoice";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import caseBefore from "@/assets/case8-before.png";
 import caseAfter from "@/assets/case8-after.png";
@@ -36,7 +37,7 @@ const FrontToothImplant = () => {
           { src: caseBefore, alt: "Restoring a front tooth and its gumline before treatment", label: "Before" },
           { src: caseAfter, alt: "Restoring a front tooth and its gumline after treatment", label: "After" },
         ]}
-        caption="Treatment addressed the appearance of an implant restoration and surrounding gum tissue."
+        caption="The gumline matters as much as the tooth in a smile. Compare the shape of the front tooth and the gum around it before and after treatment."
         to="/clinical-case/anterior-implant-aesthetics"
       />
 
@@ -185,6 +186,7 @@ const FrontToothImplant = () => {
         />
       </Section>
 
+      <PatientVoice id="implant" />
       <PageCTA
         heading="Bring us the front tooth case"
         body="If you have a failing front tooth, an implant crown that never looked right, or you have been told nothing more can be done about the appearance, we will give you an honest assessment of what is achievable."
