@@ -8,16 +8,19 @@ const MaxfacStrip = () => (
       <div>
         <p className="font-body text-xs uppercase tracking-[0.14em] text-brass">Maxillofacial prosthetics</p>
         <h2 id="facial-care" className="mt-4 text-balance font-display text-3xl font-light leading-tight text-navy lg:text-5xl">
-          Restoring facial features <span className="italic">after surgery or injury</span>
+          Care for the mouth, <span className="italic">jaw and face</span>
         </h2>
         <p className="mt-4 font-body text-base leading-relaxed text-charcoal-light">
-          Dr. Parmar works with your surgical team to create a custom prosthesis for a missing ear, nose or eye area. Each piece is shaped and tinted by hand to match your features.
+          After cancer treatment, surgery or injury, Dr. Parmar can help close an opening in the palate with a custom prosthesis, replace teeth with implants or restore a missing facial feature.
         </p>
         <p className="mt-4 font-body text-sm leading-relaxed text-charcoal-light">
           Fellowship-trained in maxillofacial prosthetics at Memorial Sloan Kettering.
         </p>
         <Link to="/maxillofacial-rehabilitation" className="mt-3 inline-block py-3 font-body text-sm text-navy underline underline-offset-4">
-          Explore facial and jaw prosthetics
+          Explore oral and facial prosthetics
+        </Link>
+        <Link to="/clinical-cases/#lower-jaw-resection-overdenture" className="block w-fit py-3 font-body text-sm text-navy underline underline-offset-4">
+          See an implant case after jaw reconstruction
         </Link>
       </div>
       <figure>

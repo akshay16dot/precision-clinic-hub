@@ -77,7 +77,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   "/maxillofacial-rehabilitation": {
     title: "Maxillofacial Prosthodontics, Oral Cancer Care | NJ",
     description:
-      "Obturators, implant-retained prostheses and rehabilitation after head and neck cancer surgery, by a fellowship-trained maxillofacial prosthodontist.",
+      "Dr. Akshay Parmar offers intraoral prostheses, obturators, implant reconstruction and facial prostheses after cancer treatment or injury in Hamilton, NJ.",
   },
   "/smile-design": {
     title: "Digital Smile Design | Hamilton Township, NJ Prosthodontist",

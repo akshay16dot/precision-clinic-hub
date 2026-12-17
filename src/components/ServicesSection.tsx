@@ -46,11 +46,13 @@ const coreServices = [
     img: imgFullMouth,
   },
   {
-    title: "Complex & Maxillofacial Cases",
-    description: "Jaw and facial prosthetics for patients affected by surgery, injury, or congenital differences.",
+    title: "Maxillofacial Prosthetics",
+    description: "Oral prostheses, implant reconstruction and facial prostheses.",
     link: "/maxillofacial-rehabilitation",
     icon: "06",
     img: imgMaxfac,
+    contain: true,
+    alt: "Three views of an obturator, a prosthesis that fits inside the mouth",
   },
 ];
 
@@ -98,9 +100,9 @@ const ServicesSection = () => {
                 <div className={`relative w-20 min-[375px]:w-28 shrink-0 self-stretch overflow-hidden sm:w-36 md:w-auto md:self-auto md:aspect-[16/9] ${service.contain ? "bg-black" : ""}`}>
                   <img
                     src={service.img}
-                    alt={service.title}
+                    alt={service.alt ?? service.title}
                     loading="lazy"
-                    className={`absolute inset-0 md:static w-full h-full transition-transform duration-700 group-hover:scale-[1.05] ${service.contain ? "object-contain" : "object-cover"}`}
+                    className={`absolute inset-0 md:static w-full h-full transition-transform duration-700 ${service.contain ? "object-contain" : "object-cover group-hover:scale-[1.05]"}`}
                   />
                 </div>
                 <div className="min-w-0 break-words p-3 min-[375px]:p-4 sm:p-5 md:p-8 flex flex-col flex-1">

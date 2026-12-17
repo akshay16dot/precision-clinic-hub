@@ -22,20 +22,20 @@ const fadeUp = {
 
 const specialties = [
   {
-    title: "Post-Oncologic Rehabilitation",
-    description: "Prosthetic restoration following surgical resection for oral, head, and neck cancers. Treatment focuses on re-establishing oral function, speech, swallowing, and facial form through individualized obturator prostheses and implant-supported rehabilitations.",
+    title: "Intraoral prostheses",
+    description: "An obturator fits inside the mouth to close an opening in the roof of the mouth. It can help with speech and swallowing after surgery.",
   },
   {
-    title: "Congenital Defect Management",
-    description: "Prosthetic solutions for patients born with craniofacial anomalies, including cleft palate and other developmental conditions requiring coordinated, multidisciplinary rehabilitative care.",
+    title: "Implant reconstruction",
+    description: "After jaw surgery, implants can support replacement teeth. Dr. Parmar and your surgeon assess whether your reconstructed jaw can support fixed or removable teeth.",
   },
   {
-    title: "Surgical & Trauma Rehabilitation",
-    description: "Prosthetic reconstruction following facial trauma, accident-related injuries, or complex surgical interventions. Restorations are designed to restore both function and natural appearance.",
+    title: "Facial prostheses",
+    description: "A custom ear, nose or orbital prosthesis replaces a missing facial feature after cancer treatment or injury. Each is shaped and tinted to match your features.",
   },
   {
-    title: "Extraoral Prosthetics",
-    description: "Fabrication of custom facial prostheses, including orbital, auricular, and nasal prostheses, for patients who have experienced tissue loss due to disease, surgery, or trauma.",
+    title: "Cleft palate and related care",
+    description: "For people born with a cleft palate or other facial differences, Dr. Parmar coordinates prosthetic care with the rest of the treatment team.",
   },
 ];
 
@@ -136,7 +136,7 @@ const MaxillofacialRehabilitation = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
               className="font-body text-xs md:text-xs tracking-[0.12em] uppercase mb-8"
-              style={{ color: "hsl(40 15% 90% / 0.35)" }}
+              style={{ color: "hsl(40 15% 90% / 0.85)" }}
             >
               Board-Certified Prosthodontist · Fellow, AAMP
             </motion.p>
@@ -158,9 +158,9 @@ const MaxillofacialRehabilitation = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.6 }}
               className="font-display text-lg md:text-xl font-light leading-relaxed mb-12 max-w-2xl"
-              style={{ color: "hsl(40 15% 90% / 0.6)" }}
+              style={{ color: "hsl(40 15% 90% / 0.9)" }}
             >
-              Custom oral and facial prostheses after cancer treatment, injury, or jaw surgery.
+              Intraoral prostheses, implant reconstruction and facial prostheses after cancer treatment, surgery or injury.
             </motion.p>
 
             <ConsultationLink onDark />
@@ -194,7 +194,7 @@ const MaxillofacialRehabilitation = () => {
 
             <div className="space-y-6">
               <p className="font-body text-sm md:text-base text-charcoal-light font-light leading-relaxed">
-                Surgery and cancer treatment can affect speaking, chewing, swallowing, and facial support. Dr. Parmar works with your care team to plan a prosthesis around your needs.
+                A change in your palate or jaw can make it hard to eat, speak or swallow. Dr. Parmar works with your surgical team to plan care around the activities you want to regain.
               </p>
             </div>
           </motion.div>
@@ -373,10 +373,11 @@ const MaxillofacialRehabilitation = () => {
         <div className="luxury-container">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="max-w-2xl mx-auto text-center">
             <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light/90 mb-7">
-              Prosthesis Types
+              Prostheses and treatment options
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3.5">
               {[
+                { to: "/clinical-cases/#lower-jaw-resection-overdenture", label: "Implants after jaw surgery" },
                 { to: "/nasal-prosthesis", label: "Nasal Prosthesis" },
                 { to: "/auricular-prosthesis", label: "Auricular Prosthesis" },
                 { to: "/orbital-prosthesis", label: "Orbital Prosthesis" },

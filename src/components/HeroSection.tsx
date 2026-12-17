@@ -9,10 +9,10 @@ const HeroSection = () => (
           Hamilton, New Jersey
         </p>
         <h1 className="mt-4 text-balance font-display text-[clamp(1.95rem,9.6vw,2.4rem)] md:text-[clamp(2.4rem,5vw,4.75rem)] font-light leading-[1.08] tracking-tight">
-          Dental implants <span className="italic text-gold">and facial prosthetics</span>
+          Dental implants <span className="italic text-gold">and maxillofacial prosthetics</span>
         </h1>
         <p className="mx-auto mt-3 min-[370px]:mt-5 max-w-md text-pretty font-body text-base leading-relaxed text-primary-foreground/85 lg:mx-0">
-          Dr. Akshay Parmar replaces missing teeth and restores facial features after surgery or injury.
+          Dr. Akshay Parmar replaces missing teeth and helps restore chewing, speech and facial appearance after cancer treatment, surgery or injury.
         </p>
         <p className="mt-3 font-body text-sm leading-relaxed text-gold">Board-certified prosthodontist</p>
         <a href="/immediate-implant-rehabilitation/" className="mt-3 block text-balance py-2 font-body text-sm text-primary-foreground underline decoration-gold/60 underline-offset-4">
