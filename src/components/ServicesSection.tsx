@@ -15,7 +15,6 @@ const coreServices = [
     link: "/dental-implants-new-jersey",
     icon: "01",
     img: imgImplants,
-    contain: true,
   },
   {
     title: "Same-Day Implants",
@@ -30,6 +29,7 @@ const coreServices = [
     link: "/full-arch-implants-new-jersey",
     icon: "03",
     img: imgFullArch,
+    alt: "Full-arch implant prosthesis",
   },
   {
     title: "Porcelain Veneers",
@@ -37,6 +37,7 @@ const coreServices = [
     link: "/veneers-aesthetic-reconstruction",
     icon: "04",
     img: imgVeneers,
+    alt: "Smile after porcelain veneer treatment",
   },
   {
     title: "Full-Mouth Reconstruction",
@@ -51,7 +52,6 @@ const coreServices = [
     link: "/maxillofacial-rehabilitation",
     icon: "06",
     img: imgMaxfac,
-    contain: true,
     alt: "Three views of an obturator, a prosthesis that fits inside the mouth",
   },
 ];
@@ -95,14 +95,14 @@ const ServicesSection = () => {
             >
               <Link
                 to={service.link}
-                className="flex flex-row md:flex-col h-full border border-divider bg-background hover:bg-card group transition-all duration-500 hover:border-navy/20 overflow-hidden"
+                className="flex flex-row md:flex-col h-full border border-divider bg-background hover:bg-card transition-all duration-500 hover:border-navy/20 overflow-hidden"
               >
-                <div className={`relative w-20 min-[375px]:w-28 shrink-0 self-stretch overflow-hidden sm:w-36 md:w-auto md:self-auto md:aspect-[16/9] ${service.contain ? "bg-black" : ""}`}>
+                <div className="w-[36%] shrink-0 self-center pl-3 sm:w-40 md:relative md:aspect-[16/9] md:w-full md:bg-black md:pl-0">
                   <img
                     src={service.img}
                     alt={service.alt ?? service.title}
                     loading="lazy"
-                    className={`absolute inset-0 md:static w-full h-full transition-transform duration-700 ${service.contain ? "object-contain" : "object-cover group-hover:scale-[1.05]"}`}
+                    className="block h-auto w-full rounded-sm bg-black object-contain md:absolute md:inset-0 md:h-full md:rounded-none"
                   />
                 </div>
                 <div className="min-w-0 break-words p-3 min-[375px]:p-4 sm:p-5 md:p-8 flex flex-col flex-1">
