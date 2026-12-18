@@ -8,6 +8,5 @@ export const associateNote = { text: "Dr. Parmar also sees patients as an associ
 
 /** Consultation fee and financing, shown wherever a patient decides whether to call. */
 export const consultInfo = {
-  fee: "$250",
-  short: "Consultation $250, credited toward your treatment if you go ahead. Financing with CareCredit and Cherry.",
+  short: "Specialist consultations are paid visits. Call to confirm the fee and what it includes. Financing with CareCredit and Cherry.",
 };

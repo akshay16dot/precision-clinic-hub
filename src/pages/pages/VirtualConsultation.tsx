@@ -282,12 +282,12 @@ const VirtualConsultation = () => {
                 <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
                   Virtual Consultation Fee
                 </p>
-                <p className="font-display text-2xl md:text-3xl font-light text-navy mb-6">$195</p>
+                <p className="font-display text-2xl md:text-3xl font-light text-navy mb-6">Paid specialist visit</p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
-                  This structured consultation is designed for treatment planning discussions, cosmetic evaluations, implant considerations, and second opinions.
+                  The fee covers Dr. Parmar’s time, clinical review and evaluation.
                 </p>
                 <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
-                  The consultation fee is applied toward treatment when pursued.
+                  Call <a href="tel:+16095851616" className="underline">(609) 585-1616</a> to confirm the fee before booking. If an in-person visit is needed, ask about any additional charges.
                 </p>
               </div>
               <div className="flex-1 border border-border/40 p-8">
@@ -298,25 +298,6 @@ const VirtualConsultation = () => {
                   Virtual consultations are offered in limited weekly capacity to ensure adequate clinical review and case preparation.
                 </p>
               </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Consultation Fee Policy */}
-      <section className="py-12 md:py-16 px-6 md:px-8 bg-background">
-        <div className="luxury-container max-w-3xl mx-auto">
-          <motion.div {...fadeUp} transition={{ duration: 0.8 }}>
-            <div className="border border-border/40 p-8 md:p-10">
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-charcoal-light mb-5">
-                Consultation Fee Policy
-              </p>
-              <p className="font-body text-sm text-charcoal-light font-light leading-relaxed mb-4">
-                The Virtual Consultation Fee covers professional time, clinical review, and evaluation.
-              </p>
-              <p className="font-body text-sm text-charcoal-light font-light leading-relaxed">
-                In cases where a virtual consultation is not clinically appropriate, the fee may be applied toward an in-person clinical evaluation.
-              </p>
             </div>
           </motion.div>
         </div>

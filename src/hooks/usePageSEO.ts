@@ -42,7 +42,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   },
   "/contact": {
     title: "Request a Consultation | Meraki, Hamilton, NJ",
-    description: "Request a visit with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Call the office or send a consultation request.",
+    description: "Request a paid specialist consultation with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Call to confirm the fee and what it includes.",
   },
 
   // Service pages
@@ -169,7 +169,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   "/virtual-consultation": {
     title: "Virtual Consultation with a Prosthodontist | New Jersey",
     description:
-      "Send photos and get a specialist opinion on implants, full-arch treatment, a failing restoration or a second opinion, without travelling first.",
+      "Request a paid virtual consultation with Dr. Akshay Parmar for implant planning, full-arch treatment or a second opinion. Call to confirm the fee.",
   },
   "/patients-traveling-to-hamilton": {
     title: "Traveling to Hamilton for Prosthodontic Care | Dr. Parmar",
