@@ -23,7 +23,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
      <p>His clinical work includes dental implants, full-arch rehabilitation, veneers, full-mouth reconstruction and maxillofacial prosthetics. An evaluation establishes the appropriate treatment, setting and sequence for your individual needs.</p>
      <h2 className="font-display text-3xl text-navy">Planning your visit</h2>
      <p>Dr. Parmar sees patients here on {location.days}, by appointment only.</p>
-     <p>When calling, ask specifically for an appointment with Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. The consultation is $250, credited toward your treatment if you go ahead, and financing is available through CareCredit and Cherry.</p>
+     <p>When calling, ask specifically for an appointment with Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. This is a paid specialist visit. Please confirm the fee and what it includes before booking. Financing is available through CareCredit and Cherry.</p>
      <div className="flex flex-wrap gap-5 text-navy underline underline-offset-4"><Link to="/about">About Dr. Parmar</Link><Link to="/clinical-cases">Explore clinical work</Link><Link to="/patient-questions">Patient questions</Link></div>
     </div>
     <aside className="border border-divider bg-card p-7 sm:p-9 self-start order-first md:order-last">
