@@ -1,0 +1,68 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/social/fonts.css">
+<style>
+  /* Meraki carousel template: 1080 x 1350 slides. Edit the SLIDES array at the bottom only. */
+  html,body{margin:0}
+  .slide{position:relative;width:1080px;height:1350px;overflow:hidden;display:none;flex-direction:column;justify-content:center;box-sizing:border-box;padding:110px 96px 170px;font-family:'Cormorant Garamond',serif}
+  .dark{background:radial-gradient(ellipse 85% 60% at 50% 40%,#1F3B2D 0%,#16291F 55%,#0E1C15 100%);color:#F4EEE2}
+  .light{background:#F4EEE2;color:#16291F}
+  .eyebrow{font-family:Inter,sans-serif;font-weight:600;font-size:24px;letter-spacing:.22em;text-transform:uppercase;color:#C9A57A}
+  .light .eyebrow{color:#9C7A4E}
+  .num{font-weight:300;font-size:220px;line-height:.9;color:#C9A57A}
+  .light .num{color:#9C7A4E}
+  .h{font-weight:400;font-size:104px;line-height:1.0;letter-spacing:-.01em;margin-top:28px}
+  .h i{color:#C9A57A}.light .h i{color:#9C7A4E}
+  .sub{font-style:italic;font-size:50px;line-height:1.2;margin-top:26px;color:#C9A57A}.light .sub{color:#9C7A4E}
+  .body{font-family:Inter,sans-serif;font-size:36px;line-height:1.5;margin-top:44px;max-width:860px;opacity:.9}
+  .list{margin-top:50px;font-size:58px;line-height:1.15}
+  .list div{padding:22px 0;border-top:1.5px solid rgba(156,122,78,.45)}
+  .list div:last-child{border-bottom:1.5px solid rgba(156,122,78,.45)}
+  .foot{position:absolute;left:96px;right:96px;bottom:64px;display:flex;justify-content:space-between;font-family:Inter,sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em;opacity:.6}
+  .center{align-items:center;text-align:center;padding-bottom:110px}
+  .btn{margin-top:60px;background:#C7D36F;color:#16291F;font-family:Inter,sans-serif;font-weight:600;font-size:40px;padding:30px 60px;border-radius:8px}
+  .small{font-family:Inter,sans-serif;font-size:30px;margin-top:34px}
+  .sig{font-family:Inter,sans-serif;font-size:24px;letter-spacing:.06em;margin-top:56px;opacity:.7}
+</style></head>
+<body>
+<div id="deck"></div>
+<script>
+const MARK = (w) => `<svg viewBox="6 34 116 128" width="${w}" height="${Math.round(w*1.103)}"><path d="M20 120V66a21 21 0 0 1 42 0v54M62 66a21 21 0 0 1 42 0v38" stroke="currentColor" stroke-width="11" fill="none"/><g fill="#C9A57A"><path d="M93 104 H115 L113 111 H95 Z"/><path d="M94.0 117.6 L114.0 115.0 L114.0 119.0 L94.0 121.6 Z"/><path d="M95.6 125.0 L112.4 122.4 L112.4 126.4 L95.6 129.0 Z"/><path d="M97.2 132.4 L110.8 129.8 L110.8 133.8 L97.2 136.4 Z"/><path d="M98.8 139.8 L109.2 137.2 L109.2 141.2 L98.8 143.8 Z"/><path d="M100.4 147.2 L107.6 144.6 L107.6 148.6 L100.4 151.2 Z"/><path d="M100.5 152 L107.5 150.5 L104 156 Z"/></g></svg>`;
+
+// ---- Content: one object per slide. tone: "dark" or "light". ----
+const SERIES = "Meraki · Patient guide";
+const SLIDE_DATA = [
+  { tone:"dark", html:`<div style="color:#F4EEE2">${MARK(110)}</div><div class="eyebrow" style="margin-top:70px">${SERIES}</div>
+     <div class="h" style="font-size:132px">Myth or <i>fact?</i></div><div class="sub">5 things people believe about implants.</div>
+     <div class="small" style="opacity:.7">Swipe, and save it for later.</div>` },
+  { tone:"light", html:`<div class="eyebrow">Belief one</div><div class="num" style="margin-top:30px">01</div>
+     <div class="h">“I’m too old <i>for implants.”</i></div><span style="align-self:flex-start;display:inline-block;margin-top:34px;font-family:Inter,sans-serif;font-weight:700;font-size:26px;letter-spacing:.2em;padding:12px 22px;border-radius:6px;border:2px solid #9C7A4E;color:#9C7A4E">MYTH</span>
+     <div class="body">Age alone doesn't rule you out. What matters is your health, your bone and your gums, and we check all three before planning anything.</div>` },
+  { tone:"dark", html:`<div class="eyebrow">Belief two</div><div class="num" style="margin-top:30px">02</div>
+     <div class="h">“Lost bone means <i>no implants.”</i></div><span style="align-self:flex-start;display:inline-block;margin-top:34px;font-family:Inter,sans-serif;font-weight:700;font-size:26px;letter-spacing:.2em;padding:12px 22px;border-radius:6px;border:2px solid #C9A57A;color:#C9A57A">MYTH, USUALLY</span>
+     <div class="body">Bone can often be rebuilt with a graft, or the plan can be adapted, for example with angled implants in All-on-X. A 3D scan shows what you have.</div>` },
+  { tone:"light", html:`<div class="eyebrow">Belief three</div><div class="num" style="margin-top:30px">03</div>
+     <div class="h">“Implants can’t <i>get cavities.”</i></div><span style="align-self:flex-start;display:inline-block;margin-top:34px;font-family:Inter,sans-serif;font-weight:700;font-size:26px;letter-spacing:.2em;padding:12px 22px;border-radius:6px;border:2px solid #9C7A4E;color:#9C7A4E">HALF TRUE</span>
+     <div class="body">The implant itself can't decay. But the gum and bone around it can still get infected, so brushing, cleaning and check-ups still matter.</div>` },
+  { tone:"dark", html:`<div class="eyebrow">Belief four</div><div class="num" style="margin-top:30px">04</div>
+     <div class="h">“Implants last <i>forever.”</i></div><span style="align-self:flex-start;display:inline-block;margin-top:34px;font-family:Inter,sans-serif;font-weight:700;font-size:26px;letter-spacing:.2em;padding:12px 22px;border-radius:6px;border:2px solid #C9A57A;color:#C9A57A">NOT QUITE</span>
+     <div class="body">They're built to last. In a large review, more than 9 in 10 implants were still in place after 10 years. Daily care and check-ups help them go the distance.</div>
+     <div style="font-family:Inter,sans-serif;font-size:22px;margin-top:30px;opacity:.55">Howe et al., Journal of Dentistry, 2019</div>` },
+  { tone:"light", html:`<div class="eyebrow">Belief five</div><div class="num" style="margin-top:30px">05</div>
+     <div class="h">“An implant is <i>just a screw.”</i></div><span style="align-self:flex-start;display:inline-block;margin-top:34px;font-family:Inter,sans-serif;font-weight:700;font-size:26px;letter-spacing:.2em;padding:12px 22px;border-radius:6px;border:2px solid #9C7A4E;color:#9C7A4E">MYTH</span>
+     <div class="body">It's a system. The implant replaces the root, a connector sits on top, and the tooth is designed to fit your bite and your smile.</div>` },
+  { tone:"dark", cls:"center", html:`<div style="color:#F4EEE2">${MARK(170)}</div>
+     <div style="font-size:72px;letter-spacing:.34em;padding-left:.34em;margin-top:30px">MERAKI</div>
+     <div class="sub" style="font-size:46px">Which one surprised you?</div>
+     <div class="btn">Book a consultation</div><div class="small">Link in bio · (609) 585-1616</div>
+     <div class="sig">Dr. Akshay Parmar, Prosthodontist · Hamilton, NJ</div>` },
+];
+// ---------------------------------------------------------------
+
+const deck = document.getElementById("deck");
+deck.innerHTML = SLIDE_DATA.map((s, i) => `<div class="slide ${s.tone} ${s.cls || ""}" id="s${i}">${s.html}
+  ${s.cls === "center" ? "" : `<div class="foot"><span>MERAKI</span><span>${i + 1} / ${SLIDE_DATA.length}</span></div>`}</div>`).join("");
+window.SLIDES = SLIDE_DATA.length;
+window.show = (i) => document.querySelectorAll(".slide").forEach((el, j) => (el.style.display = j === i ? "flex" : "none"));
+show(0);
+</script></body></html>
