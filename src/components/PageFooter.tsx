@@ -32,7 +32,7 @@ const PageFooter = () => {
             <div className="font-body text-xs text-primary-foreground/75 space-y-3 leading-relaxed">
               <p>Dr. Akshay Parmar · 1544 Kuser Road, Suite C3, Hamilton, NJ 08619<br /><a href="tel:+16095851616" className="underline">(609) 585-1616</a> · <Link to="/locations/hamilton" className="underline">Location details</Link></p>
               <p><Link className="underline" to="/new-patients-hamilton-nj/">New patients</Link> · <Link className="underline" to="/dental-exams-hamilton-nj/">Exams &amp; cleanings</Link></p>
-              <p className="italic text-primary-foreground/60">Financing with CareCredit and Cherry.</p>
+              <p className="italic text-primary-foreground/60">Considering CareCredit or Cherry? Call to confirm current availability before applying.</p>
             </div>
             <div className="mx-auto mt-6 max-w-md text-left md:mx-0">
               <p className="mb-3 font-body text-xs uppercase tracking-[0.12em] text-primary-foreground/85">Follow on Instagram</p>
