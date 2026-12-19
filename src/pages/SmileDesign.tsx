@@ -160,7 +160,7 @@ const SmileDesign = () => {
 
       <PageCTA
         heading="See it before you commit to it"
-        body="A design consultation includes full photographic records, a facially driven design, and a trial mock-up worn in your own mouth. You approve the result before any treatment decision is made."
+        body="At a paid specialist consultation, discuss your goals for your smile. Call to confirm the fee and whether photographs, design work or a trial mock-up carry separate charges."
         note="Dr. Akshay Parmar, BDS, DDS, MDSc, FACP, FAAMP. Board-certified prosthodontist, Hamilton Township, New Jersey."
       />
 

@@ -209,7 +209,7 @@ const AllOnFourCost = () => {
 
       <PageCTA
         heading="Get a written plan with real numbers"
-        body="A consultation includes a 3D scan, an assessment of what your case actually requires, and a written treatment plan that is staged and priced. If a less extensive treatment would serve you better, we will tell you that."
+        body="The specialist consultation is a paid visit. Please call before booking to confirm the fee, what it covers and any separate charges for 3D imaging or treatment planning."
         note="Dr. Akshay Parmar, BDS, DDS, MDSc, FACP, FAAMP. Board-certified prosthodontist, Hamilton Township, New Jersey."
       />
 

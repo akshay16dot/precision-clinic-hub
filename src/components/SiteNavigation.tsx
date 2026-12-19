@@ -15,7 +15,7 @@ const groups = [
     ["Tooth-Colored Fillings", "tooth-colored-fillings-hamilton-nj"],
     ["Your First Visit", "new-patients-hamilton-nj"],
   ]],
-  ["Dental Implants", [
+  ["Advanced Implants", [
     ["Implant Surgery & Restoration", "dental-implants-new-jersey"],
     ["Immediate & Same-Day Implants", "immediate-implant-rehabilitation"],
     ["Front Tooth Implants", "front-tooth-implant-new-jersey"],
@@ -38,6 +38,7 @@ const groups = [
     ["Teeth Whitening", "teeth-whitening"],
   ]],
   ["Maxillofacial Prosthetics", [
+    ["Refer a Patient", "refer-a-patient"],
     ["Oral & Facial Prostheses", "maxillofacial-rehabilitation"],
     ["Nasal Prosthesis", "nasal-prosthesis"],
     ["Ear Prosthesis", "auricular-prosthesis"],

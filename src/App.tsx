@@ -25,6 +25,7 @@ const VeneersAesthetic = lazy(() => import("./pages/VeneersAesthetic"));
 const About = lazy(() => import("./pages/About"));
 const RegionalTravel = lazy(() => import("./pages/RegionalTravel"));
 const PracticeLocation = lazy(() => import("./pages/PracticeLocation"));
+const ReferPatient = lazy(() => import("./pages/ReferPatient"));
 const Contact = lazy(() => import("./pages/Contact"));
 const ClinicalCases = lazy(() => import("./pages/ClinicalCases"));
 const ProfessionalEducation = lazy(() => import("./pages/ProfessionalEducation"));
@@ -82,6 +83,7 @@ const App = () => (
           <Route path="/teeth-whitening" element={<TeethWhitening />} />
           <Route path="/about" element={<About />} />
           <Route path="/meet-the-team" element={<RedirectTo to="/about" />} />
+          <Route path="/refer-a-patient" element={<ReferPatient />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/traveling-for-care" element={<RegionalTravel />} />
           <Route path="/locations/hamilton" element={<PracticeLocation slug="hamilton" />} />

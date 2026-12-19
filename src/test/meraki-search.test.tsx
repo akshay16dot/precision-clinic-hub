@@ -33,9 +33,27 @@ for (const path of routes) {
       }
       expect(container.querySelector('form')).toBeNull();
     }
+    expect(container.textContent).not.toMatch(/consultation includes (a 3D scan|full records|full photographic records)/i);
+    if(path==='/refer-a-patient/'){
+      expect(container.querySelector('section a[href="tel:+16095851616"]')).toBeTruthy();
+      expect(container.querySelector('form')).toBeNull();
+      expect(container.textContent).toContain('secure');
+    }
+    if(path==='/maxillofacial-rehabilitation/' || path==='/'){
+      expect(container.querySelector('section a[href="/refer-a-patient/"]')).toBeTruthy();
+    }
+    if(path==='/dental-implants-new-jersey/'){
+      expect(document.title).toContain('Advanced Dental Implants');
+      expect(container.querySelector('h1')?.textContent).toContain('Advanced Implants');
+      for(const slug of ['immediate-implant-rehabilitation','full-arch-implants-new-jersey','failed-dental-implant-revision'])
+        expect(container.querySelector('main a[href="/'+slug+'/"]')).toBeTruthy();
+    }
     if(path==='/'){
+      const care=container.querySelectorAll('nav[aria-label="Explore care"] a');
+      expect(care).toHaveLength(4);
+      for(const link of care) expect(routes).toContain(link.getAttribute('href'));
       const groups=container.querySelectorAll('nav[aria-label="Main navigation"] summary');
-      expect(Array.from(groups, x=>x.textContent)).toEqual(['General Dentistry','Dental Implants','Restorative Dentistry','Aesthetic Dentistry','Maxillofacial Prosthetics','Our Practice','New Patients']);
+      expect(Array.from(groups, x=>x.textContent)).toEqual(['General Dentistry','Advanced Implants','Restorative Dentistry','Aesthetic Dentistry','Maxillofacial Prosthetics','Our Practice','New Patients']);
       for(const link of container.querySelectorAll('nav[aria-label="Main navigation"] details a')) {
         expect(routes).toContain(link.getAttribute('href'));
       }

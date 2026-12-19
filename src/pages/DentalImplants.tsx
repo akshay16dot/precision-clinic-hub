@@ -64,8 +64,8 @@ const fadeUp = {
 
 const DentalImplants = () => {
   usePageSEO({
-    title: "Dental Implants Placed & Restored Under One Roof | Hamilton NJ",
-    description: "Dental implants placed and restored by one specialist-led team in Hamilton Township, NJ, from 3D planning and surgery through the final tooth and long-term maintenance.",
+    title: "Advanced Dental Implants & Full-Arch Care | Hamilton, NJ",
+    description: "Explore immediate dental implants, full-arch treatment and implant revision with Dr. Akshay Parmar in Hamilton, NJ. Surgery and restoration in one office.",
   });
 
   return (
@@ -74,12 +74,18 @@ const DentalImplants = () => {
 
       <PageHero
         subtitle="Board-Certified Prosthodontist · Hamilton Township, NJ"
-        title="Dental Implants"
+        title="Advanced Implants"
         titleItalic="in Hamilton Township"
         paragraphs={[
-          "Dental implants can replace one missing tooth or support a full row of teeth. When appropriate, Dr. Akshay Parmar and the Hamilton team coordinate planning, implant placement, and restoration.",
+          "Dr. Akshay Parmar plans the final tooth or full arch before placing dental implants. Surgery and restoration take place in our Hamilton office.",
+          "In selected cases, an implant can be placed the day a tooth is removed. Whether a temporary tooth can be attached that day is a separate decision.",
         ]}
       >
+        <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 font-body text-sm underline underline-offset-4">
+          <Link to="/immediate-implant-rehabilitation/">Immediate implants</Link>
+          <Link to="/full-arch-implants-new-jersey/">Full-arch treatment</Link>
+          <Link to="/failed-dental-implant-revision/">Implant revision</Link>
+        </div>
         <ConsultationLink className="mt-6" />
       </PageHero>
 

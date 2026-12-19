@@ -208,7 +208,7 @@ const FullMouthReconstruction = () => {
       <PatientVoice id="comfort" />
       <PageCTA
         heading="Start with a written plan, not a quote"
-        body="A consultation includes full records, an assessment of what is actually driving the breakdown, and a staged written plan with the sequence and pricing set out. If a less extensive treatment would serve you better, we will tell you that."
+        body="Discuss what is causing the damage and how treatment could be staged. Call to confirm the specialist consultation fee and any separate charges for records or planning."
         note="Dr. Akshay Parmar, BDS, DDS, MDSc, FACP, FAAMP. Board-certified prosthodontist, Hamilton Township, New Jersey."
       />
 

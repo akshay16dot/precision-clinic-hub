@@ -163,7 +163,10 @@ const MaxillofacialRehabilitation = () => {
               Intraoral prostheses, implant reconstruction and facial prostheses after cancer treatment, surgery or injury.
             </motion.p>
 
-            <ConsultationLink onDark className="max-xl:hidden" />
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+              <ConsultationLink onDark className="max-xl:hidden" />
+              <Link className="inline-flex min-h-12 items-center font-body text-sm text-gold underline underline-offset-4" to="/refer-a-patient/">Refer a Patient</Link>
+            </div>
           </div>
         </div>
       </section>

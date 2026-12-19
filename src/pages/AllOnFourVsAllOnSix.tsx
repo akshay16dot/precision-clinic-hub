@@ -166,7 +166,7 @@ const AllOnFourVsAllOnSix = () => {
 
       <PageCTA
         heading="Find out what your case actually needs"
-        body="A consultation includes a 3D scan and an honest assessment of the configuration your anatomy calls for, including cases where a less extensive treatment would serve you better."
+        body="Ask Dr. Parmar which full-arch options fit your needs. This is a paid specialist visit. Call to confirm the fee and whether 3D imaging is a separate charge."
         note="Dr. Akshay Parmar, BDS, DDS, MDSc, FACP, FAAMP. Board-certified prosthodontist, Hamilton Township, New Jersey."
       />
 
