@@ -18,9 +18,9 @@ import {
 
 const FailedDentalImplant = () => {
   usePageSEO({
-    title: "Failed Dental Implant? Revision and Second Opinions | NJ Prosthodontist",
+    title: "Failed Dental Implant Second Opinion | Hamilton, NJ",
     description:
-      "What to do when a dental implant fails, loosens or was placed in the wrong position. Revision options, what can be saved, and honest second opinions from a board-certified prosthodontist.",
+      "Loose implant crown or a full-arch bridge that no longer fits? Ask Dr. Akshay Parmar in Hamilton, NJ about a paid second opinion and what may be kept.",
   });
 
   return (

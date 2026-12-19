@@ -14,9 +14,9 @@ import {
 
 const AllOnFourVsAllOnSix = () => {
   usePageSEO({
-    title: "All-on-4 vs All-on-6 vs Zygomatic: How to Choose | NJ Prosthodontist",
+    title: "All-on-4 vs All-on-6 and Zygomatic Implants | Hamilton, NJ",
     description:
-      "An honest comparison of full-arch implant configurations. When four implants is enough, when you need six, and when zygomatic implants are the right answer.",
+      "Compare full-arch treatment plans with Dr. Akshay Parmar in Hamilton, NJ. Learn how to review the proposed bridge, surgery and what each estimate includes.",
   });
 
   return (
@@ -25,7 +25,12 @@ const AllOnFourVsAllOnSix = () => {
       title="All-on-4, All-on-6, or zygomatic?"
       titleItalic="How the choice is actually made."
       standfirst="The number of implants is not a package you choose from a menu. It is determined by your bone, your bite and the prosthesis being planned. Here is how that decision is genuinely made, and what happens when it is made wrong."
+      actionLabel="Request a paid full-arch consultation"
     >
+      <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-7 px-6 pb-7 text-center font-body text-sm text-navy">
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/all-on-4-cost-new-jersey/">Compare two full-arch estimates</a>
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/dental-second-opinion-hamilton-nj/">Have an existing bridge checked</a>
+      </div>
       <Section eyebrow="First, a clarification">
         <P>
           All-on-4 is a specific technique developed in the 1990s, in which four implants

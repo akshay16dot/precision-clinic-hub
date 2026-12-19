@@ -25,6 +25,10 @@ const AuricularProsthesis = () => {
       titleItalic="a custom prosthetic ear"
       standfirst="A hand-sculpted silicone ear, mirrored from your own opposite ear where one exists, for patients with microtia, surgical loss or traumatic amputation. Fabricated and fitted by a fellowship-trained maxillofacial prosthodontist in New Jersey."
     >
+      <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-7 px-6 pb-7 text-center font-body text-sm text-navy">
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="tel:+16095851616">Call (609) 585-1616 about fit or follow-up</a>
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/refer-a-patient/">Referral instructions for clinicians</a>
+      </div>
       <Section eyebrow="Who this is for">
         <P>
           An auricular prosthesis replaces all or part of the external ear. Patients
