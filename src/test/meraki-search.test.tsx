@@ -1,0 +1,50 @@
+import { cleanup, render, waitFor } from '@testing-library/react';
+import { vi, expect, it, afterEach } from 'vitest';
+import { readFileSync } from 'node:fs';
+import App from '@/App';
+import { guides } from '@/data/hamiltonCare';
+vi.mock("@/integrations/supabase/client",()=>({supabase:{functions:{invoke:vi.fn()}}}));
+HTMLDialogElement.prototype.close=function(){this.removeAttribute("open")};
+window.scrollTo=vi.fn();
+vi.stubGlobal('IntersectionObserver',class {observe(){} unobserve(){} disconnect(){}});
+vi.stubGlobal('ResizeObserver',class {observe(){} unobserve(){} disconnect(){}});
+vi.stubGlobal('fetch',vi.fn(()=>{throw Error("Offline test")}));
+afterEach(cleanup);
+const routes=Array.from(readFileSync("public/sitemap.xml","utf8").matchAll(/<loc>([^<]+)<\/loc>/g), m=>new URL(m[1]).pathname);
+const prerender=readFileSync('scripts/prerender.mjs','utf8');
+const titles=new Set<string>();
+for (const path of routes) {
+  it('search metadata '+path,async()=>{
+    window.history.replaceState({},'',path);
+    const {container}=render(<App/>);
+    const url="https://drparmardds.com"+path;
+    await waitFor(()=>expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(url),{timeout:2500});
+    expect(document.head.querySelector('meta[name="description"]')?.getAttribute('content')).toBeTruthy();
+    expect(document.head.querySelector('meta[name="robots"]')?.getAttribute('content')).not.toContain('noindex');
+    expect(document.head.querySelector('meta[property="og:url"]')?.getAttribute('content')).toBe(url);
+    expect(prerender).toContain('"'+(path.slice(0,-1)||'/')+'"');
+    expect(container.querySelectorAll('h1').length).toBe(1);
+    expect(titles.has(document.title)).toBe(false);
+    titles.add(document.title);
+    if(guides.some(g=>path==='/'+g.slug+'/')){
+      for(const link of container.querySelectorAll('a[href^="/"]')){
+        const dest=new URL(link.getAttribute('href')!,url).pathname.replace(/\/?$/, '/');
+        expect(routes).toContain(dest);
+      }
+      expect(container.querySelector('form')).toBeNull();
+    }
+    if(path==='/'){
+      const groups=container.querySelectorAll('nav[aria-label="Main navigation"] summary');
+      expect(Array.from(groups, x=>x.textContent)).toEqual(['General Dentistry','Dental Implants','Restorative Dentistry','Aesthetic Dentistry','Maxillofacial Prosthetics','Our Practice','New Patients']);
+      for(const link of container.querySelectorAll('nav[aria-label="Main navigation"] details a')) {
+        expect(routes).toContain(link.getAttribute('href'));
+      }
+      expect(container.querySelector('main > section')?.textContent).toContain('Board-certified prosthodontist');
+      expect(container.querySelector('main > section')?.textContent).toContain('Specialist consultations are paid appointments.');
+      expect(container.querySelector('h1')?.textContent).toMatch(/Comprehensive Dentistry\. Specialist Expertise\./);
+      expect(container.querySelector('section a[href="/contact/#consultation-request"]')).toBeTruthy();
+      expect(container.querySelector('section a[href="/dental-exams-hamilton-nj/"]')).toBeTruthy();
+    }
+    if(path==='/contact/')expect(container.querySelectorAll('#consultation-request form')).toHaveLength(1);
+  });
+}

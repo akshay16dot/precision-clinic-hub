@@ -14,6 +14,13 @@ const shell = readFileSync(join(DIST, "index.html"));
 
 const ROUTES = [
   "/",
+  "/dental-exams-hamilton-nj",
+  "/new-patients-hamilton-nj",
+  "/dental-crowns-bridges-hamilton-nj",
+  "/tooth-colored-fillings-hamilton-nj",
+  "/implant-restoration-hamilton-nj",
+  "/dental-second-opinion-hamilton-nj",
+  "/preventive-dental-care-hamilton-nj",
   "/about",
   "/meet-the-team",
   "/contact",

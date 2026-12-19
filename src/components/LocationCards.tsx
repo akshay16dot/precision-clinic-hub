@@ -14,7 +14,7 @@ export default function LocationCards({ showCallFirst = false }: { showCallFirst
       <p className="mt-2 font-body text-sm text-charcoal">{location.practice}</p>
       {showCallFirst && <CallOffice location={location} className="mt-3" />}
       <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{location.address}<br />{location.locality}</p>
-      <p className="mb-4 mt-3 font-body text-sm text-navy">{location.days}<br /><span className="text-charcoal-light">By appointment only</span></p>
+      <p className="mb-4 mt-3 font-body text-sm text-navy"><span className="text-charcoal-light">By appointment only</span></p>
       {!showCallFirst && <CallOffice location={location} className="mt-auto" />}
       <Link to={`/locations/${location.slug}`} className="mt-4 text-center font-body text-sm text-navy underline underline-offset-4">Directions &amp; visit details</Link>
     </article>)}

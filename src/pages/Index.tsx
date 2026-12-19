@@ -12,8 +12,8 @@ import { usePageSEO } from "@/hooks/usePageSEO";
 
 const Index = () => {
   usePageSEO({
-    title: "Dental Implants & All-on-4 in Hamilton, NJ | Dr. Akshay Parmar, Prosthodontist",
-    description: "Board-certified prosthodontist providing dental implants, All-on-4 and All-on-X full-arch rehabilitation, porcelain veneers, full-mouth reconstruction and maxillofacial prosthetics in Hamilton Township, New Jersey.",
+    title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
+    description: "Routine dental exams, implants, full-mouth reconstruction and maxillofacial care in Hamilton, NJ with board-certified prosthodontist Dr. Akshay Parmar and team.",
   });
 
   return (

@@ -23,9 +23,10 @@ const ProsthodontistVsOralSurgeon = () => {
     <ClinicalPage
       eyebrow="Choosing a Specialist"
       title="Prosthodontist, oral surgeon, or periodontist?"
-      titleItalic="Who should do your implants."
-      standfirst="Three different specialists place dental implants, and the comparison is almost always written by one of them. Here is an honest account of what each is actually trained to do, and how to work out which one your case calls for."
+      actionLabel="Request a paid specialist visit"
+      standfirst="Two questions can help you choose. Who will place the implant, and who will design the tooth you chew with? In Hamilton, Dr. Parmar plans the restoration and can perform implant surgery in the same office when appropriate."
     >
+      <p className="px-5 pb-7 text-center text-navy"><a className="underline" href="/dental-implants-new-jersey/">Explore implant options</a> · <a className="underline" href="/dental-second-opinion-hamilton-nj/">Review an existing plan</a></p>
       <Section eyebrow="Why this is confusing">
         <P>
           If you have searched this question before, you have probably found articles

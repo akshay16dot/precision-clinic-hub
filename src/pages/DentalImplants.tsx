@@ -83,6 +83,7 @@ const DentalImplants = () => {
         <ConsultationLink className="mt-6" />
       </PageHero>
 
+      <div className="bg-navy px-5 py-6 text-center text-white">Already have an implant? <Link className="text-gold underline" to="/implant-restoration-hamilton-nj/">Explore crown and bridge repair</Link></div>
       <TreatmentCasePreview
         title="Implants to stabilize a loose denture"
         photos={[

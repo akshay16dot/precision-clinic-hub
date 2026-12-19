@@ -37,12 +37,13 @@ const ImmediateImplants = () => {
             Can I leave with a temporary tooth <span className="italic text-gold">the same day?</span>
           </h1>
           <p className="mx-auto mt-5 max-w-xl font-body text-base leading-relaxed text-primary-foreground/90">
-            For a front tooth, we plan ahead so you can go home with a tooth in place. If the implant is stable enough, Dr. Parmar can attach a temporary crown that day. Otherwise, a temporary bridge or retainer can fill the gap while you heal.
+            Placing an implant when a tooth comes out and attaching a temporary tooth that day are separate decisions. Dr. Parmar will discuss what is possible and what you could wear while the area heals.
           </p>
           <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
             <ConsultationLink />
             <a href="#same-day-outcomes" className="py-3 font-body text-sm underline underline-offset-4">See same-day implant cases</a>
           </div>
+          <Link to="/front-tooth-implant-new-jersey/" className="mt-4 inline-block text-sm text-gold underline">Planning for a front tooth</Link>
         </div>
       </section>
 

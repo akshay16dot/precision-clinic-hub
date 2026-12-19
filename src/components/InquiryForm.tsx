@@ -99,7 +99,7 @@ const InquiryForm = ({
         </p>
       )}
 
-      {fields.includes("message") ? <p className="font-body text-xs text-charcoal-light leading-relaxed mb-6">This message goes to Dr. Parmar’s inquiry inbox; it does not book an appointment. For scheduling and fees, <a href="/contact" className="text-navy underline">contact your preferred practice</a>. Please do not include medical records or sensitive clinical details here.</p> : <p className="mb-6 font-body text-sm text-charcoal-light">The office will contact you to arrange a time. For a faster response, <a className="text-navy underline" href="tel:+16095851616">call (609) 585-1616</a>.</p>}
+      {fields.includes("message") ? <p className="font-body text-xs text-charcoal-light leading-relaxed mb-6">This message goes to Dr. Parmar’s inquiry inbox; it does not book an appointment. For scheduling and fees, <a href="/contact" className="text-navy underline">contact your preferred practice</a>. Please do not include medical records or sensitive clinical details here.</p> : <p className="mb-6 font-body text-sm text-charcoal-light">The office will contact you to arrange a time. For a faster response, <a className="whitespace-nowrap text-navy underline" href="tel:+16095851616">call (609) 585-1616</a>.</p>}
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* Honeypot */}
         <div className="absolute opacity-0 pointer-events-none" aria-hidden="true" tabIndex={-1}>
