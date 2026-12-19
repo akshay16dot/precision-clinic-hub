@@ -1,7 +1,7 @@
+import { MaxfacIntro } from "@/components/SpecialistIntros";
 import PatientVoice from "@/components/PatientVoice";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import overdenture from "@/assets/fibula-overdenture-detail.webp";
-import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
@@ -10,8 +10,6 @@ import PageFooter from "@/components/PageFooter";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import TreatmentJourney from "@/components/TreatmentJourney";
 import { maxillofacialJourney } from "@/data/treatmentGuides";
-import drParmarMSK from "@/assets/dr-parmar-msk.png";
-import obturatorProsthesis from "@/assets/obturator-prosthesis.png";
 import obturatorProsthesis2 from "@/assets/obturator-prosthesis-2.png";
 
 const fadeUp = {
@@ -64,112 +62,7 @@ const MaxillofacialRehabilitation = () => {
     <main className="bg-background">
       <SiteNavigation dark />
 
-      {/* ═══════ CINEMATIC HERO ═══════ */}
-      <section
-        className="relative hero-min-h maxfac-opening hero-navy-fallback overflow-hidden"
-        style={{
-          background: "linear-gradient(160deg, hsl(220 20% 7%) 0%, hsl(220 18% 10%) 40%, hsl(220 15% 12%) 70%, hsl(220 20% 8%) 100%)",
-        }}
-      >
-        {/* Mobile background portrait (visible only on small screens) */}
-        <div className="absolute inset-0 lg:hidden">
-          <img
-            src={drParmarMSK}
-            alt=""
-            aria-hidden="true"
-            className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
-            style={{
-              filter: "brightness(0.7) contrast(1.05) saturate(0.15)",
-            }}
-          />
-          <div className="absolute inset-0 hero-dark-overlay" />
-        </div>
-
-        {/* Split imagery (desktop only) */}
-        <div className="absolute inset-0 hidden lg:grid grid-cols-2">
-          {/* Left: Portrait */}
-          <div className="relative">
-            <img
-              src={drParmarMSK}
-              alt=""
-              aria-hidden="true"
-              className="absolute inset-0 w-full h-full object-cover object-top"
-              style={{
-                filter: "brightness(0.4) contrast(1.1) saturate(0.15) sepia(0.08)",
-                maskImage: "linear-gradient(to right, transparent 0%, black 15%, black 70%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 10%, black 85%, transparent 100%)",
-                maskComposite: "intersect",
-                WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 15%, black 70%, transparent 100%)",
-              }}
-            />
-          </div>
-
-          {/* Right: Obturator prosthesis */}
-          <div className="relative flex items-center justify-center">
-            <img
-              src={obturatorProsthesis}
-              alt=""
-              aria-hidden="true"
-              className="w-[75%] max-w-md object-contain"
-              style={{
-                filter: "brightness(0.85) contrast(1.1) saturate(0.35) sepia(0.05)",
-                maskImage: "radial-gradient(ellipse 85% 85% at center, black 40%, transparent 100%)",
-                WebkitMaskImage: "radial-gradient(ellipse 85% 85% at center, black 40%, transparent 100%)",
-                mixBlendMode: "lighten",
-              }}
-            />
-          </div>
-        </div>
-
-        {/* Dark overlay for text readability */}
-        <div
-          className="absolute inset-0"
-          style={{
-            background: "linear-gradient(180deg, hsl(220 20% 7% / 0.3) 0%, hsl(220 20% 7% / 0.65) 50%, hsl(220 20% 7% / 0.95) 100%)",
-          }}
-        />
-
-        {/* Content */}
-        <div className="relative z-10 hero-min-h maxfac-opening flex flex-col justify-end px-6 md:px-12 lg:px-24 pt-8 pb-10 xl:pt-12 xl:pb-24">
-          <div className="max-w-3xl">
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="font-body text-xs md:text-xs tracking-[0.12em] uppercase mb-8"
-              style={{ color: "hsl(40 15% 90% / 0.85)" }}
-            >
-              Board-Certified Prosthodontist · Fellow, AAMP
-            </motion.p>
-
-            <motion.h1
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1, delay: 0.4 }}
-              className="font-display text-4xl md:text-6xl lg:text-7xl font-light tracking-tight leading-[1.06] mb-6"
-              style={{ color: "hsl(40 15% 92%)" }}
-            >
-              Maxillofacial &amp; Oncology
-              <br />
-              <span className="italic font-light">Rehabilitation</span>
-            </motion.h1>
-
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
-              className="font-display text-lg md:text-xl font-light leading-relaxed xl:mb-12 max-w-2xl"
-              style={{ color: "hsl(40 15% 90% / 0.9)" }}
-            >
-              Intraoral prostheses, implant reconstruction and facial prostheses after cancer treatment, surgery or injury.
-            </motion.p>
-
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-              <ConsultationLink onDark className="max-xl:hidden" />
-              <Link className="inline-flex min-h-12 items-center font-body text-sm text-gold underline underline-offset-4" to="/refer-a-patient/">Refer a Patient</Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <MaxfacIntro/>
 
       <TreatmentCasePreview
         title="Removable teeth after lower jaw reconstruction"

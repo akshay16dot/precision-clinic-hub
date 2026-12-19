@@ -5,7 +5,7 @@ import CraftBand from "@/components/CraftBand";
 export default function HeroSection() {
   return <>
     <section className="bg-black text-primary-foreground">
-      <div className="mx-auto grid max-w-[1480px] items-center gap-5 px-5 pt-9 pb-6 sm:px-10 md:grid-cols-[52%_1fr] md:py-14 lg:gap-8 lg:px-14 lg:py-12 xl:px-20">
+      <div className="meraki-arrival mx-auto grid max-w-[1480px] items-center gap-5 px-5 pt-9 pb-6 sm:px-10 md:grid-cols-[52%_1fr] md:py-14 lg:gap-8 lg:px-14 lg:py-12 xl:px-20">
         <div className="mx-auto text-center md:mx-0 md:text-left">
           <p className="font-body text-xs uppercase tracking-[0.18em] text-gold">Hamilton, New Jersey</p>
           <h1 className="mt-5 font-display font-light leading-[1.04] tracking-tight text-[clamp(1.58rem,8.15vw,3.7rem)] md:text-[clamp(1.8rem,4.05vw,3.95rem)]">
@@ -13,17 +13,20 @@ export default function HeroSection() {
           </h1>
           <p className="mt-5 font-body text-sm font-medium text-white">Dr. Akshay Parmar <span className="px-1 text-gold">·</span> Board-certified prosthodontist</p>
           <p className="mx-auto mt-3 max-w-md text-pretty font-body text-base leading-relaxed text-white/80 md:mx-0">
-            From a routine exam to rebuilding a smile after cancer treatment, you can see Dr. Parmar and his team here in Hamilton.
+            Schedule an exam, ask about cleanings, explore a change to your smile or get a second opinion on existing dental work.
           </p>
           <p className="mt-4 max-w-xl text-balance font-body text-sm leading-relaxed text-gold">
-            Advanced Implants · Aesthetics · Maxillofacial Rehabilitation
+            Advanced Implants · All-on-4 · Maxillofacial Prosthetics
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3 md:justify-start">
-            <Link className="inline-flex min-h-12 items-center justify-center rounded-sm border border-white/60 px-4 font-body text-sm font-medium text-white hover:bg-white/10 max-[440px]:w-full" to="/dental-exams-hamilton-nj/">Schedule a Dental Exam</Link>
-            <Link className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss px-4 font-body text-sm font-semibold text-navy hover:brightness-95 max-[440px]:w-full" to="/contact/#consultation-request">Specialist Consultation</Link>
+            <Link className="inline-flex min-h-12 items-center justify-center rounded-sm border border-white/60 px-4 font-body text-sm font-medium text-white hover:bg-white/10 max-[440px]:w-full" to="/dental-exams-hamilton-nj/">Plan a Dental Exam</Link>
+            <Link className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss px-4 font-body text-sm font-semibold text-navy hover:brightness-95 max-[440px]:w-full" to="/contact/#consultation-request">Request a Specialist Visit</Link>
           </div>
           <p className="mt-3 font-body text-[13px] text-balance leading-relaxed text-white/75">Specialist consultations are paid appointments.</p>
-          <Link className="mt-1 inline-flex min-h-11 items-center gap-2 font-body text-sm text-gold underline underline-offset-4" to="/refer-a-patient/">Refer a Patient <ArrowUpRight size={16} aria-hidden /></Link>
+          <div className="mt-1 flex flex-wrap items-center justify-center gap-x-5 md:justify-start">
+          <Link className="inline-flex min-h-11 items-center gap-2 font-body text-sm text-gold underline underline-offset-4" to="/dental-second-opinion-hamilton-nj/">Get existing work checked <ArrowUpRight aria-hidden size={16}/></Link>
+          <Link className="inline-flex min-h-11 items-center gap-2 font-body text-sm text-gold underline underline-offset-4" to="/refer-a-patient/">Refer a Patient <ArrowUpRight size={16} aria-hidden /></Link>
+          </div>
         </div>
         <div className="mx-auto w-full max-w-[340px] md:max-w-none"><CraftBand /></div>
       </div>
@@ -31,10 +34,10 @@ export default function HeroSection() {
     <nav aria-label="Explore care" className="bg-navy text-white">
       <div className="mx-auto grid max-w-[1460px] gap-px bg-white/20 sm:grid-cols-2 xl:grid-cols-4">
         {[
-          ["/dental-exams-hamilton-nj/", "General Dentistry & Hygiene", "Exams, cleanings and maintenance"],
-          ["/dental-implants-new-jersey/", "Advanced Implants", "Immediate placement and full-arch care"],
+          ["/dental-exams-hamilton-nj/", "General Dentistry & Hygiene", "Exams, cleanings and tooth-colored fillings"],
+          ["/dental-implants-new-jersey/", "Advanced Implants", "Immediate implants, All-on-4 and full-arch care"],
           ["/veneers-aesthetic-reconstruction/", "Aesthetic & Restorative Dentistry", "Veneers, crowns and smile restoration"],
-          ["/maxillofacial-rehabilitation/", "Maxillofacial Prosthetics", "Oral and facial rehabilitation after cancer"],
+          ["/maxillofacial-rehabilitation/", "Maxillofacial Prosthetics", "Care after cancer surgery, adjustments and replacements"],
         ].map(([url, title, note]) => <Link key={url} to={url} className="group relative flex flex-col gap-2 bg-navy px-6 py-5 hover:bg-navy/90 sm:py-7">
           <span className="pr-5 font-display text-[1.65rem] leading-tight text-gold sm:min-h-[2.5em]">{title}</span>
           <span className="font-body text-sm leading-relaxed text-white/85">{note}</span>
@@ -42,5 +45,14 @@ export default function HeroSection() {
         </Link>)}
       </div>
     </nav>
+    <div className="border-b border-divider bg-[#efece3] text-navy">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-2 px-5 py-5 sm:px-10">
+        <p className="font-display text-2xl sm:text-3xl">Already have dental work?</p>
+        <div className="flex flex-wrap items-center gap-x-7 font-body text-sm underline-offset-4">
+          <Link className="inline-flex min-h-11 items-center gap-2 underline" to="/dental-second-opinion-hamilton-nj/">Crowns, veneers or a second opinion <ArrowUpRight aria-hidden size={16}/></Link>
+          <Link className="inline-flex min-h-11 items-center gap-2 underline" to="/implant-restoration-hamilton-nj/">Implant and full-arch repairs <ArrowUpRight aria-hidden size={16}/></Link>
+        </div>
+      </div>
+    </div>
   </>;
 }

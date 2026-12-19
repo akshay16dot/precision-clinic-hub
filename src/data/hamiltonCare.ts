@@ -60,7 +60,7 @@ export const guides: CareGuide[] = [
     ],related:[["dental-exams-hamilton-nj","Dental exams"],["dental-crowns-bridges-hamilton-nj","When to consider a crown"]]
   },
   {
-    slug:"implant-restoration-hamilton-nj",title:"Dental Implant Crown & Bridge Repair in Hamilton, NJ | Meraki",
+    slug:"implant-restoration-hamilton-nj",title:"Implant Crown & Full-Arch Bridge Repair in Hamilton, NJ | Meraki",
     description:"Have a loose implant crown or chipped bridge? Ask Dr. Akshay Parmar about evaluating an existing implant restoration in Hamilton, NJ.",
     heading:"Implant crowns",accent:"& bridge repair",specialist:true,
     intro:"When an implant tooth moves or chips, the part you see may be only one piece of the problem. A prosthodontic evaluation can help identify what needs attention.",
@@ -72,7 +72,7 @@ export const guides: CareGuide[] = [
   },
   {
     slug:"dental-second-opinion-hamilton-nj",title:"Dental Second Opinions in Hamilton, NJ | Dr. Akshay Parmar",
-    description:"Considering several crowns, extractions or full-mouth reconstruction? Plan a paid second opinion with a prosthodontist in Hamilton, New Jersey.",
+    description:"Ask a Hamilton prosthodontist to review existing crowns, veneers or bridges, or arrange a paid second opinion before deciding on a new treatment plan.",
     heading:"A second opinion",accent:"before you decide",specialist:true,
     intro:"If a treatment plan involves several teeth, it can be hard to know where to begin. Bring the plan and the questions that matter most to you.",
     questions:[

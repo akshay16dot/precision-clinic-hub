@@ -1,3 +1,4 @@
+import { ImmediateIntro } from "@/components/SpecialistIntros";
 import PatientVoice from "@/components/PatientVoice";
 import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
@@ -28,24 +29,7 @@ const ImmediateImplants = () => {
     <main className="bg-background">
       <SiteNavigation dark />
 
-      <section className="bg-navy px-5 py-12 text-center text-primary-foreground md:py-20">
-        <div className="mx-auto max-w-3xl">
-          <p className="font-body text-xs uppercase leading-relaxed tracking-[0.12em] text-gold">
-            Same-day dental implants · Hamilton, NJ
-          </p>
-          <h1 className="mt-5 text-balance font-display text-4xl font-light leading-[1.1] md:text-6xl">
-            Can I leave with a temporary tooth <span className="italic text-gold">the same day?</span>
-          </h1>
-          <p className="mx-auto mt-5 max-w-xl font-body text-base leading-relaxed text-primary-foreground/90">
-            Placing an implant when a tooth comes out and attaching a temporary tooth that day are separate decisions. Dr. Parmar will discuss what is possible and what you could wear while the area heals.
-          </p>
-          <div className="mt-7 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
-            <ConsultationLink />
-            <a href="#same-day-outcomes" className="py-3 font-body text-sm underline underline-offset-4">See same-day implant cases</a>
-          </div>
-          <Link to="/front-tooth-implant-new-jersey/" className="mt-4 inline-block text-sm text-gold underline">Planning for a front tooth</Link>
-        </div>
-      </section>
+      <ImmediateIntro/>
 
       {/* ─── SECTION 4: SAME-DAY OUTCOMES ─── */}
       <section

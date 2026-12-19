@@ -17,8 +17,8 @@ const coreServices = [
     img: imgImplants,
   },
   {
-    title: "Same-Day Implants",
-    description: "See how we plan a temporary front tooth for the day of surgery.",
+    title: "Immediate Implants",
+    description: "Learn when implant placement and a temporary tooth may be possible on the same day.",
     link: "/immediate-implant-rehabilitation",
     icon: "02",
     img: imgImmediate,

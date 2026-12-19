@@ -66,3 +66,15 @@ for (const path of routes) {
     if(path==='/contact/')expect(container.querySelectorAll('#consultation-request form')).toHaveLength(1);
   });
 }
+
+it('shows a written-estimate guide without unconfirmed advertised prices',async()=>{
+ window.history.replaceState({},'',"/all-on-4-cost-new-jersey/");
+ const {container}=render(<App/>);
+ await waitFor(()=>expect(document.title).toContain("Comparing Estimates"));
+ expect(container.textContent).toContain("Surgery and sedation");
+ expect(container.textContent).toContain("Temporary teeth");
+ expect(container.textContent).toContain("The final bridge");
+ expect(container.textContent).toContain("paid consultation");
+ expect(container.textContent).not.toMatch(/\$[0-9]|free consultation/i);
+ expect(document.head.querySelector('meta[name="description"]')?.getAttribute("content")).not.toMatch(/\$[0-9]/);
+});

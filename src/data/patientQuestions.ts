@@ -547,7 +547,7 @@ export const QUESTIONS: PatientQuestion[] = [
   {
     cat: "cost", stage: "before",
     q: "So will my insurance pay anything at all?",
-    a: "Often yes, and we help you get it. Most dental plans have annual maximums between $1,000 and $2,500, so they cover a portion rather than the whole. Some plans exclude implants but contribute the equivalent of a bridge. We check your specific plan and tell you what to realistically expect before you commit.",
+    a: "Coverage depends on your plan and the proposed procedures. Ask your insurer about annual limits, exclusions and out-of-network benefits. Confirm your expected share of the cost before starting treatment.",
   },
   {
     cat: "cost", stage: "before",

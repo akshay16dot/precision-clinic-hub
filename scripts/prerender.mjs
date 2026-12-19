@@ -96,7 +96,7 @@ const server = createServer((req, res) => {
   res.end(file === join(DIST, "index.html") ? shell : readFileSync(file));
 });
 
-await new Promise((r) => server.listen(PORT, r));
+await new Promise((r) => server.listen(PORT, "127.0.0.1", r));
 
 // GitHub Pages has no SPA fallback: serve the app shell as 404.html so
 // unknown URLs return a real 404 status but still render the branded
@@ -108,17 +108,25 @@ writeFileSync(join(DIST, "404.html"), readFileSync(join(DIST, "index.html")));
 const executablePath = process.env.CHROMIUM_PATH || undefined;
 const browser = await chromium.launch(executablePath ? { executablePath } : {});
 const page = await browser.newPage();
+await page.route("**/*", route => {
+  const { origin } = new URL(route.request().url());
+  return origin === `http://127.0.0.1:${PORT}` ? route.continue() : route.abort();
+});
 let failures = 0;
 
 for (const route of ROUTES) {
   try {
-    await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "networkidle", timeout: 30000 });
+    await page.goto(`http://127.0.0.1:${PORT}${route}`, { waitUntil: "networkidle", timeout: 30000 });
     // let framer-motion entrance animations settle so text is in the DOM
     await page.waitForTimeout(700);
     // Each page already has its own HTML. Keep it readable before JavaScript runs.
     await page.evaluate(() => {
       document.querySelector("body > noscript")?.remove();
       document.querySelector(".meraki-intro")?.remove();
+      for (const section of document.querySelectorAll(".reveal-up")) {
+        section.classList.remove("reveal-up","is-revealed");
+        section.removeAttribute("data-reveal-done");
+      }
       for (const element of document.querySelectorAll("main [style]")) {
         if (element.style.opacity === "0" && !element.closest("dialog, form, [aria-hidden=true]")) {
           element.style.removeProperty("opacity");

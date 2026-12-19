@@ -191,7 +191,7 @@ const FullMouthReconstruction = () => {
             },
             {
               q: "Will insurance cover any of it?",
-              a: "Some components typically are covered, such as crowns on teeth with existing damage, though dental annual maximums are usually between $1,000 and $2,500, which covers a small fraction of a full reconstruction. Where tooth loss followed trauma or medical treatment, some medical coverage may apply. We help you determine what applies rather than assuming.",
+              a: "Coverage depends on your plan and the proposed procedures. Ask your insurer about annual limits, exclusions and out-of-network benefits. Confirm your expected share of the cost before starting treatment.",
             },
             {
               q: "How long will the result last?",
