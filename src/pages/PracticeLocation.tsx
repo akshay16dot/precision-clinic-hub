@@ -11,26 +11,26 @@ const treatments = [
 
 export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
  const location = practiceLocations.find(item => item.slug === slug)!;
- usePageSEO({ title: `Dr. Akshay Parmar | Prosthodontist in ${location.city}, NJ`, description: `See Dr. Akshay Parmar, board-certified prosthodontist, at ${location.address} in ${location.city}, NJ. ${location.days}, by appointment only. Call ${location.phone}.` });
+ usePageSEO({ title: `Dr. Akshay Parmar | Prosthodontist in ${location.city}, NJ`, description: `See Dr. Akshay Parmar, board-certified prosthodontist, at ${location.address} in ${location.city}, NJ. By appointment only. Call ${location.phone}.` });
  return <main className="bg-background"><SiteNavigation />
   <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24"><div className="luxury-container max-w-5xl">
-   <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">Request a consultation</Link>
+   <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">Choose an appointment</Link>
    <p className="font-body text-xs uppercase tracking-[0.12em] text-brass mt-8 mb-5">Board-certified prosthodontist · {location.city}, NJ</p>
    <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Dr. Akshay Parmar<br /><span className="italic">in {location.city}.</span></h1>
    <div className="grid gap-10 md:grid-cols-2 mt-8">
     <div className="font-body text-sm leading-relaxed text-charcoal-light space-y-6">
-     <p>{location.description}</p>
+     <p>Our office is in Hamilton, near Mercerville and Hamilton Square. If you’re coming from Robbinsville, Lawrenceville, West Windsor or Princeton, confirm the appointment type before traveling. <Link className="underline" to="/new-patients-hamilton-nj/">Plan a first visit</Link>.</p>
      <p>His clinical work includes dental implants, full-arch rehabilitation, veneers, full-mouth reconstruction and maxillofacial prosthetics. An evaluation establishes the appropriate treatment, setting and sequence for your individual needs.</p>
      <h2 className="font-display text-3xl text-navy">Planning your visit</h2>
-     <p>Dr. Parmar sees patients here on {location.days}, by appointment only.</p>
-     <p>When calling, ask specifically for an appointment with Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. This is a paid specialist visit. Please confirm the fee and what it includes before booking. Financing is available through CareCredit and Cherry.</p>
+     <p>Visits are by appointment. For a <Link to="/dental-exams-hamilton-nj/" className="underline">routine dental exam</Link>, call and ask about available times. Check cleaning availability separately.</p>
+     <p>For a specialist opinion, ask for Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. This is a paid specialist visit. Please confirm the fee and what it includes before booking. Financing is available through CareCredit and Cherry.</p>
      <div className="flex flex-wrap gap-5 text-navy underline underline-offset-4"><Link to="/about">About Dr. Parmar</Link><Link to="/clinical-cases">Explore clinical work</Link><Link to="/patient-questions">Patient questions</Link></div>
     </div>
     <aside className="border border-divider bg-card p-7 sm:p-9 self-start order-first md:order-last">
      <h2 className="font-display text-3xl font-light text-navy">{location.city}, New Jersey</h2>
      <p className="font-body text-sm text-charcoal-light leading-relaxed my-5">{location.address}<br />{location.locality}</p>
      <a href={location.telephone} className="block bg-navy text-primary-foreground text-center py-4 px-4 font-body text-sm hover:bg-navy/90">Call {location.phone}</a>
-     <p className="font-body text-xs text-charcoal-light my-4">Ask to book with Dr. Akshay Parmar.</p>
+     <p className="font-body text-xs text-charcoal-light my-4">Tell us whether you need an exam or a paid specialist visit.</p>
      <div className="flex flex-wrap gap-5 font-body text-sm text-navy underline underline-offset-4"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address}, ${location.locality}`)}`} target="_blank" rel="noopener noreferrer">Directions</a></div>
     </aside>
    </div>

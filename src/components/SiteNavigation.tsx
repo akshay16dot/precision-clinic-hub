@@ -1,106 +1,112 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+
 import BrandLockup from "@/components/BrandLockup";
 import MerakiMark from "@/components/MerakiMark";
 import { practiceLocations } from "@/data/practiceLocations";
 
 const hamilton = practiceLocations[0];
 
-interface NavLink {
-  to: string;
-  label: string;
-  isAnchor?: boolean;
-  hash?: string;
+const groups = [
+  ["General Dentistry", [
+    ["Dental Exams & Cleanings", "dental-exams-hamilton-nj"],
+    ["Preventive Care", "preventive-dental-care-hamilton-nj"],
+    ["Tooth-Colored Fillings", "tooth-colored-fillings-hamilton-nj"],
+    ["Your First Visit", "new-patients-hamilton-nj"],
+  ]],
+  ["Dental Implants", [
+    ["Implant Surgery & Restoration", "dental-implants-new-jersey"],
+    ["Immediate & Same-Day Implants", "immediate-implant-rehabilitation"],
+    ["Front Tooth Implants", "front-tooth-implant-new-jersey"],
+    ["All-on-4 & Full-Arch Care", "full-arch-implants-new-jersey"],
+    ["All-on-4 Costs", "all-on-4-cost-new-jersey"],
+    ["All-on-4 vs All-on-6", "all-on-4-vs-all-on-6"],
+    ["Implant Crowns & Bridge Repair", "implant-restoration-hamilton-nj"],
+    ["Failed Implants & Revision", "failed-dental-implant-revision"],
+    ["Choosing a Specialist", "prosthodontist-vs-oral-surgeon"],
+  ]],
+  ["Restorative Dentistry", [
+    ["Crowns & Bridges", "dental-crowns-bridges-hamilton-nj"],
+    ["Worn Teeth & Bite Restoration", "tooth-wear-rehabilitation"],
+    ["Full-Mouth Reconstruction", "full-mouth-reconstruction-new-jersey"],
+    ["Dental Second Opinions", "dental-second-opinion-hamilton-nj"],
+  ]],
+  ["Aesthetic Dentistry", [
+    ["Porcelain Veneers", "veneers-aesthetic-reconstruction"],
+    ["Digital Smile Design", "smile-design"],
+    ["Teeth Whitening", "teeth-whitening"],
+  ]],
+  ["Maxillofacial Prosthetics", [
+    ["Oral & Facial Prostheses", "maxillofacial-rehabilitation"],
+    ["Nasal Prosthesis", "nasal-prosthesis"],
+    ["Ear Prosthesis", "auricular-prosthesis"],
+    ["Orbital Prosthesis", "orbital-prosthesis"],
+    ["Insurance & Medicare Coverage", "facial-prosthesis-insurance-coverage"],
+  ]],
+  ["Our Practice", [
+    ["Meet Dr. Parmar", "about"],
+    ["Clinical Gallery", "clinical-cases"],
+    ["Patient Reviews", "testimonials"],
+    ["Hamilton Office & Directions", "locations/hamilton"],
+    ["Professional Education", "professional-education"],
+    ["Leave a Review", "leave-review"],
+  ]],
+  ["New Patients", [
+    ["Plan Your First Visit", "new-patients-hamilton-nj"],
+    ["Choose Your Appointment", "contact"],
+    ["Dental Second Opinions", "dental-second-opinion-hamilton-nj"],
+    ["Patient Questions", "patient-questions"],
+    ["Virtual Consultation", "virtual-consultation"],
+    ["Clinical Self-Assessment", "clinical-assessment"],
+    ["Traveling for Care", "traveling-for-care"],
+    ["Hamilton Travel Guide", "patients-traveling-to-hamilton"],
+  ]],
+] as const;
+
+function CareMenu({mobile = false, onSelect}: {mobile?: boolean; onSelect: () => void}) {
+  const host = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const closeOutside = (event: Event) => {
+      if (!host.current?.contains(event.target as Node)) {
+        host.current?.querySelectorAll<HTMLDetailsElement>("details[open]").forEach(el => el.open = false);
+      }
+    };
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    return () => {
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("focusin", closeOutside);
+    };
+  }, []);
+  return <div ref={host} className={mobile ? "divide-y divide-white/20" : "mx-auto hidden max-w-[1400px] justify-between gap-2 px-10 xl:flex"}>
+    {groups.map(([group, links],index) => (
+      <details key={group} className="group relative [&:not([open])>div]:hidden" name={mobile ? "mobile-care" : "desktop-care"}
+        onKeyDown={e=>{
+          if(e.key==="Escape" && e.currentTarget.open) {
+            e.preventDefault();
+            e.currentTarget.open=false;
+            e.currentTarget.querySelector("summary")?.focus();
+          }
+        }}>
+        <summary className={`flex cursor-pointer list-none items-center justify-between gap-1.5 [&::-webkit-details-marker]:hidden ${mobile ? "min-h-14 font-display text-2xl" : "min-h-12 whitespace-nowrap font-body text-[14px] font-medium hover:underline underline-offset-4"}`}>
+          {group}<ChevronDown aria-hidden className="shrink-0 transition-transform group-open:rotate-180" size={mobile ? 18 : 14} />
+        </summary>
+        <div className={mobile ? "pb-3 pl-3" : `absolute top-full z-50 max-h-[calc(100dvh-9rem)] w-[272px] overflow-y-auto rounded-b-sm border border-divider bg-background px-2 py-2 text-navy shadow-lg ${index>4?"right-0":"left-0"}`}>
+          {links.map(([name,path]) => (
+            <Link key={path} to={"/"+path+"/"} onClick={e=>{ e.currentTarget.closest("details")?.removeAttribute("open"); onSelect(); }}
+              className={`flex min-h-11 items-center px-3 py-2 font-body text-sm ${mobile ? "text-white/90 hover:underline" : "hover:bg-muted focus:bg-muted"}`}>
+              {name}
+            </Link>
+          ))}
+        </div>
+      </details>
+    ))}
+  </div>;
 }
-
-interface NavItem {
-  label: string;
-  to?: string;
-  links?: NavLink[];
-}
-
-const navItems = [
-  {
-    label: "Implants",
-    links: [
-      { to: "/dental-implants-new-jersey", label: "Dental Implants" },
-      { to: "/immediate-implant-rehabilitation", label: "Immediate & Same-Day Implants" },
-      { to: "/front-tooth-implant-new-jersey", label: "Front Tooth Implants" },
-      { to: "/full-arch-implants-new-jersey", label: "All-on-4 & Full Arch" },
-      { to: "/all-on-4-cost-new-jersey", label: "All-on-4 Cost in New Jersey" },
-      { to: "/all-on-4-vs-all-on-6", label: "All-on-4 vs All-on-6" },
-      { to: "/failed-dental-implant-revision", label: "Failed Implants & Revision" },
-      { to: "/prosthodontist-vs-oral-surgeon", label: "Which Specialist Do I Need?" },
-      { to: "/clinical-cases", label: "Clinical Cases" },
-    ],
-  },
-  {
-    label: "Aesthetics",
-    links: [
-      { to: "/veneers-aesthetic-reconstruction", label: "Porcelain Veneers" },
-      { to: "/smile-design", label: "Digital Smile Design" },
-      { to: "/front-tooth-implant-new-jersey", label: "Front Tooth Aesthetics" },
-      { to: "/teeth-whitening", label: "Teeth Whitening" },
-      { to: "/full-mouth-reconstruction-new-jersey", label: "Full Mouth Reconstruction" },
-      { to: "/tooth-wear-rehabilitation", label: "Worn Teeth & Bite Reconstruction" },
-    ],
-  },
-  {
-    label: "Maxillofacial",
-    links: [
-      { to: "/maxillofacial-rehabilitation", label: "Maxillofacial Prosthodontics" },
-      { to: "/nasal-prosthesis", label: "Nasal Prosthesis" },
-      { to: "/auricular-prosthesis", label: "Auricular (Ear) Prosthesis" },
-      { to: "/orbital-prosthesis", label: "Orbital (Eye) Prosthesis" },
-      { to: "/facial-prosthesis-insurance-coverage", label: "Insurance & Medicare Coverage" },
-    ],
-  },
-  {
-    label: "Patients",
-    links: [
-      { to: "/clinical-assessment", label: "Clinical Self-Assessment" },
-      { to: "/testimonials", label: "Patient Reviews" },
-      { to: "/leave-review", label: "Leave a Review" },
-      { to: "/patient-questions", label: "Questions Answered" },
-      { to: "/virtual-consultation", label: "Virtual Consultation" },
-      { to: "/traveling-for-care", label: "Travel from NJ, NYC & Philadelphia" },
-      { to: "/patients-traveling-to-hamilton", label: "Hamilton Travel Guide" },
-      { to: "/contact", label: "Hamilton office & appointments" },
-    ],
-  },
-  {
-    label: "About",
-    links: [
-      { to: "/about", label: "About Dr. Parmar" },
-      { to: "/professional-education", label: "STABLE Academy" },
-      { to: "/contact", label: "Hamilton office & appointments" },
-    ],
-  },
-] satisfies NavItem[];
-
-const [implants, aesthetics, maxillofacial, patients] = navItems;
-
-const mobileTreatmentGroups = [
-  { title: "Implants and full-arch treatment", links: implants.links?.filter(({ to }) => to !== "/clinical-cases") ?? [] },
-  { title: "Smile and bite restoration", links: aesthetics.links ?? [] },
-  { title: "Oral and facial prosthetics", links: maxillofacial.links ?? [] },
-];
-
-const mobileQuickLinks = [
-  { to: "/testimonials", label: "Patient Reviews" },
-  { to: "/clinical-cases/#featured-cases", label: "Before & After" },
-  { to: "/patient-questions", label: "Patient Questions" },
-  { to: "/contact", label: "Hamilton office" },
-];
-
-const mobileResources = patients.links?.filter(({ to }) => to !== "/testimonials" && to !== "/patient-questions" && to !== "/contact") ?? [];
 
 const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
-  const dropdownTimeout = useRef<NodeJS.Timeout | null>(null);
   const location = useLocation();
   const mobileMenu = useRef<HTMLDialogElement>(null);
 
@@ -108,7 +114,6 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
 
   useEffect(() => {
     mobileMenu.current?.close();
-    setActiveDropdown(null);
   }, [location.pathname]);
 
   useEffect(() => {
@@ -120,28 +125,8 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
     return () => { document.body.style.overflow = ""; };
   }, [menuOpen]);
 
-  const returnToForm = () => {
-    document.getElementById("consultation-request")?.scrollIntoView();
-  };
-
-  const handleAnchorClick = (anchor: string) => {
-    setMenuOpen(false);
-    setActiveDropdown(null);
-    if (location.pathname === "/") {
-      const el = document.querySelector(anchor);
-      el?.scrollIntoView({ behavior: "smooth" });
-    } else {
-      window.location.href = "/" + anchor;
-    }
-  };
-
-  const handleDropdownEnter = (label: string) => {
-    if (dropdownTimeout.current) clearTimeout(dropdownTimeout.current);
-    setActiveDropdown(label);
-  };
-
-  const handleDropdownLeave = () => {
-    dropdownTimeout.current = setTimeout(() => setActiveDropdown(null), 150);
+  const returnToVisitChoices = () => {
+    if (/^\/contact\/?$/.test(location.pathname)) window.scrollTo(0, 0);
   };
 
   return (
@@ -150,7 +135,7 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
         aria-label="Main navigation"
         className={`sticky top-0 z-50 border-b pt-[env(safe-area-inset-top)] ${dark ? "border-white/15 bg-navy text-white" : "border-divider bg-background text-navy"}`}
       >
-        <div className="luxury-container relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[300px_minmax(0,1fr)_auto] xl:gap-4 xl:px-10">
+        <div className="mx-auto max-w-[1400px] relative grid min-h-[76px] grid-cols-[44px_minmax(0,1fr)_44px] items-center gap-2 px-3 py-2 sm:px-6 xl:grid-cols-[380px_minmax(0,1fr)_auto] xl:gap-8 xl:px-10">
           <Link
             to="/"
             className="flex justify-start transition-opacity duration-300 hover:opacity-80 xl:hidden"
@@ -166,72 +151,9 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
             <BrandLockup inverted={dark} />
           </Link>
 
-          {/* Desktop nav items */}
-          <div className="hidden items-center justify-center xl:flex">
-            {navItems.map((item: NavItem) => (
-              <div
-                key={item.label}
-                className="relative"
-                onMouseEnter={() => item.links && handleDropdownEnter(item.label)}
-                onMouseLeave={handleDropdownLeave}
-              >
-                {item.to && !item.links ? (
-                  <Link
-                    to={item.to}
-                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-xs xl:text-xs tracking-[0.08em] uppercase transition-colors duration-300 ${navText}`}
-                  >
-                    {item.label}
-                  </Link>
-                ) : (
-                  <button
-                    type="button"
-                    aria-expanded={activeDropdown === item.label}
-                    onClick={() => handleDropdownEnter(item.label)}
-                    onKeyDown={(event) => {
-                      if (event.key === "Escape") setActiveDropdown(null);
-                    }}
-                    className={`inline-flex items-center leading-none px-2.5 xl:px-3.5 py-2 font-body text-xs xl:text-xs tracking-[0.08em] uppercase transition-colors duration-300 ${navText}`}
-                  >
-                    {item.label}
-                  </button>
-                )}
-
-                {/* Dropdown */}
-                <AnimatePresence>
-                  {item.links && activeDropdown === item.label && (
-                    <motion.div
-                      initial={{ opacity: 0, y: 4 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: 4 }}
-                      transition={{ duration: 0.2 }}
-                      className={`absolute top-full mt-1 w-[260px] max-h-[calc(100dvh-6rem)] overflow-y-auto bg-background border border-border/60 rounded-sm z-[70] py-4 px-1 ${item.label === "About" ? "right-0" : "left-0"}`}
-                    >
-                      {item.links.map((link) =>
-                        link.isAnchor ? (
-                          <button
-                            key={link.label}
-                            onClick={() => handleAnchorClick(link.to.replace("/", ""))}
-                            className="block w-full text-left px-5 py-3 font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
-                          >
-                            {link.label}
-                          </button>
-                        ) : (
-                          <Link
-                            key={link.label}
-                            to={link.to + (link.hash || "")}
-                            className="block px-5 py-3 font-body text-xs tracking-[0.08em] uppercase text-navy/85 hover:text-navy hover:bg-muted/40 transition-colors duration-200"
-                          >
-                            {link.label}
-                          </Link>
-                        )
-                      )}
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-            ))}
-          </div>
-
+          <Link to="/locations/hamilton/" className={`hidden justify-self-end text-sm underline-offset-4 hover:underline xl:block ${navText}`}>
+            Hamilton, NJ · 1544 Kuser Road, Suite C3
+          </Link>
           {/* Desktop phone and signature mark. */}
           <div className="hidden items-center justify-end gap-5 xl:flex">
           <a
@@ -241,8 +163,8 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
             <Phone aria-hidden="true" size={15} strokeWidth={1.8} />
             {hamilton.phone}
           </a>
-          <Link to="/contact#consultation-request" onClick={returnToForm} className="inline-flex min-h-11 items-center rounded-sm bg-moss px-5 font-body text-sm font-semibold text-navy hover:brightness-95">
-            Request a consultation
+          <Link to="/contact/" onClick={returnToVisitChoices} className="inline-flex min-h-11 items-center rounded-sm bg-moss px-5 font-body text-sm font-semibold text-navy hover:brightness-95">
+            Appointments
           </Link>
           </div>
 
@@ -261,6 +183,9 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
             <Menu size={24} strokeWidth={1.6} />
           </button>
         </div>
+        <div className={dark ? "hidden border-t border-white/15 xl:block" : "hidden border-t border-divider xl:block"}>
+          <CareMenu onSelect={()=>window.scrollTo(0,0)} />
+        </div>
       </nav>
 
       {/* Phone and tablet: call or book from anywhere on the page. */}
@@ -270,8 +195,8 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
           <Phone aria-hidden="true" size={16} strokeWidth={1.8} />
           <span className="hidden min-[370px]:inline">Call</span> {hamilton.phone}
         </a>
-        <Link to="/contact#consultation-request" onClick={returnToForm} className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss px-1 text-center font-body text-xs min-[390px]:text-sm font-semibold text-navy">
-          Request a consultation
+        <Link to="/contact/" onClick={returnToVisitChoices} className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss px-1 text-center font-body text-xs min-[390px]:text-sm font-semibold text-navy">
+          Appointments
         </Link>
       </div>
       )}
@@ -301,52 +226,9 @@ const SiteNavigation = ({ dark = true }: { dark?: boolean }) => {
 
           <div className="min-h-0 flex-1 overflow-y-auto px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-4 sm:px-8">
             <nav aria-label="Mobile navigation" className="mx-auto max-w-xl divide-y divide-white/15">
-              <details className="group">
-                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 font-display text-2xl leading-tight [&::-webkit-details-marker]:hidden">
-                  Treatments
-                  <ChevronDown aria-hidden="true" className="h-5 w-5 group-open:rotate-180" />
-                </summary>
-                <div className="space-y-5 pb-5 pl-3">
-                  {mobileTreatmentGroups.map(({ title, links }) => (
-                    <div key={title}>
-                      <h3 className="mb-1 font-body text-sm font-medium text-white">{title}</h3>
-                      {links.map(({ to, label }) => (
-                        <Link key={to} to={to} onClick={() => mobileMenu.current?.close()} className="flex min-h-11 items-center py-2 font-body text-sm text-white/85 underline-offset-4 hover:underline">
-                          {label}
-                        </Link>
-                      ))}
-                    </div>
-                  ))}
-                </div>
-              </details>
-              {mobileQuickLinks.map(({ to, label }) => {
-                const className = "flex min-h-14 items-center py-3 font-display text-2xl leading-tight underline-offset-4 hover:underline";
-                const closeMenu = () => mobileMenu.current?.close();
-                return to.includes("#") ? (
-                  <a key={to} href={to} onClick={closeMenu} className={className}>{label}</a>
-                ) : (
-                  <Link key={to} to={to} onClick={closeMenu} className={className}>{label}</Link>
-                );
-              })}
-              <details className="group">
-                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between py-3 font-body text-sm [&::-webkit-details-marker]:hidden">
-                  More patient resources
-                  <ChevronDown aria-hidden="true" className="h-4 w-4 group-open:rotate-180" />
-                </summary>
-                <div className="pb-3 pl-3">
-                  {mobileResources.map(({ to, label }) => (
-                    <Link key={to} to={to} onClick={() => mobileMenu.current?.close()} className="flex min-h-11 items-center py-2 font-body text-sm text-white/85 underline-offset-4 hover:underline">
-                      {label}
-                    </Link>
-                  ))}
-                </div>
-              </details>
-              <Link to="/about" onClick={() => mobileMenu.current?.close()} className="flex min-h-12 items-center font-body text-sm underline-offset-4 hover:underline">
-                About Dr. Parmar
-              </Link>
-              <Link to="/professional-education" onClick={() => mobileMenu.current?.close()} className="flex min-h-12 items-center font-body text-sm underline-offset-4 hover:underline">
-                Professional Education
-              </Link>
+              <CareMenu mobile onSelect={()=>mobileMenu.current?.close()} />
+              <Link to="/contact/" onClick={() => mobileMenu.current?.close()} className="mt-6 flex min-h-12 items-center justify-center rounded-sm bg-moss text-sm font-semibold text-navy">Choose an appointment</Link>
+              <Link to="/locations/hamilton/" onClick={() => mobileMenu.current?.close()} className="flex min-h-14 items-center justify-center font-body text-sm underline underline-offset-4">Hamilton office &amp; directions</Link>
             </nav>
           </div>
         </div>

@@ -11,15 +11,15 @@ export default function LocationsSection() {
         <div>
           <h2 className="font-display text-4xl text-navy">Your first visit</h2>
           <p className="mt-4 font-body text-base leading-relaxed text-charcoal-light">
-            Dr. Parmar will listen to your concerns, examine you and explain your options.
+            Call for a <Link className="underline" to="/dental-exams-hamilton-nj/">routine dental exam</Link> or request a separate specialist visit with Dr. Parmar.
           </p>
           <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{consultInfo.short}</p>
-          <ConsultationLink className="mt-5" />
+          <ConsultationLink label="Request a paid specialist visit" className="mt-5" />
         </div>
         <div className="border-t border-divider pt-6 font-body leading-relaxed text-charcoal-light md:border-l md:border-t-0 md:pl-10 md:pt-0">
           <h2 className="font-display text-3xl text-navy">Meraki in Hamilton</h2>
           <p className="mt-4">{office.address}<br />{office.locality}</p>
-          <p className="mt-2">{office.days} by appointment</p>
+          <p className="mt-2">By appointment</p>
           <a href={office.telephone} className="mt-3 block text-navy underline underline-offset-4">{office.phone}</a>
           <Link to="/locations/hamilton/" className="inline-block py-3 text-navy underline underline-offset-4">Directions and visit details</Link>
         </div>

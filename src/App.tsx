@@ -13,6 +13,8 @@ import ConsultationTracking from "@/components/ConsultationTracking";
 import MerakiIntro from "@/components/MerakiIntro";
 import ScrollReveal from "@/components/ScrollReveal";
 
+import { guides } from "@/data/hamiltonCare";
+const HamiltonCare = lazy(() => import("./pages/HamiltonCare"));
 const Index = lazy(() => import("./pages/Index"));
 const DentalImplants = lazy(() => import("./pages/DentalImplants"));
 const FullArchImplants = lazy(() => import("./pages/FullArchImplants"));
@@ -66,6 +68,7 @@ const App = () => (
         <ScrollReveal />
         <Suspense fallback={<div className="min-h-screen bg-background" aria-hidden="true" />}>
         <Routes>
+          {guides.map(guide => <Route key={guide.slug} path={"/"+guide.slug} element={<HamiltonCare guide={guide} />} />)}
           <Route path="/" element={<Index />} />
           <Route path="/dental-implants-new-jersey" element={<DentalImplants />} />
           <Route path="/full-arch-implants-new-jersey" element={<FullArchImplants />} />

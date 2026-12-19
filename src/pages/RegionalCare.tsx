@@ -121,6 +121,10 @@ const RegionalCare = ({ region }: { region: RegionKey }) => {
             <p className="font-body text-sm md:text-base text-white/85 font-light leading-[1.85] max-w-2xl">
               {data.intro}
             </p>
+            {data.key === "princeton" && <p className="mt-5 text-sm leading-relaxed text-white">
+              Before leaving Princeton or West Windsor, confirm which records to bring and whether an additional visit for imaging is needed. <Link className="underline" to="/locations/hamilton/">Directions to Suite C3</Link> · <Link className="underline" to="/dental-second-opinion-hamilton-nj/">Plan a second opinion</Link>
+            </p>}
+            {["east","mercer"].includes(data.key) && <Link className="mt-5 inline-block text-white underline" to="/dental-exams-hamilton-nj/">Routine exams in Hamilton</Link>}
           </motion.div>
         </div>
       </section>

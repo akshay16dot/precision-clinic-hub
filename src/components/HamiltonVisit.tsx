@@ -9,7 +9,7 @@ export default function HamiltonVisit({ treatment, children }: { treatment: stri
           <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{children}</p>
         </div>
         <div className="flex flex-col gap-3 font-body text-sm">
-          <Link to="/contact" className="rounded-sm bg-navy px-5 py-3 text-center text-primary-foreground">Request a Hamilton consultation</Link>
+          <Link to="/contact/#consultation-request" className="rounded-sm bg-navy px-5 py-3 text-center text-primary-foreground">Request a paid consultation</Link>
           <Link to="/locations/hamilton" className="text-center text-navy underline underline-offset-4">Hamilton office and directions</Link>
         </div>
       </div>

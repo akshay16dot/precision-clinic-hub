@@ -34,15 +34,15 @@ type SeoEntry = { title: string; description: string };
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
     title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
-    description: "Meraki in Hamilton Township, NJ offers dental implants, All-on-X, veneers and maxillofacial prosthetics with Dr. Akshay Parmar, board-certified prosthodontist.",
+    description: "Routine dental exams, implants, full-mouth reconstruction and maxillofacial care in Hamilton, NJ with board-certified prosthodontist Dr. Akshay Parmar and team.",
   },
   "/about": {
     title: "About Dr. Akshay Parmar | Board-Certified Prosthodontist",
     description: "Explore Dr. Parmar’s training, credentials and treatment philosophy. Seeing patients in Hamilton, NJ.",
   },
   "/contact": {
-    title: "Request a Consultation | Meraki, Hamilton, NJ",
-    description: "Request a paid specialist consultation with Dr. Akshay Parmar in Hamilton, NJ, Monday to Friday by appointment. Call to confirm the fee and what it includes.",
+    title: "Dental Exams & Specialist Visits | Meraki, Hamilton, NJ",
+    description: "Call for a routine dental exam or request a paid specialist consultation with Dr. Akshay Parmar in Hamilton. Confirm fees and hygiene availability before booking.",
   },
 
   // Service pages
@@ -60,9 +60,9 @@ const PAGE_SEO: Record<string, SeoEntry> = {
       "Can you get a temporary tooth the day your implant is placed? Dr. Parmar explains when this is possible and how healing affects your final tooth.",
   },
   "/full-mouth-reconstruction-new-jersey": {
-    title: "Full Mouth Reconstruction in Hamilton Township, NJ",
+    title: "Full-Mouth Reconstruction & Rehabilitation | Hamilton, NJ",
     description:
-      "Full mouth reconstruction as one coordinated plan under one roof: implants, provisional restorations, final teeth and maintenance led by a prosthodontist.",
+      "Explore options for worn, broken or missing teeth with Dr. Akshay Parmar in Hamilton, NJ. Learn how a prosthodontist plans bite repair and staged treatment.",
   },
   // Deconflicted from the page above: this one is bite and vertical dimension.
   "/tooth-wear-rehabilitation": {
@@ -182,7 +182,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   "/prosthodontist-princeton-nj": {
     title: "Prosthodontist Near Princeton, NJ | Implants & Reconstruction",
     description:
-      "Board-certified prosthodontic care near Princeton for implants, All-on-4, full-mouth reconstruction and complex dentistry in Hamilton, NJ.",
+      "Traveling from Princeton or West Windsor? Plan a paid consultation for implants or reconstruction at Meraki in Hamilton, NJ. Find directions and what to bring.",
   },
   "/prosthodontist-mercer-county-nj": {
     title: "Prosthodontist in Mercer County, NJ | Dr. Akshay Parmar",

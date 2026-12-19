@@ -25,10 +25,11 @@ const FullMouthReconstruction = () => {
 
   return (
     <ClinicalPage
-      eyebrow="Full Mouth Reconstruction"
-      title="When the problem is not one tooth,"
-      titleItalic="it is all of them"
-      standfirst="Full mouth reconstruction is what happens when repairing teeth one at a time has stopped working. It rebuilds function, bite and appearance as one coordinated plan rather than a decade of separate emergencies. When clinically appropriate, implant surgery, provisional restorations, final teeth and maintenance are coordinated under one roof by Dr. Parmar and the Hamilton team."
+      eyebrow="Prosthodontics · Hamilton, NJ"
+      title="Full-mouth reconstruction"
+      titleItalic="for worn or missing teeth"
+      actionLabel="Request a paid specialist visit"
+      standfirst="Full-mouth rehabilitation starts with a question. Which teeth can we keep, and how can they work together again? Dr. Akshay Parmar plans the bite, the appearance of the teeth and the order of treatment with you. When appropriate, implant surgery and restoration can take place in our Hamilton office."
     >
       <TreatmentCasePreview
         title="Full-mouth reconstruction for a collapsed bite"

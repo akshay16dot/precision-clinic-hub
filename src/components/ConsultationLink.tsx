@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 const ConsultationLink = ({
   className = "",
   onDark = false,
-  label = "Request a consultation",
-  to = "/contact#consultation-request",
+  label = "Request a paid consultation",
+  to = "/contact/#consultation-request",
 }: { className?: string; onDark?: boolean; label?: string; to?: string }) => (
   <Link
     to={to}
