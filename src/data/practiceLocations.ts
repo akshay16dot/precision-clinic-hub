@@ -8,5 +8,5 @@ export const associateNote = { text: "Dr. Parmar also sees patients as an associ
 
 /** Consultation fee and financing, shown wherever a patient decides whether to call. */
 export const consultInfo = {
-  short: "Specialist consultations are paid visits. Call to confirm the fee and what it includes. Financing with CareCredit and Cherry.",
+  short: "Specialist consultations are paid visits. Call to confirm the fee and what it includes. Considering CareCredit or Cherry? Call to confirm current availability before applying.",
 };

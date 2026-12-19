@@ -24,7 +24,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
      <h2 className="font-display text-3xl text-navy">Planning your visit</h2>
      <p>Visits are by appointment. For a <Link to="/dental-exams-hamilton-nj/" className="underline">routine dental exam</Link>, call and ask about available times. Check cleaning availability separately.</p>
      <p>Coming in for a chipped tooth or an old filling? Explore <Link className="underline" to="/tooth-colored-fillings-hamilton-nj/">tooth-colored fillings</Link> and <Link className="underline" to="/dental-crowns-bridges-hamilton-nj/">crowns and bridges</Link>.</p>
-     <p>For a specialist opinion, ask for Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. This is a paid specialist visit. Please confirm the fee and what it includes before booking. Financing is available through CareCredit and Cherry.</p>
+     <p>For a specialist opinion, ask for Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. This is a paid specialist visit. Please confirm the fee and what it includes before booking. Please ask which payment options are currently available.</p>
      <div className="flex flex-wrap gap-5 text-navy underline underline-offset-4"><Link to="/about">About Dr. Parmar</Link><Link to="/clinical-cases">Explore clinical work</Link><Link to="/patient-questions">Patient questions</Link></div>
     </div>
     <aside className="border border-divider bg-card p-7 sm:p-9 self-start order-first md:order-last">
