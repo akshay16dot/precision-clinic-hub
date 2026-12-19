@@ -31,7 +31,10 @@ const FailedDentalImplant = () => {
       standfirst="Dr. Parmar checks your implant, the tooth or bridge attached to it and your bite. He’ll explain what can be kept and what may need replacing. Bring any X-rays, implant details or paperwork you have."
       actionLabel="Request a paid second opinion"
     >
-      <p className="px-5 pb-7 text-center text-navy"><a className="underline" href="/implant-restoration-hamilton-nj/">Is the problem with the implant crown or bridge?</a></p>
+      <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-7 px-6 pb-7 text-center font-body text-sm text-navy">
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4" href="/implant-restoration-hamilton-nj/">Is the problem with the implant crown or bridge?</a>
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4" href="/dental-second-opinion-hamilton-nj/">Second opinions on existing dental work</a>
+      </div>
       <TreatmentCasePreview
         title="Rebuilding a failing implant restoration"
         photos={[

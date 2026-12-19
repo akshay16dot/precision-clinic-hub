@@ -80,7 +80,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   "/smile-design": {
     title: "Digital Smile Design | Hamilton Township, NJ Prosthodontist",
     description:
-      "Facial-driven digital smile design and photographic planning, so you preview and approve the result before any tooth is touched.",
+      "Explore smile design with Dr. Akshay Parmar in Hamilton, NJ. See a veneers and crowns example or ask about reviewing existing dental work.",
   },
   "/teeth-whitening": {
     title: "Professional Teeth Whitening | Hamilton Township, NJ",
@@ -119,9 +119,9 @@ const PAGE_SEO: Record<string, SeoEntry> = {
     description: "Compare full-arch dental implant estimates in Hamilton, NJ. Ask about surgery, sedation, temporary teeth, the final bridge and ongoing maintenance.",
   },
   "/all-on-4-vs-all-on-6": {
-    title: "All-on-4 vs All-on-6 vs Zygomatic: How to Choose | NJ Prosthodontist",
+    title: "All-on-4 vs All-on-6 and Zygomatic Implants | Hamilton, NJ",
     description:
-      "When four implants is enough, when you need six, and when zygomatic implants are the right answer. An honest comparison from a board-certified prosthodontist.",
+      "Compare full-arch treatment plans with Dr. Akshay Parmar in Hamilton, NJ. Learn how to review the proposed bridge, surgery and what each estimate includes.",
   },
 
   // Anterior aesthetics
@@ -149,7 +149,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   "/failed-dental-implant-revision": {
     title: "Failed Dental Implant Second Opinion | Hamilton, NJ",
     description:
-      "See Dr. Akshay Parmar in Hamilton for a dental implant second opinion. Learn what to bring, how he checks your implant and which parts may be saved.",
+      "Loose implant crown or a full-arch bridge that no longer fits? Ask Dr. Akshay Parmar in Hamilton, NJ about a paid second opinion and what may be kept.",
   },
   "/prosthodontist-vs-oral-surgeon": {
     title: "Prosthodontist vs Oral Surgeon vs Periodontist for Implants",
