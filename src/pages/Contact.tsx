@@ -24,11 +24,15 @@ export default function Contact() {
             </div>
             <a className="inline-flex min-h-12 items-center rounded-sm bg-navy px-6 text-sm text-white" href="tel:+16095851616">Call (609) 585-1616 for an exam</a>
           </div>
+          <div className="mb-7 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm text-navy">
+            <a href="/dental-second-opinion-hamilton-nj/" className="inline-flex min-h-11 items-center underline underline-offset-4">Need existing work checked?</a>
+            <a href="/refer-a-patient/" className="inline-flex min-h-11 items-center underline underline-offset-4">Refer a patient</a>
+          </div>
           <div className="grid items-start gap-6 lg:grid-cols-[1.3fr_1fr]">
             <section id="consultation-request" style={{scrollMarginTop:"9rem"}} aria-labelledby="consultation-request-heading" className="mx-auto w-full max-w-xl">
               <p className="mb-2 font-body text-sm text-charcoal-light">Dr. Akshay Parmar · Hamilton, NJ</p>
               <h2 id="consultation-request-heading" className="mb-3 font-display text-3xl text-navy">Paid specialist consultation</h2>
-              <p className="mb-4 text-sm leading-relaxed text-charcoal-light">For implants, complex restoration or a second opinion, request a specialist visit. Please confirm the fee and any imaging charges before booking. Enter contact details only.</p>
+              <p className="mb-4 text-sm leading-relaxed text-charcoal-light">For advanced implants, aesthetic dentistry, complex restoration, maxillofacial prosthetics or a second opinion, request a specialist visit. Please confirm the fee and any imaging charges before booking. Enter contact details only.</p>
               <InquiryForm
                 formType="Consultation Request"
                 pageSource="Hamilton Contact"

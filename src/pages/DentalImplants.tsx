@@ -1,13 +1,12 @@
+import { AdvancedIntro } from "@/components/SpecialistIntros";
 import PatientVoice from "@/components/PatientVoice";
 import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import dentureBefore from "@/assets/case5-before.png";
 import dentureAfter from "@/assets/case5-after.png";
-import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
-import PageHero from "@/components/PageHero";
 import PageFooter from "@/components/PageFooter";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import TreatmentJourney from "@/components/TreatmentJourney";
@@ -72,24 +71,8 @@ const DentalImplants = () => {
     <main className="bg-background">
       <SiteNavigation />
 
-      <PageHero
-        subtitle="Board-Certified Prosthodontist · Hamilton Township, NJ"
-        title="Advanced Implants"
-        titleItalic="in Hamilton Township"
-        paragraphs={[
-          "Dr. Akshay Parmar plans the final tooth or full arch before placing dental implants. Surgery and restoration take place in our Hamilton office.",
-          "In selected cases, an implant can be placed the day a tooth is removed. Whether a temporary tooth can be attached that day is a separate decision.",
-        ]}
-      >
-        <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 font-body text-sm underline underline-offset-4">
-          <Link to="/immediate-implant-rehabilitation/">Immediate implants</Link>
-          <Link to="/full-arch-implants-new-jersey/">Full-arch treatment</Link>
-          <Link to="/failed-dental-implant-revision/">Implant revision</Link>
-        </div>
-        <ConsultationLink className="mt-6" />
-      </PageHero>
+      <AdvancedIntro/>
 
-      <div className="bg-navy px-5 py-6 text-center text-white">Already have an implant? <Link className="text-gold underline" to="/implant-restoration-hamilton-nj/">Explore crown and bridge repair</Link></div>
       <TreatmentCasePreview
         title="Implants to stabilize a loose denture"
         photos={[

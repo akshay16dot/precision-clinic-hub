@@ -1,3 +1,6 @@
+import CareReview from "@/components/CareReview";
+import RoutineVisit from "@/components/RoutineVisit";
+import RestorativeCare from "@/components/RestorativeCare";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Phone } from "lucide-react";
 import { usePageSEO } from "@/hooks/usePageSEO";
@@ -10,6 +13,15 @@ import { practiceLocations } from "@/data/practiceLocations";
 export default function HamiltonCare({guide:g}:{guide:CareGuide}) {
   usePageSEO({title:g.title,description:g.description,path:"/"+g.slug});
   const office=practiceLocations[0];
+  if (g.slug === "dental-exams-hamilton-nj") return <RoutineVisit guide={g}/>;
+  const implant = g.slug === "implant-restoration-hamilton-nj";
+  if (implant || g.slug === "dental-second-opinion-hamilton-nj") {
+    return <CareReview key={g.slug} guide={g} implant={implant}/>;
+  }
+  const filling = g.slug === "tooth-colored-fillings-hamilton-nj";
+  if (filling || g.slug === "dental-crowns-bridges-hamilton-nj") {
+    return <RestorativeCare key={g.slug} guide={g} filling={filling}/>;
+  }
   return <main className="bg-background text-navy">
     <SiteNavigation/>
     <section className="bg-navy text-white">

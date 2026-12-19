@@ -1,13 +1,12 @@
+import { ArchIntro } from "@/components/SpecialistIntros";
 import PatientVoice from "@/components/PatientVoice";
 import HamiltonVisit from "@/components/HamiltonVisit";
 import TreatmentCasePreview from "@/components/TreatmentCasePreview";
 import smileBefore from "@/assets/all-on-four-smile-before.webp";
 import smileAfter from "@/assets/all-on-four-smile-after.webp";
-import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
-import PageHero from "@/components/PageHero";
 import PageFooter from "@/components/PageFooter";
 import { usePageSEO } from "@/hooks/usePageSEO";
 import TreatmentJourney from "@/components/TreatmentJourney";
@@ -15,7 +14,6 @@ import OneRoofCare from "@/components/OneRoofCare";
 import { fullArchJourney } from "@/data/treatmentGuides";
 import fullArchLeft from "@/assets/full-arch-left.png";
 import fullArchLower from "@/assets/full-arch-lower.png";
-import fullArchFeature from "@/assets/full-arch-restoration-feature.webp";
 import outcome1Before from "@/assets/outcome-1-before.png";
 import outcome1After from "@/assets/outcome-1-after.png";
 import outcome2Before from "@/assets/outcome-2-before.png";
@@ -70,24 +68,14 @@ const fadeUp = {
 const FullArchImplants = () => {
   usePageSEO({
     title: "All-on-4 & Full-Arch Implants Under One Roof | Hamilton NJ",
-    description: "All-on-4 and All-on-X full-arch implants coordinated under one roof by a board-certified prosthodontist, from surgery and same-day provisional teeth through the final bridge and maintenance.",
+    description: "Explore All-on-4 and All-on-X in Hamilton, NJ. Ask Dr. Parmar about surgery, temporary teeth, a final bridge or checking an existing full arch.",
   });
 
   return (
     <main className="bg-background">
       <SiteNavigation />
 
-      <PageHero
-        subtitle="Board-Certified Prosthodontist · Hamilton Township, NJ"
-        title="Full-Arch Dental Implants"
-        titleItalic="All-on-4 & All-on-X"
-        paragraphs={[
-          "All-on-4, All-on-6 and All-on-X replace a full row of teeth with a fixed bridge supported by dental implants.",
-          "Dr. Akshay Parmar coordinates care with the treating team in Hamilton, from planning through follow-up. Some patients can receive temporary teeth on the day of surgery.",
-        ]}
-      >
-        <ConsultationLink className="mt-6" />
-      </PageHero>
+      <ArchIntro/>
 
       <TreatmentCasePreview
         title="From dentures to fixed All-on-4 teeth"
@@ -98,15 +86,6 @@ const FullArchImplants = () => {
         caption="This patient switched from removable dentures to a fixed bridge. The new teeth stay in place for daily brushing."
         to="/clinical-cases#all-on-4-from-dentures"
       />
-
-      <div className="px-5 sm:px-6">
-        <figure className="mx-auto mb-8 max-w-3xl overflow-hidden rounded-sm border border-divider">
-          <img src={fullArchFeature} alt="Front view of an All-on-X implant bridge on a reflective surface" width="1440" height="960" className="aspect-[2/1] w-full bg-black object-cover object-top" />
-          <figcaption className="bg-background px-4 py-3 text-sm text-navy">
-            <a href="/clinical-cases/#featured-cases" className="underline underline-offset-4">See full-arch treatment cases</a>
-          </figcaption>
-        </figure>
-      </div>
 
       <OneRoofCare compact />
 

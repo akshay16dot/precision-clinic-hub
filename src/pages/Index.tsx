@@ -13,7 +13,7 @@ import { usePageSEO } from "@/hooks/usePageSEO";
 const Index = () => {
   usePageSEO({
     title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
-    description: "Dental exams, advanced implants, full-arch reconstruction and maxillofacial prosthetics after cancer treatment with Dr. Akshay Parmar in Hamilton, NJ.",
+    description: "General dentistry, veneers, advanced implants, All-on-4, second opinions and maxillofacial prosthetics with Dr. Akshay Parmar in Hamilton, NJ.",
   });
 
   return (

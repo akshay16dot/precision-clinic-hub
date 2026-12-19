@@ -22,7 +22,7 @@ const groups = [
     ["All-on-4 & Full-Arch Care", "full-arch-implants-new-jersey"],
     ["All-on-4 Costs", "all-on-4-cost-new-jersey"],
     ["All-on-4 vs All-on-6", "all-on-4-vs-all-on-6"],
-    ["Implant Crowns & Bridge Repair", "implant-restoration-hamilton-nj"],
+    ["Implant & Full-Arch Repairs", "implant-restoration-hamilton-nj"],
     ["Failed Implants & Revision", "failed-dental-implant-revision"],
     ["Choosing a Specialist", "prosthodontist-vs-oral-surgeon"],
   ]],
@@ -30,7 +30,7 @@ const groups = [
     ["Crowns & Bridges", "dental-crowns-bridges-hamilton-nj"],
     ["Worn Teeth & Bite Restoration", "tooth-wear-rehabilitation"],
     ["Full-Mouth Reconstruction", "full-mouth-reconstruction-new-jersey"],
-    ["Dental Second Opinions", "dental-second-opinion-hamilton-nj"],
+    ["Existing Work & Second Opinions", "dental-second-opinion-hamilton-nj"],
   ]],
   ["Aesthetic Dentistry", [
     ["Porcelain Veneers", "veneers-aesthetic-reconstruction"],
@@ -56,7 +56,7 @@ const groups = [
   ["New Patients", [
     ["Plan Your First Visit", "new-patients-hamilton-nj"],
     ["Choose Your Appointment", "contact"],
-    ["Dental Second Opinions", "dental-second-opinion-hamilton-nj"],
+    ["Existing Work & Second Opinions", "dental-second-opinion-hamilton-nj"],
     ["Patient Questions", "patient-questions"],
     ["Virtual Consultation", "virtual-consultation"],
     ["Clinical Self-Assessment", "clinical-assessment"],

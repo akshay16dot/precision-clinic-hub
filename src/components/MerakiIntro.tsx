@@ -1,27 +1,29 @@
-import { useEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 
 /**
  * Brief Meraki curtain: the m draws itself, the implant settles, then it lifts.
- * About 1.6s on first load and 1s between pages. Pure CSS timing, so it always clears,
+ * About 1.3s on first load and 0.7s between pages. Pure CSS timing, so it always clears,
  * even before scripts run. Skipped entirely for people who reduce motion.
  */
 const MerakiIntro = () => {
-  const { pathname } = useLocation();
-  const first = useRef(true);
-  const [shown, setShown] = useState<{ key: string; quick: boolean } | null>({ key: pathname, quick: false });
+  const { pathname, hash } = useLocation();
+  const previous = useRef(pathname);
+  const [shown, setShown] = useState<{ key: string; quick: boolean } | null>(null);
 
-  useEffect(() => {
-    if (first.current) {
-      first.current = false;
-    } else {
-      setShown({ key: pathname, quick: true });
+  useLayoutEffect(() => {
+    const quick = previous.current !== pathname;
+    previous.current = pathname;
+    if (hash || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
+      setShown(null);
+      return;
     }
-    const t = setTimeout(() => setShown(null), 1700);
-    return () => clearTimeout(t);
-  }, [pathname]);
+    setShown({ key: pathname, quick });
+    const t = window.setTimeout(() => setShown(null), quick ? 760 : 1350);
+    return () => window.clearTimeout(t);
+  }, [pathname, hash]);
 
-  if (!shown || pathname === "/" || /^\/contact\/?$/.test(pathname)) return null;
+  if (!shown) return null;
   return (
     <div key={shown.key} aria-hidden="true" className={`meraki-intro${shown.quick ? " meraki-intro--quick" : ""}`}>
       <div className="meraki-intro__inner">

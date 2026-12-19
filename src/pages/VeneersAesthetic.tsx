@@ -1,11 +1,10 @@
 import PatientVoice from "@/components/PatientVoice";
 import HamiltonVisit from "@/components/HamiltonVisit";
-import TreatmentCasePreview from "@/components/TreatmentCasePreview";
+import CaseGallery from "@/components/CaseGallery";
 import veneersBefore from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-before.webp";
 import veneersAfter from "@/assets/clinical-portfolio/veneers-crowns-intrinsic-staining-after.webp";
 import ConsultationLink from "@/components/ConsultationLink";
 import { motion } from "framer-motion";
-import { useState, useRef } from "react";
 import { Link } from "react-router-dom";
 import SiteNavigation from "@/components/SiteNavigation";
 import PageFooter from "@/components/PageFooter";
@@ -21,57 +20,6 @@ const fadeUp = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true, margin: "-80px" },
-};
-
-/* ─── Before / After Slider ─── */
-const CompareSlider = ({ before, after, label }: { before: string; after: string; label: string }) => {
-  const [pos, setPos] = useState(50);
-  const containerRef = useRef<HTMLDivElement>(null);
-  const dragging = useRef(false);
-
-  const update = (clientX: number) => {
-    if (!containerRef.current) return;
-    const rect = containerRef.current.getBoundingClientRect();
-    const pct = Math.max(0, Math.min(100, ((clientX - rect.left) / rect.width) * 100));
-    setPos(pct);
-  };
-
-  const onPointerDown = () => { dragging.current = true; };
-  const onPointerUp = () => { dragging.current = false; };
-  const onPointerMove = (e: React.PointerEvent) => { if (dragging.current) update(e.clientX); };
-
-  return (
-    <div className="text-center">
-      <div
-        ref={containerRef}
-        className="relative aspect-[4/3] overflow-hidden cursor-ew-resize select-none touch-none"
-        onPointerDown={onPointerDown}
-        onPointerUp={onPointerUp}
-        onPointerLeave={onPointerUp}
-        onPointerMove={onPointerMove}
-        onClick={(e) => update(e.clientX)}
-      >
-        {/* After (full) */}
-        <img src={after} alt="After treatment" className="absolute inset-0 w-full h-full object-cover" />
-        {/* Before (clipped) */}
-        <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-          <img src={before} alt="Before treatment" className="w-full h-full object-cover" />
-        </div>
-        {/* Divider */}
-        <div className="absolute top-0 bottom-0 w-px bg-white/80" style={{ left: `${pos}%` }} />
-        <div
-          className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-9 h-9 rounded-full bg-white/90 shadow-lg flex items-center justify-center"
-          style={{ left: `${pos}%` }}
-        >
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5 3L2 8l3 5M11 3l3 5-3 5" stroke="hsl(215 35% 20%)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
-        </div>
-        {/* Labels */}
-        <span className="absolute top-4 left-4 bg-navy/90 px-2 py-1 font-body text-xs tracking-[0.12em] uppercase text-white">Before</span>
-        <span className="absolute top-4 right-4 bg-navy/90 px-2 py-1 font-body text-xs tracking-[0.12em] uppercase text-white">After</span>
-      </div>
-      <p className="font-body text-xs text-charcoal-light font-light mt-4 tracking-wide">{label}</p>
-    </div>
-  );
 };
 
 /* ─── Section helpers ─── */
@@ -93,61 +41,23 @@ const VeneersAesthetic = () => {
     <main className="bg-background">
       <SiteNavigation />
 
-      {/* ═══════ HERO ═══════ */}
-      <section className="relative hero-min-h overflow-hidden">
-        <div className="grid grid-cols-1 lg:grid-cols-12 hero-min-h">
-          {/* Right: Text */}
-          <div className="flex items-center px-5 py-8 sm:px-8 md:px-12 lg:col-span-7 lg:px-14 lg:py-12 xl:px-20">
-            <motion.div
-              initial={{ opacity: 0, y: 25 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 1, delay: 0.5 }}
-              className="max-w-lg"
-            >
-              <p className="font-body text-xs tracking-[0.12em] uppercase text-brass mb-6">
-                Board-Certified Prosthodontist · Hamilton Township, NJ
-              </p>
-
-              <h1 className="font-display text-4xl md:text-5xl lg:text-[3.5rem] xl:text-6xl font-light tracking-tight text-navy leading-[1.08] mb-8">
-                Porcelain Veneers
-                <br />
-                <span className="italic font-light">and Smile Design</span>
-              </h1>
-
-              <div className="w-10 h-px bg-navy mb-8" />
-
-              <p className="font-body text-sm md:text-[15px] text-charcoal-light font-light leading-[1.85] mb-4">
-                Custom porcelain veneers can change the shape, size, or color of teeth. Dr. Parmar checks your bite and tooth condition before recommending treatment.
-              </p>
-
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-                <ConsultationLink />
-                <a href="#transformations" className="inline-block px-9 py-4 border border-divider text-navy font-body text-xs tracking-[0.12em] uppercase transition-all duration-300 hover:border-navy">
-                  View Smile Transformations
-                </a>
-              </div>
-            </motion.div>
+      <section className="meraki-arrival mx-auto grid max-w-[1480px] items-center gap-y-6 px-5 py-8 sm:px-10 lg:grid-cols-[1.55fr_1fr] lg:gap-x-[5vw] lg:px-[5vw] lg:py-14">
+        <div className="lg:col-start-2 lg:row-start-1 lg:self-end">
+          <p className="font-body text-xs tracking-[0.15em] uppercase text-brass">Aesthetic dentistry · Hamilton, NJ</p>
+          <h1 className="mt-5 font-display text-[clamp(2.5rem,4.4vw,4.6rem)] font-light leading-[1.04] text-navy">Porcelain Veneers <em className="block">and Smile Design</em></h1>
+        </div>
+        <div className="min-w-0 lg:col-start-1 lg:row-span-2 lg:row-start-1">
+          <CaseGallery portrait before={veneersBefore} after={veneersAfter}
+            label="Veneers and crowns on the front teeth. Select either photo to enlarge it and switch views. Individual results vary."/>
+          <Link className="inline-flex min-h-11 items-center text-sm text-navy underline underline-offset-4" to="/clinical-cases#veneers-crowns-intrinsic-staining">View the full case</Link>
+        </div>
+        <div className="lg:col-start-2 lg:row-start-2 lg:self-start">
+          <p className="max-w-lg font-body text-base leading-relaxed text-charcoal-light">Custom porcelain veneers can change the shape, size or color of teeth. Dr. Parmar, a board-certified prosthodontist, checks your bite and the condition of each tooth before recommending treatment.</p>
+          <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2">
+            <ConsultationLink/>
+            <a href="#transformations" className="inline-flex min-h-11 items-center text-sm text-navy underline underline-offset-4">See more smiles</a>
+            <Link to="/dental-second-opinion-hamilton-nj/" className="inline-flex min-h-11 items-center text-sm text-navy underline underline-offset-4">Have existing veneers checked</Link>
           </div>
-          {/* Patient case */}
-          <div className="relative flex items-center justify-center lg:order-first lg:col-span-5 lg:min-h-full lg:px-4">
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 1.2, delay: 0.1 }}
-              className="w-full max-w-md"
-            >
-              <TreatmentCasePreview
-                title="Veneers and crowns on the front teeth"
-                photos={[
-                  { src: veneersBefore, alt: "Front teeth before veneers and crowns", label: "Before" },
-                  { src: veneersAfter, alt: "Front teeth after veneers and crowns", label: "After" },
-                ]}
-                caption="Some front teeth were discolored or out of line. Dr. Parmar used veneers on some teeth and crowns on others to bring the smile together."
-                to="/clinical-cases#veneers-crowns-intrinsic-staining"
-              />
-            </motion.div>
-          </div>
-
         </div>
       </section>
 
@@ -221,19 +131,19 @@ const VeneersAesthetic = () => {
       </section>
 
       {/* ═══════ SMILE TRANSFORMATIONS ═══════ */}
-      <section id="transformations" className="py-24 md:py-32 px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 95%) 0%, hsl(40 12% 93%) 100%)" }}>
-        <div className="luxury-container max-w-4xl">
+      <section id="transformations" className="scroll-mt-20 py-16 md:py-32 px-6 md:px-8" style={{ background: "linear-gradient(180deg, hsl(40 10% 95%) 0%, hsl(40 12% 93%) 100%)" }}>
+        <div className="luxury-container max-w-7xl">
           <motion.div {...fadeUp} transition={{ duration: 0.8 }} className="text-center mb-16">
-            <SectionLabel>Clinical Outcomes</SectionLabel>
+            <SectionLabel>Clinical outcomes · Individual results vary</SectionLabel>
             <SectionTitle>Smile <span className="italic">Transformations</span></SectionTitle>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-10">
             <motion.div {...fadeUp} transition={{ duration: 0.7 }}>
-              <CompareSlider before={case1Before} after={case1After} label="Conservative veneer-based reconstruction designed to improve symmetry, proportion, and smile harmony." />
+              <CaseGallery before={case1Before} after={case1After} label="Conservative veneer-based reconstruction designed to improve symmetry, proportion, and smile harmony." />
             </motion.div>
             <motion.div {...fadeUp} transition={{ duration: 0.7, delay: 0.15 }}>
-              <CompareSlider before={case2Before} after={case2After} label="Conservative veneer-based reconstruction restoring natural form, alignment, and tissue harmony." />
+              <CaseGallery before={case2Before} after={case2After} label="Conservative veneer-based reconstruction restoring natural form, alignment, and tissue harmony." />
             </motion.div>
           </div>
         </div>

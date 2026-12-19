@@ -34,7 +34,7 @@ type SeoEntry = { title: string; description: string };
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
     title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
-    description: "Dental exams, advanced implants, full-arch reconstruction and maxillofacial prosthetics after cancer treatment with Dr. Akshay Parmar in Hamilton, NJ.",
+    description: "General dentistry, veneers, advanced implants, All-on-4, second opinions and maxillofacial prosthetics with Dr. Akshay Parmar in Hamilton, NJ.",
   },
   "/about": {
     title: "About Dr. Akshay Parmar | Board-Certified Prosthodontist",
@@ -51,13 +51,12 @@ const PAGE_SEO: Record<string, SeoEntry> = {
     description: "Explore immediate dental implants, full-arch treatment and implant revision with Dr. Akshay Parmar in Hamilton, NJ. Surgery and restoration in one office.",
   },
   "/full-arch-implants-new-jersey": {
-    title: "All-on-4 & All-on-X Implants in Hamilton Township, NJ",
-    description: "Explore fixed full-arch teeth with All-on-4 and All-on-X dental implants. See board-certified prosthodontist Dr. Akshay Parmar in Hamilton Township, NJ.",
+    title: "All-on-4 & All-on-X Dental Implants | Hamilton, NJ",
+    description: "Explore full-arch treatment with Dr. Parmar in Hamilton, NJ. Learn about temporary teeth, the final bridge and care for an existing All-on-4 bridge.",
   },
   "/immediate-implant-rehabilitation": {
-    title: "Same-Day Dental Implants & Temporary Teeth | Hamilton, NJ",
-    description:
-      "Can you get a temporary tooth the day your implant is placed? Dr. Parmar explains when this is possible and how healing affects your final tooth.",
+    title: "Immediate Dental Implants in Hamilton, NJ | Meraki",
+    description: "Can you have an implant placed when a tooth comes out? Learn how Dr. Parmar evaluates immediate placement and same-day temporary teeth in Hamilton, NJ.",
   },
   "/full-mouth-reconstruction-new-jersey": {
     title: "Full-Mouth Reconstruction & Rehabilitation | Hamilton, NJ",
@@ -71,13 +70,12 @@ const PAGE_SEO: Record<string, SeoEntry> = {
       "Severe wear, erosion and collapsed bite. Recovering lost vertical dimension with restorations planned around how your jaw actually works.",
   },
   "/veneers-aesthetic-reconstruction": {
-    title: "Porcelain Veneers in Hamilton Township, NJ | Dr. Akshay Parmar",
-    description: "Considering porcelain veneers in Hamilton Township, NJ? See a before-and-after case and learn how Dr. Akshay Parmar evaluates your smile, teeth, and bite.",
+    title: "Porcelain Veneers in Hamilton, NJ | Dr. Akshay Parmar",
+    description: "Explore porcelain veneers and smile design with Dr. Parmar in Hamilton, NJ. Compare before and after photos or request a review of existing veneers.",
   },
   "/maxillofacial-rehabilitation": {
-    title: "Maxillofacial Prosthodontics, Oral Cancer Care | NJ",
-    description:
-      "Dr. Akshay Parmar offers intraoral prostheses, obturators, implant reconstruction and facial prostheses after cancer treatment or injury in Hamilton, NJ.",
+    title: "Maxillofacial Prosthetics in Hamilton, NJ | Dr. Parmar",
+    description: "Oral and facial prostheses after cancer surgery or injury. Contact Meraki for obturators, jaw rehabilitation, fit reviews or clinician referrals.",
   },
   "/smile-design": {
     title: "Digital Smile Design | Hamilton Township, NJ Prosthodontist",
@@ -117,9 +115,8 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   // Full-arch commercial cluster. The cost page is the highest-intent query in
   // this market and currently has no authoritative local answer.
   "/all-on-4-cost-new-jersey": {
-    title: "All-on-4 Cost in New Jersey: An Honest Breakdown | Prosthodontist",
-    description:
-      "What All-on-4 actually costs in New Jersey, what drives the price from $15,000 to $40,000 per arch, and why quotes differ so widely.",
+    title: "All-on-4 Cost in New Jersey | Comparing Estimates | Meraki",
+    description: "Compare full-arch dental implant estimates in Hamilton, NJ. Ask about surgery, sedation, temporary teeth, the final bridge and ongoing maintenance.",
   },
   "/all-on-4-vs-all-on-6": {
     title: "All-on-4 vs All-on-6 vs Zygomatic: How to Choose | NJ Prosthodontist",
