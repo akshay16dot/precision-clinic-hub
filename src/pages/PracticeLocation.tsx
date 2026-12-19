@@ -11,7 +11,7 @@ const treatments = [
 
 export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
  const location = practiceLocations.find(item => item.slug === slug)!;
- usePageSEO({ title: `Dr. Akshay Parmar | Prosthodontist in ${location.city}, NJ`, description: `See Dr. Akshay Parmar, board-certified prosthodontist, at ${location.address} in ${location.city}, NJ. By appointment only. Call ${location.phone}.` });
+ usePageSEO({ title: `Dental Exams & Prosthodontics in ${location.city}, NJ | Meraki`, description: `Call ${location.phone} for a dental exam or a paid specialist visit with Dr. Akshay Parmar at ${location.address}, ${location.city}, NJ. Ask about cleaning availability.` });
  return <main className="bg-background"><SiteNavigation />
   <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24"><div className="luxury-container max-w-5xl">
    <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">Choose an appointment</Link>
@@ -23,6 +23,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
      <p>Dr. Parmar’s clinical work includes advanced implants, full-arch rehabilitation, veneers, full-mouth reconstruction and maxillofacial prosthetics. An evaluation establishes the appropriate treatment, setting and sequence for your individual needs.</p>
      <h2 className="font-display text-3xl text-navy">Planning your visit</h2>
      <p>Visits are by appointment. For a <Link to="/dental-exams-hamilton-nj/" className="underline">routine dental exam</Link>, call and ask about available times. Check cleaning availability separately.</p>
+     <p>Coming in for a chipped tooth or an old filling? Explore <Link className="underline" to="/tooth-colored-fillings-hamilton-nj/">tooth-colored fillings</Link> and <Link className="underline" to="/dental-crowns-bridges-hamilton-nj/">crowns and bridges</Link>.</p>
      <p>For a specialist opinion, ask for Dr. Akshay Parmar. The practice will confirm his next available appointment and any records to bring. This is a paid specialist visit. Please confirm the fee and what it includes before booking. Financing is available through CareCredit and Cherry.</p>
      <div className="flex flex-wrap gap-5 text-navy underline underline-offset-4"><Link to="/about">About Dr. Parmar</Link><Link to="/clinical-cases">Explore clinical work</Link><Link to="/patient-questions">Patient questions</Link></div>
     </div>
@@ -30,8 +31,8 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
      <h2 className="font-display text-3xl font-light text-navy">{location.city}, New Jersey</h2>
      <p className="font-body text-sm text-charcoal-light leading-relaxed my-5">{location.address}<br />{location.locality}</p>
      <a href={location.telephone} className="block bg-navy text-primary-foreground text-center py-4 px-4 font-body text-sm hover:bg-navy/90">Call {location.phone}</a>
-     <p className="font-body text-xs text-charcoal-light my-4">Tell us whether you need an exam or a paid specialist visit.</p>
-     <div className="flex flex-wrap gap-5 font-body text-sm text-navy underline underline-offset-4"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address}, ${location.locality}`)}`} target="_blank" rel="noopener noreferrer">Directions</a></div>
+     <p className="font-body text-xs text-charcoal-light my-4">Ask for a routine exam or a paid specialist visit. Please confirm cleaning availability separately.</p>
+     <div className="flex flex-wrap gap-5 font-body text-sm text-navy underline underline-offset-4"><Link to="/dental-exams-hamilton-nj/" className="inline-flex min-h-11 items-center">Exam details</Link><Link to="/contact/#consultation-request" className="inline-flex min-h-11 items-center">Paid specialist visit</Link><a className="inline-flex min-h-11 items-center" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address}, ${location.locality}`)}`} target="_blank" rel="noopener noreferrer">Directions</a></div>
     </aside>
    </div>
   </div></section>

@@ -27,7 +27,7 @@ const SmileDesign = () => {
   usePageSEO({
     title: "Digital Smile Design | Hamilton Township, NJ Prosthodontist",
     description:
-      "Facially driven digital smile design: how the result is planned, tested in your own mouth and approved before any tooth is touched. Board-certified prosthodontist in NJ.",
+      "Explore smile design with Dr. Akshay Parmar in Hamilton, NJ. See a veneers and crowns example or ask about reviewing existing dental work.",
   });
 
   return (
@@ -36,7 +36,12 @@ const SmileDesign = () => {
       title="See the result first."
       titleItalic="Then decide."
       standfirst="Smile design is a planning method, not a treatment. It establishes what the finished result should look like, tests it in your own mouth, and only then determines what treatment is actually needed to get there. Frequently that turns out to be less than expected."
+      actionLabel="Request a paid smile design consultation"
     >
+      <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-7 px-6 pb-7 text-center font-body text-sm text-navy">
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/veneers-aesthetic-reconstruction/">See veneers and crowns before and after</a>
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/dental-second-opinion-hamilton-nj/">Have existing dental work checked</a>
+      </div>
       {/* Process imagery */}
       <section className="py-14 md:py-20" style={{ background: "linear-gradient(180deg, hsl(40 12% 95%) 0%, hsl(40 15% 96.5%) 100%)" }}>
         <div className="luxury-container px-6 md:px-8">

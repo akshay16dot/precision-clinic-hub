@@ -25,6 +25,10 @@ const OrbitalProsthesis = () => {
       titleItalic="after the eye and socket are removed"
       standfirst="A custom silicone prosthesis restoring the eye, eyelids and surrounding tissue after orbital exenteration, with a hand-painted iris matched to your remaining eye. Made by a fellowship-trained maxillofacial prosthodontist in New Jersey."
     >
+      <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-7 px-6 pb-7 text-center font-body text-sm text-navy">
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="tel:+16095851616">Call (609) 585-1616 about fit or follow-up</a>
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/refer-a-patient/">Referral instructions for clinicians</a>
+      </div>
       <Section eyebrow="First, an important distinction">
         <P>
           Two very different devices get called an eye prosthesis, and patients are

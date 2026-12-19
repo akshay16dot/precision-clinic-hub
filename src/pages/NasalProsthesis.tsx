@@ -25,6 +25,10 @@ const NasalProsthesis = () => {
       titleItalic="rebuilding what surgery removed"
       standfirst="A custom silicone nose, sculpted and hand-tinted to match your remaining skin, for patients who have lost part or all of the nose to cancer surgery, Mohs resection or trauma. Made and fitted by a fellowship-trained maxillofacial prosthodontist in Hamilton Township, New Jersey."
     >
+      <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-x-7 px-6 pb-7 text-center font-body text-sm text-navy">
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="tel:+16095851616">Call (609) 585-1616 about fit or follow-up</a>
+        <a className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-brass" href="/refer-a-patient/">Referral instructions for clinicians</a>
+      </div>
       <Section eyebrow="What it is">
         <P>
           A nasal prosthesis is a custom-made silicone replacement for the nose or part
