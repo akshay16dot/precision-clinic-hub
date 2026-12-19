@@ -19,6 +19,7 @@ const MaxfacStrip = () => (
         <Link to="/maxillofacial-rehabilitation" className="mt-3 inline-block py-3 font-body text-sm text-navy underline underline-offset-4">
           Explore oral and facial prosthetics
         </Link>
+        <Link to="/refer-a-patient/" className="block w-fit py-3 font-body text-sm font-semibold text-navy underline underline-offset-4">Refer a Patient</Link>
         <Link to="/clinical-cases/#lower-jaw-resection-overdenture" className="block w-fit py-3 font-body text-sm text-navy underline underline-offset-4">
           See an implant case after jaw reconstruction
         </Link>

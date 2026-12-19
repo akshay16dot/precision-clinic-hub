@@ -45,10 +45,11 @@ const PageFooter = () => {
             <p className="font-body text-xs tracking-[0.12em] uppercase text-primary-foreground/85 mb-4">
               Explore
             </p>
-            <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Dental Implants</Link>
+            <Link to="/dental-implants-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Advanced Implants</Link>
             <Link to="/full-arch-implants-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Full-Arch Rehabilitation</Link>
             <Link to="/full-mouth-reconstruction-new-jersey" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Aesthetic Dentistry</Link>
             <Link to="/maxillofacial-rehabilitation" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Maxillofacial Rehabilitation</Link>
+            <Link to="/refer-a-patient/" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Refer a Patient</Link>
             <Link to="/traveling-for-care" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">Travel from NJ, NYC, PA &amp; Maryland</Link>
             <Link to="/professional-education" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground tracking-wide transition-colors">STABLE Academy</Link>
             <Link to="/testimonials/" className="block font-body text-xs text-primary-foreground/85 hover:text-primary-foreground">Patient Reviews</Link>

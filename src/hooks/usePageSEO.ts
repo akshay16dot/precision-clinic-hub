@@ -34,7 +34,7 @@ type SeoEntry = { title: string; description: string };
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
     title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
-    description: "Routine dental exams, implants, full-mouth reconstruction and maxillofacial care in Hamilton, NJ with board-certified prosthodontist Dr. Akshay Parmar and team.",
+    description: "Dental exams, advanced implants, full-arch reconstruction and maxillofacial prosthetics after cancer treatment with Dr. Akshay Parmar in Hamilton, NJ.",
   },
   "/about": {
     title: "About Dr. Akshay Parmar | Board-Certified Prosthodontist",
@@ -47,8 +47,8 @@ const PAGE_SEO: Record<string, SeoEntry> = {
 
   // Service pages
   "/dental-implants-new-jersey": {
-    title: "Dental Implants in Hamilton Township, NJ | Dr. Akshay Parmar",
-    description: "Replace missing teeth with dental implants in Hamilton Township, NJ. Explore single-tooth implants, bridges, and implant dentures with Dr. Akshay Parmar.",
+    title: "Advanced Dental Implants & Full-Arch Care | Hamilton, NJ",
+    description: "Explore immediate dental implants, full-arch treatment and implant revision with Dr. Akshay Parmar in Hamilton, NJ. Surgery and restoration in one office.",
   },
   "/full-arch-implants-new-jersey": {
     title: "All-on-4 & All-on-X Implants in Hamilton Township, NJ",

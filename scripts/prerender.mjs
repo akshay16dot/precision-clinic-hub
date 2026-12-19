@@ -23,6 +23,7 @@ const ROUTES = [
   "/preventive-dental-care-hamilton-nj",
   "/about",
   "/meet-the-team",
+  "/refer-a-patient",
   "/contact",
   "/traveling-for-care",
   "/locations/hamilton",

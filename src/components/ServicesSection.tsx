@@ -10,8 +10,8 @@ import imgMaxfac from "@/assets/obturator-prosthesis.png";
 
 const coreServices = [
   {
-    title: "Dental Implants",
-    description: "Replace one or more missing teeth with implant-supported teeth.",
+    title: "Advanced Implants",
+    description: "Explore immediate placement, full-arch treatment and options for an existing implant.",
     link: "/dental-implants-new-jersey",
     icon: "01",
     img: imgImplants,
