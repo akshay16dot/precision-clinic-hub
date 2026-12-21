@@ -6,7 +6,7 @@ import { usePageSEO } from "@/hooks/usePageSEO";
 
 export default function Contact() {
   usePageSEO({
-    title: "Request a Consultation | Meraki, Hamilton, NJ",
+    title: "Meraki Prosthodontics | Hamilton, NJ Dental Appointments",
     description: "Request an appointment with Dr. Akshay Parmar in Hamilton, NJ. By appointment. Paid specialist visit. Confirm fees before booking. Call (609) 585-1616.",
   });
 
@@ -15,7 +15,7 @@ export default function Contact() {
       <SiteNavigation />
       <section className="px-5 pb-14 pt-8 sm:px-6 md:pb-24 md:pt-14">
         <div className="mx-auto max-w-5xl">
-          <p className="font-body text-xs uppercase tracking-[0.16em] text-brass">Meraki · Hamilton, NJ</p>
+          <p className="font-body text-xs uppercase tracking-[0.16em] text-brass">Meraki Prosthodontics · Hamilton, NJ</p>
           <h1 className="mt-3 font-display text-4xl font-light text-navy md:text-5xl">Choose your visit</h1>
           <p className="mt-3 font-body leading-relaxed text-navy">Unsure which visit to choose? <a className="underline underline-offset-4" href="tel:+16095851616">Call us</a> and tell us what you need in your own words.</p>
           <div className="mt-6 grid gap-3 text-navy md:grid-cols-2 md:gap-5">

@@ -26,6 +26,9 @@ for (const path of routes) {
     expect(container.querySelectorAll('h1').length).toBe(1);
     expect(titles.has(document.title)).toBe(false);
     titles.add(document.title);
+    expect(document.head.querySelector('meta[property="og:site_name"]')?.getAttribute('content')).toBe('Meraki Prosthodontics');
+    expect(container.querySelector('footer')?.textContent).toContain('Meraki Prosthodontics is a registered alternate name of House of Prosthodontics LLC.');
+    expect(container.querySelector('footer a[href="tel:+16095851616"]')).toBeTruthy();
     if(guides.some(g=>path==='/'+g.slug+'/')){
       for(const link of container.querySelectorAll('a[href^="/"]')){
         const dest=new URL(link.getAttribute('href')!,url).pathname.replace(/\/?$/, '/');

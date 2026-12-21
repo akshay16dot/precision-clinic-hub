@@ -14,12 +14,12 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
  usePageSEO({ title: `Dental Exams & Prosthodontics in ${location.city}, NJ | Meraki`, description: `Call ${location.phone} for a dental exam or a paid specialist visit with Dr. Akshay Parmar at ${location.address}, ${location.city}, NJ. Ask about cleaning availability.` });
  return <main className="bg-background"><SiteNavigation />
   <section className="px-6 pt-10 pb-16 md:pt-16 md:pb-24"><div className="luxury-container max-w-5xl">
-   <Link to="/contact" className="font-body text-xs text-navy underline underline-offset-4">Choose an appointment</Link>
+   <Link to="/contact/" className="font-body text-xs text-navy underline underline-offset-4">Choose an appointment</Link>
    <p className="font-body text-xs uppercase tracking-[0.12em] text-brass mt-8 mb-5">Board-certified prosthodontist · {location.city}, NJ</p>
    <h1 className="font-display text-4xl md:text-6xl font-light text-navy leading-tight">Dr. Akshay Parmar<br /><span className="italic">in {location.city}.</span></h1>
    <div className="grid gap-10 md:grid-cols-2 mt-8">
     <div className="font-body text-sm leading-relaxed text-charcoal-light space-y-6">
-     <p>Our office is in Hamilton, near Mercerville and Hamilton Square. If you’re coming from Robbinsville, Lawrenceville, West Windsor or Princeton, confirm the appointment type before traveling. <Link className="underline" to="/new-patients-hamilton-nj/">Plan a first visit</Link>.</p>
+     <p>Meraki Prosthodontics is in Hamilton, near Mercerville and Hamilton Square. If you’re coming from Robbinsville, Lawrenceville, West Windsor or Princeton, confirm the appointment type before traveling. <Link className="underline" to="/new-patients-hamilton-nj/">Plan a first visit</Link>.</p>
      <p>Dr. Parmar’s clinical work includes advanced implants, full-arch rehabilitation, veneers, full-mouth reconstruction and maxillofacial prosthetics. An evaluation establishes the appropriate treatment, setting and sequence for your individual needs.</p>
      <h2 className="font-display text-3xl text-navy">Planning your visit</h2>
      <p>Visits are by appointment. For a <Link to="/dental-exams-hamilton-nj/" className="underline">routine dental exam</Link>, call and ask about available times. Check cleaning availability separately.</p>

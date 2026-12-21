@@ -12,7 +12,7 @@ import { usePageSEO } from "@/hooks/usePageSEO";
 
 const Index = () => {
   usePageSEO({
-    title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
+    title: "Meraki Prosthodontics | Dr. Akshay Parmar in Hamilton, NJ",
     description: "Book a dental exam in Hamilton, NJ, or see Dr. Akshay Parmar for Advanced Implants, All-on-4, veneers, second opinions and maxillofacial prosthetics.",
   });
 
