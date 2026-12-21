@@ -26,14 +26,14 @@ interface PageSEO {
 }
 
 const BASE_URL = "https://drparmardds.com";
-const SITE_NAME = "Meraki, Dr. Akshay Parmar, Prosthodontist";
+const SITE_NAME = "Meraki Prosthodontics";
 const DEFAULT_IMAGE = "/og-image.png?v=3";
 
 type SeoEntry = { title: string; description: string };
 
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
-    title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
+    title: "Meraki Prosthodontics | Dr. Akshay Parmar in Hamilton, NJ",
     description: "Book a dental exam in Hamilton, NJ, or see Dr. Akshay Parmar for Advanced Implants, All-on-4, veneers, second opinions and maxillofacial prosthetics.",
   },
   "/about": {
@@ -41,7 +41,7 @@ const PAGE_SEO: Record<string, SeoEntry> = {
     description: "Explore Dr. Parmar’s training, credentials and treatment philosophy. Seeing patients in Hamilton, NJ.",
   },
   "/contact": {
-    title: "Dental Exams & Specialist Visits | Meraki, Hamilton, NJ",
+    title: "Meraki Prosthodontics | Hamilton, NJ Dental Appointments",
     description: "Call for a routine dental exam or request a paid specialist consultation with Dr. Akshay Parmar in Hamilton. Confirm fees and hygiene availability before booking.",
   },
 

@@ -11,12 +11,12 @@ export default function LocationCards({ showCallFirst = false }: { showCallFirst
   return <div className="mx-auto grid max-w-xl gap-5">
     {practiceLocations.map(location => <article key={location.slug} className="flex flex-col rounded-sm border border-divider bg-card p-4 text-left sm:p-8">
       <h2 className="font-display text-3xl sm:text-4xl font-light text-navy">{location.city}</h2>
-      <p className="mt-2 font-body text-sm text-charcoal">{location.practice}</p>
+      <p className="mt-2 font-body text-sm text-charcoal">Meraki Prosthodontics<br />{location.practice}</p>
       {showCallFirst && <CallOffice location={location} className="mt-3" />}
       <p className="mt-3 font-body text-sm leading-relaxed text-charcoal-light">{location.address}<br />{location.locality}</p>
       <p className="mb-4 mt-3 font-body text-sm text-navy"><span className="text-charcoal-light">By appointment only</span></p>
       {!showCallFirst && <CallOffice location={location} className="mt-auto" />}
-      <Link to={`/locations/${location.slug}`} className="mt-4 text-center font-body text-sm text-navy underline underline-offset-4">Directions &amp; visit details</Link>
+      <Link to={`/locations/${location.slug}/`} className="mt-4 text-center font-body text-sm text-navy underline underline-offset-4">Directions &amp; visit details</Link>
     </article>)}
   </div>;
 }
