@@ -34,7 +34,7 @@ type SeoEntry = { title: string; description: string };
 const PAGE_SEO: Record<string, SeoEntry> = {
   "/": {
     title: "Meraki | Dr. Akshay Parmar, Prosthodontist in Hamilton, NJ",
-    description: "General dentistry, veneers, advanced implants, All-on-4, second opinions and maxillofacial prosthetics with Dr. Akshay Parmar in Hamilton, NJ.",
+    description: "Book a dental exam in Hamilton, NJ, or see Dr. Akshay Parmar for Advanced Implants, All-on-4, veneers, second opinions and maxillofacial prosthetics.",
   },
   "/about": {
     title: "About Dr. Akshay Parmar | Board-Certified Prosthodontist",
@@ -52,16 +52,16 @@ const PAGE_SEO: Record<string, SeoEntry> = {
   },
   "/full-arch-implants-new-jersey": {
     title: "All-on-4 & All-on-X Dental Implants | Hamilton, NJ",
-    description: "Explore full-arch treatment with Dr. Parmar in Hamilton, NJ. Learn about temporary teeth, the final bridge and care for an existing All-on-4 bridge.",
+    description: "Considering All-on-4 or All-on-X in Hamilton, NJ? Learn which teeth may be saved, how a full-arch bridge works and when temporary teeth may be possible.",
   },
   "/immediate-implant-rehabilitation": {
     title: "Immediate Dental Implants in Hamilton, NJ | Meraki",
     description: "Can you have an implant placed when a tooth comes out? Learn how Dr. Parmar evaluates immediate placement and same-day temporary teeth in Hamilton, NJ.",
   },
   "/full-mouth-reconstruction-new-jersey": {
-    title: "Full-Mouth Reconstruction & Rehabilitation | Hamilton, NJ",
+    title: "Full-Mouth Rehabilitation & Reconstruction | Hamilton, NJ",
     description:
-      "Explore options for worn, broken or missing teeth with Dr. Akshay Parmar in Hamilton, NJ. Learn how a prosthodontist plans bite repair and staged treatment.",
+      "Which teeth can you keep? See how Dr. Parmar plans full-mouth rehabilitation for worn or missing teeth in Hamilton, NJ, from bite evaluation to final restorations.",
   },
   // Deconflicted from the page above: this one is bite and vertical dimension.
   "/tooth-wear-rehabilitation": {

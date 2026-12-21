@@ -17,6 +17,7 @@ export const guides: CareGuide[] = [
     heading: "Dental exams", accent: "& cleanings",
     intro: "You can come to Meraki for a checkup even if you have no concerns about your teeth. Call for a routine exam and let us know if you would also like a cleaning.",
     questions: [
+      ["What if it’s been years since my last visit?", "You don’t need to explain the gap. Start with what matters to you today. If you feel nervous, let us know before the exam and tell us what would help you feel more comfortable."],
       ["Can I have my teeth cleaned at the same visit?", "Ask when you call. A cleaning needs its own time on the schedule. The team will check availability and explain whether a separate hygiene visit may be needed."],
       ["What if I already have a dentist’s X-rays?", "Tell the team when they were taken. We can explain how to transfer them securely. Your dentist will review what is available and discuss whether any additional images are needed."],
       ["What will my visit cost?", "Meraki is a fee-for-service practice. Ask for the exam fee and separate estimates for X-rays and cleaning before booking. A specialist consultation is a different, paid appointment."],
@@ -28,14 +29,14 @@ export const guides: CareGuide[] = [
     slug: "new-patients-hamilton-nj", title: "New Dental Patients in Hamilton, NJ | Meraki Prosthodontics",
     description: "Plan a first visit to Meraki at 1544 Kuser Road, Suite C3. Choose a dental exam or a paid prosthodontic consultation with Dr. Akshay Parmar.",
     heading: "Your first visit", accent: "to Meraki",
-    intro: "A checkup and a specialist opinion need different amounts of time. Tell us what you want to get out of the visit so we can reserve the right appointment.",
+    intro: "New here? Call for a checkup or request a paid specialist visit. If you’re unsure, just tell us what prompted you to call.",
     questions: [
       ["I just need a checkup. What should I ask for?", "Ask for a new patient exam. If you would like a cleaning too, we will check hygiene availability separately. You do not need to request a specialist visit for a routine exam."],
       ["I already have a treatment plan. Where do I start?", "Ask for a paid second opinion with Dr. Parmar. The team will confirm the consultation fee and explain how to share the plan and any recent images securely."],
       ["What should I bring?", "Bring your questions, a list of current medications and any records the office has requested. If you wear a removable appliance you would like to discuss, bring it with you."],
       ["How does payment work?", "We are a fee-for-service practice. Before you book, ask what the appointment includes, what you may pay separately and how to check your own dental benefits."]
     ],
-    related: [["dental-exams-hamilton-nj","Exams & cleanings"],["dental-second-opinion-hamilton-nj","Second opinions"],["locations/hamilton","Directions to Suite C3"]]
+    related: [["dental-exams-hamilton-nj","My first dental exam"],["preventive-dental-care-hamilton-nj","Cleaning availability"],["dental-second-opinion-hamilton-nj","Second opinions"],["locations/hamilton","Directions to Suite C3"]]
   },
   {
     slug: "dental-crowns-bridges-hamilton-nj",title: "Dental Crowns & Bridges in Hamilton, NJ | Meraki",
@@ -82,11 +83,12 @@ export const guides: CareGuide[] = [
     ],related:[["failed-dental-implant-revision","Concerns about an implant"],["full-mouth-reconstruction-new-jersey","Full-mouth rehabilitation"],["prosthodontist-vs-oral-surgeon","Choosing a specialist"]]
   },
   {
-    slug:"preventive-dental-care-hamilton-nj",title:"Preventive Dental Care in Hamilton, NJ | Meraki",
-    description:"Plan dental follow-up in Hamilton for natural teeth, crowns, bridges and implants. Ask about exam timing and hygiene availability at Meraki.",
-    heading:"Caring for teeth",accent:"over time",
-    intro:"A good maintenance plan fits the teeth and restorations you have. Bring your questions about cleaning around a crown, bridge or implant to your next exam.",
+    slug:"preventive-dental-care-hamilton-nj",title:"Teeth Cleaning & Preventive Care in Hamilton, NJ | Meraki",
+    description:"Call Meraki in Hamilton, NJ to ask about teeth cleaning appointments, exam timing and ongoing care for natural teeth, crowns, bridges and implants.",
+    heading:"Teeth cleaning",accent:"& preventive care",
+    intro:"Due for a cleaning? Call our Hamilton office to check availability. If you’d also like an exam, ask whether both visits can happen on the same day.",
     questions:[
+      ["What should I ask when I call?", "Tell us whether you’re new to Meraki or returning for regular care. Ask when the next cleaning is available, whether an exam is needed and what each visit costs."],
       ["How often should I come back?", "Your dentist can recommend a schedule based on your gums, previous dental work and any changes since your last visit. Ask which appointments you should arrange before leaving."],
       ["What changes after a bridge or implant?", "Ask the team to show you how to reach the spaces around and under your restoration, and which tools suit its design."],
       ["Can I continue with my regular dentist?", "Tell us who already looks after your teeth. You can discuss which checks belong with your dentist and when a specialist review would be useful."]

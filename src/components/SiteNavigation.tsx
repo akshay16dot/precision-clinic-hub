@@ -11,7 +11,7 @@ const hamilton = practiceLocations[0];
 const groups = [
   ["General Dentistry", [
     ["Dental Exams & Cleanings", "dental-exams-hamilton-nj"],
-    ["Preventive Care", "preventive-dental-care-hamilton-nj"],
+    ["Teeth Cleaning & Prevention", "preventive-dental-care-hamilton-nj"],
     ["Tooth-Colored Fillings", "tooth-colored-fillings-hamilton-nj"],
     ["Your First Visit", "new-patients-hamilton-nj"],
   ]],
@@ -19,7 +19,7 @@ const groups = [
     ["Implant Surgery & Restoration", "dental-implants-new-jersey"],
     ["Immediate & Same-Day Implants", "immediate-implant-rehabilitation"],
     ["Front Tooth Implants", "front-tooth-implant-new-jersey"],
-    ["All-on-4 & Full-Arch Care", "full-arch-implants-new-jersey"],
+    ["All-on-4 & All-on-X", "full-arch-implants-new-jersey"],
     ["All-on-4 Costs", "all-on-4-cost-new-jersey"],
     ["All-on-4 vs All-on-6", "all-on-4-vs-all-on-6"],
     ["Implant & Full-Arch Repairs", "implant-restoration-hamilton-nj"],
@@ -29,7 +29,7 @@ const groups = [
   ["Restorative Dentistry", [
     ["Crowns & Bridges", "dental-crowns-bridges-hamilton-nj"],
     ["Worn Teeth & Bite Restoration", "tooth-wear-rehabilitation"],
-    ["Full-Mouth Reconstruction", "full-mouth-reconstruction-new-jersey"],
+    ["Full-Mouth Rehabilitation", "full-mouth-reconstruction-new-jersey"],
     ["Existing Work & Second Opinions", "dental-second-opinion-hamilton-nj"],
   ]],
   ["Aesthetic Dentistry", [

@@ -16,6 +16,7 @@ const call = <a className={route} href={office.telephone}><Phone size={15}/>Call
 export function AdvancedIntro() {
   const paths = [
     ["One tooth", "Immediate implant options", "/immediate-implant-rehabilitation/"],
+    ["Several worn or broken teeth", "Full-mouth rehabilitation", "/full-mouth-reconstruction-new-jersey/"],
     ["An entire upper or lower arch", "All-on-4 and All-on-X", "/full-arch-implants-new-jersey/"],
     ["A loose or chipped restoration", "Implant crown and bridge repair", "/implant-restoration-hamilton-nj/"],
     ["An implant that needs evaluation", "A second opinion on revision", "/failed-dental-implant-revision/"],
@@ -24,7 +25,8 @@ export function AdvancedIntro() {
     <div className="lg:col-start-1 lg:row-start-1">
       <p className={eyebrow+" text-brass"}>Surgery and restoration · Hamilton, NJ</p>
       <h1 className="mt-4 font-display text-[clamp(2.65rem,5vw,5.1rem)] font-light leading-[1.04]">Advanced Implants</h1>
-      <p className="mt-5 max-w-xl font-body leading-relaxed text-charcoal-light">Dr. Akshay Parmar, a board-certified prosthodontist, plans how your teeth will look, meet and function before surgery. Implant placement and restoration are available in our Hamilton office.</p>
+      <p className="mt-5 max-w-xl font-body leading-relaxed text-charcoal-light">Dr. Akshay Parmar, a board-certified prosthodontist, plans how your teeth will look, meet and function before surgery. We perform implant surgery and restore your teeth here in Hamilton. Ask about <Link className="underline underline-offset-4" to="/immediate-implant-rehabilitation/">immediate placement</Link>, when an implant is placed the day a tooth is removed.</p>
+      <p className="mt-3 max-w-xl text-sm leading-relaxed text-charcoal-light">Nitrous oxide is available on site. Sedation with an anesthesiologist is available by arrangement.</p>
       <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2"><ConsultationLink/>{call}</div>
     </div>
     <div className="lg:col-start-1 lg:row-start-2 lg:self-start">
@@ -55,6 +57,8 @@ export function ArchIntro() {
           <p className={eyebrow+" text-gold"}>Advanced Implants · Hamilton, NJ</p>
           <h1 className="mt-4 font-display text-[clamp(2.5rem,4.8vw,4.9rem)] font-light leading-[1.04]">Full-arch dental implants <em className="mt-2 block text-gold">All-on-4 &amp; All-on-X</em></h1>
           <p className="mt-5 max-w-lg leading-relaxed text-white/85">A fixed bridge can replace a full row of upper or lower teeth. Dr. Parmar plans the bridge, places the implants and restores your smile here in Hamilton.</p>
+          <p className="mt-3 max-w-lg text-sm leading-relaxed text-white/85">Can some teeth be saved? Ask how <Link className="text-gold underline underline-offset-4" to="/full-mouth-reconstruction-new-jersey/">full-mouth rehabilitation</Link> compares with replacing an entire arch.</p>
+          <p className="mt-3 max-w-lg text-sm leading-relaxed text-white/85">Nitrous oxide is available on site. Sedation with an anesthesiologist is available by arrangement.</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2"><ConsultationLink/>{call}</div>
           <div className="mt-2 flex flex-wrap gap-x-6">
           <Link className={route+" text-gold"} to="/all-on-4-cost-new-jersey/">Compare full-arch estimates <ArrowUpRight size={16}/></Link>

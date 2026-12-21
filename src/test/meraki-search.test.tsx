@@ -42,13 +42,42 @@ for (const path of routes) {
     if(path==='/maxillofacial-rehabilitation/' || path==='/'){
       expect(container.querySelector('section a[href="/refer-a-patient/"]')).toBeTruthy();
     }
+    if (['/dental-implants-new-jersey/', '/full-arch-implants-new-jersey/'].includes(path)) {
+      expect(container.textContent).toContain("Nitrous oxide is available on site.");
+      expect(container.textContent).toContain("Sedation with an anesthesiologist is available by arrangement.");
+    }
+    if (path === '/contact/') {
+      expect(container.textContent).toContain("Unsure which visit");
+      expect(container.querySelector('section[aria-labelledby="checkup"] a[href="tel:+16095851616"]')).toBeTruthy();
+      expect(container.querySelector('section[aria-labelledby="specialist"] a[href="#consultation-request"]')?.textContent).toContain("paid");
+      expect(container.querySelector('section[aria-labelledby="checkup"] form')).toBeNull();
+      expect(container.textContent).toContain("Nervous about calling?");
+    }
+    if (path === '/preventive-dental-care-hamilton-nj/') {
+      expect(document.title).toContain("Teeth Cleaning");
+      expect(container.querySelector('section a[href="tel:+16095851616"]')?.textContent).toContain("Call about a cleaning");
+      expect(container.querySelector('h1')?.parentElement?.textContent).toContain("check availability");
+    }
+    if (['/', '/dental-implants-new-jersey/', '/full-arch-implants-new-jersey/'].includes(path)) {
+      expect(container.querySelector('section a[href="/full-mouth-reconstruction-new-jersey/"]')).toBeTruthy();
+      if (path === '/') expect(container.querySelector('section a[href="/full-arch-implants-new-jersey/"]')?.textContent).toContain("All-on-X");
+    }
     if(path==='/dental-implants-new-jersey/'){
       expect(document.title).toContain('Advanced Dental Implants');
       expect(container.querySelector('h1')?.textContent).toContain('Advanced Implants');
       for(const slug of ['immediate-implant-rehabilitation','full-arch-implants-new-jersey','failed-dental-implant-revision'])
         expect(container.querySelector('main a[href="/'+slug+'/"]')).toBeTruthy();
     }
+    if (path === '/full-mouth-reconstruction-new-jersey/') {
+      expect(container.textContent).not.toContain('Provisional restorations are worn throughout');
+      expect(container.textContent).toContain('which temporary teeth you can wear');
+    }
     if(path==='/'){
+      const continuity = container.querySelector('aside[aria-label="Continuing care"]');
+      expect(continuity?.textContent).toContain("Dr. Joseph Randazzo");
+      expect(continuity?.textContent).toContain("January 5, 2027");
+      expect(continuity?.querySelector('a[href="tel:+16095851616"]')).toBeTruthy();
+      expect(continuity?.querySelector('img')).toBeNull();
       const care=container.querySelectorAll('nav[aria-label="Explore care"] a');
       expect(care).toHaveLength(4);
       for(const link of care) expect(routes).toContain(link.getAttribute('href'));

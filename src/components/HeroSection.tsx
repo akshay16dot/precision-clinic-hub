@@ -13,13 +13,18 @@ export default function HeroSection() {
           </h1>
           <p className="mt-5 font-body text-sm font-medium text-white">Dr. Akshay Parmar <span className="px-1 text-gold">·</span> Board-certified prosthodontist</p>
           <p className="mx-auto mt-3 max-w-md text-pretty font-body text-base leading-relaxed text-white/80 md:mx-0">
-            Schedule an exam, ask about cleanings, explore a change to your smile or get a second opinion on existing dental work.
+            It’s okay if it’s been years. Come in for a checkup or talk with Dr. Parmar about missing teeth, a worn bite or a smile you’d like to change.
           </p>
-          <p className="mt-4 max-w-xl text-balance font-body text-sm leading-relaxed text-gold">
-            Advanced Implants · All-on-4 · Maxillofacial Prosthetics
-          </p>
+          <div className="mx-auto mt-4 grid max-w-md grid-cols-2 gap-x-2 border-y border-white/20 py-1 font-body text-sm text-gold md:mx-0">
+            {[
+              ["/dental-implants-new-jersey/", "Advanced Implants"],
+              ["/full-arch-implants-new-jersey/", "All-on-4 & All-on-X"],
+              ["/full-mouth-reconstruction-new-jersey/", "Full-mouth rehabilitation"],
+              ["/maxillofacial-rehabilitation/", "Maxillofacial prosthetics"],
+            ].map(([to, label]) => <Link key={to} to={to} className="inline-flex min-h-11 items-center justify-center text-balance leading-snug underline-offset-4 hover:underline md:justify-start">{label}</Link>)}
+          </div>
           <div className="mt-6 flex flex-wrap justify-center gap-3 md:justify-start">
-            <Link className="inline-flex min-h-12 items-center justify-center rounded-sm border border-white/60 px-4 font-body text-sm font-medium text-white hover:bg-white/10 max-[440px]:w-full" to="/dental-exams-hamilton-nj/">Plan a Dental Exam</Link>
+            <Link className="inline-flex min-h-12 items-center justify-center rounded-sm border border-white/60 px-4 font-body text-sm font-medium text-white hover:bg-white/10 max-[440px]:w-full" to="/dental-exams-hamilton-nj/">Dental Exams & Cleanings</Link>
             <Link className="inline-flex min-h-12 items-center justify-center rounded-sm bg-moss px-4 font-body text-sm font-semibold text-navy hover:brightness-95 max-[440px]:w-full" to="/contact/#consultation-request">Request a Specialist Visit</Link>
           </div>
           <p className="mt-3 font-body text-[13px] text-balance leading-relaxed text-white/75">Specialist consultations are paid appointments.</p>
@@ -34,8 +39,8 @@ export default function HeroSection() {
     <nav aria-label="Explore care" className="bg-navy text-white">
       <div className="mx-auto grid max-w-[1460px] gap-px bg-white/20 sm:grid-cols-2 xl:grid-cols-4">
         {[
-          ["/dental-exams-hamilton-nj/", "General Dentistry & Hygiene", "Exams, cleanings and tooth-colored fillings"],
-          ["/dental-implants-new-jersey/", "Advanced Implants", "Immediate implants, All-on-4 and full-arch care"],
+          ["/dental-exams-hamilton-nj/", "General Dentistry & Hygiene", "Checkups, cleaning availability and tooth-colored fillings"],
+          ["/dental-implants-new-jersey/", "Advanced Implants", "Immediate placement, All-on-4 and All-on-X"],
           ["/veneers-aesthetic-reconstruction/", "Aesthetic & Restorative Dentistry", "Veneers, crowns and smile restoration"],
           ["/maxillofacial-rehabilitation/", "Maxillofacial Prosthetics", "Care after cancer surgery, adjustments and replacements"],
         ].map(([url, title, note]) => <Link key={url} to={url} className="group relative flex flex-col gap-2 bg-navy px-6 py-5 hover:bg-navy/90 sm:py-7">
@@ -45,6 +50,13 @@ export default function HeroSection() {
         </Link>)}
       </div>
     </nav>
+    <aside aria-label="Continuing care" className="px-5 py-5 text-center font-body text-sm leading-relaxed text-navy sm:px-10">
+      <p className="mx-auto max-w-3xl text-pretty">
+        <strong className="font-semibold">A note for Dr. Joseph Randazzo’s patients.</strong>{" "}
+        Starting January 5, 2027, you’re welcome to continue your care with Meraki Prosthodontics at the same Hamilton office, Suite C3.
+        Questions about an upcoming visit? Call <a className="whitespace-nowrap underline underline-offset-4" href="tel:+16095851616">(609) 585-1616</a>.
+      </p>
+    </aside>
     <div className="border-b border-divider bg-[#efece3] text-navy">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-2 px-5 py-5 sm:px-10">
         <p className="font-display text-2xl sm:text-3xl">Already have dental work?</p>

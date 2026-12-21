@@ -97,8 +97,8 @@ export const QUESTIONS: PatientQuestion[] = [
   },
   {
     cat: "implants", stage: "during",
-    q: "Will I be put to sleep?",
-    a: "Not usually. Most implant surgery is done under local anaesthetic with the patient awake and comfortable. Sedation is available for anxious patients or longer, more complex cases, and general anaesthesia is reserved for extensive surgery or specific medical reasons.",
+    q: "Is nitrous oxide or sedation available for implant surgery?",
+    a: "Nitrous oxide is available on site. Sedation with an anesthesiologist is available by arrangement. Ask about laughing gas, local anesthesia or sedation at your consultation. We’ll review your health history, explain what to expect and discuss any additional fees before treatment.",
   },
   {
     cat: "implants", stage: "during",
@@ -232,7 +232,7 @@ export const QUESTIONS: PatientQuestion[] = [
   {
     cat: "fullarch", stage: "during",
     q: "How long does full-arch surgery take?",
-    a: "Typically three to six hours for one arch including extractions, implant placement and fitting the temporary bridge. Both arches together is a long day. Sedation is common for this length of procedure.",
+    a: "Typically three to six hours for one arch including extractions, implant placement and fitting the temporary bridge. Both arches together is a long day. If you’re considering sedation, ask about arrangements before scheduling surgery.",
   },
   {
     cat: "fullarch", stage: "after",

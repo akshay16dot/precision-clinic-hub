@@ -29,7 +29,7 @@ const FullMouthReconstruction = () => {
       title="Full-mouth reconstruction"
       titleItalic="for worn or missing teeth"
       actionLabel="Request a paid specialist visit"
-      standfirst="Full-mouth rehabilitation starts with a question. Which teeth can we keep, and how can they work together again? Dr. Akshay Parmar plans the bite, the appearance of the teeth and the order of treatment with you. When appropriate, implant surgery and restoration can take place in our Hamilton office."
+      standfirst="Which teeth can we keep, and how can they work together again? That’s where full-mouth rehabilitation starts. Dr. Akshay Parmar plans the bite, the appearance of the teeth and the order of treatment with you. When appropriate, implant surgery and restoration can take place in our Hamilton office."
     >
       <TreatmentCasePreview
         title="Full-mouth reconstruction for a collapsed bite"
@@ -41,24 +41,19 @@ const FullMouthReconstruction = () => {
         to="/clinical-cases#full-mouth-reconstruction-bite-collapse"
       />
 
-      <Section eyebrow="Who this is for">
+      <Section eyebrow="Your options" heading="Do I need to replace" headingItalic="all my teeth?">
         <P>
-          Most people arrive here after years of individual repairs. A crown here, a
-          root canal there, a bridge that failed and was replaced, teeth that have
-          gradually worn down or shifted. Each treatment was reasonable on its own. The
-          problem is that none of them were part of a plan.
+          If several teeth have worn down or your bite feels different, start by asking
+          which teeth can be repaired. Full-mouth rehabilitation can combine care for
+          your natural teeth with replacements for missing teeth. Ask Dr. Parmar to
+          show you which parts of the plan can be done in stages.
         </P>
         <P>
-          Eventually the mouth reaches a point where fixing the next thing in isolation
-          makes the overall situation worse, because the bite has changed, the remaining
-          teeth are carrying loads they were never designed for, and each new restoration
-          has to compensate for the last one.
+          If you’re missing individual teeth, explore <a className="underline underline-offset-4" href="/dental-implants-new-jersey/">Advanced Implants</a>.
+          If an entire row of teeth needs replacing, compare <a className="underline underline-offset-4" href="/full-arch-implants-new-jersey/">All-on-4 and All-on-X</a> with the other options for your bite.
         </P>
-        <Note label="The distinction that matters">
-          Full mouth reconstruction is not cosmetic dentistry done at scale. It is a
-          functional rebuild in which appearance is one of the outputs. If someone is
-          selling you a full mouth reconstruction primarily on how it will look, that is
-          worth questioning.
+        <Note label="Already have an implant bridge?">
+          If your bridge feels loose or has chipped, you can <a className="underline underline-offset-4" href="/implant-restoration-hamilton-nj/">have the existing work checked</a> even if another office made it.
         </Note>
       </Section>
 
@@ -183,7 +178,7 @@ const FullMouthReconstruction = () => {
           items={[
             {
               q: "Will I be without teeth at any point?",
-              a: "No. Provisional restorations are worn throughout, and they are designed to look and function acceptably rather than merely fill a gap. You should never be in a position where you cannot work or socialize during treatment, and if a plan requires that, it should be flagged clearly at the outset.",
+              a: "It depends on your treatment plan and how you heal. Ask Dr. Parmar which temporary teeth you can wear at each stage and whether you might need to go without them for a time.",
             },
             {
               q: "Does it have to happen all at once?",
