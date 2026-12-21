@@ -32,8 +32,8 @@ export default function HamiltonCare({guide:g}:{guide:CareGuide}) {
           <p className="mt-5 max-w-lg font-body text-base leading-relaxed text-white/85">{g.intro}</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 font-body text-sm">
             {g.specialist ? <Link to="/contact/#consultation-request" className="inline-flex min-h-12 items-center rounded-sm bg-moss px-5 font-semibold text-navy">Request a paid consultation</Link> :
-              <a className="inline-flex min-h-12 items-center gap-2 rounded-sm bg-moss px-5 font-semibold text-navy" href={office.telephone}><Phone size={15}/>Call {office.phone}</a>}
-            <Link className="inline-flex min-h-11 items-center underline underline-offset-4" to={g.specialist?"/locations/hamilton/":"/contact/"}>{g.specialist?"Office details":"Compare appointments"}</Link>
+              <a className="inline-flex min-h-12 items-center gap-2 rounded-sm bg-moss px-5 font-semibold text-navy" href={office.telephone}><Phone size={15}/>{g.slug === "preventive-dental-care-hamilton-nj" ? "Call about a cleaning" : "Call " + office.phone}</a>}
+            <Link className="inline-flex min-h-11 items-center underline underline-offset-4" to={g.specialist?"/locations/hamilton/":"/contact/"}>{g.specialist?"Office details":"Choose your visit"}</Link>
           </div>
           <p className="mt-4 text-sm text-white/80">Dr. Akshay Parmar · Board-certified prosthodontist</p>
         </div>

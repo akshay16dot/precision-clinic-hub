@@ -16,12 +16,13 @@ export default function RoutineVisit({ guide }: { guide: CareGuide }) {
         <div className="self-center py-10 lg:py-16">
           <p className="font-body text-xs uppercase tracking-[.16em] text-gold">General dentistry · Hamilton, NJ</p>
           <h1 className="mt-4 font-display text-[clamp(2.65rem,5vw,4.6rem)] font-light leading-[1.04]">Dental exams <em className="block text-gold">&amp; cleanings</em></h1>
-          <p className="mt-5 max-w-lg font-body text-base leading-relaxed text-white/90">Whether you’re due for a checkup or it’s been years since your last visit, you can start with a routine dental exam at Meraki.</p>
+          <p className="mt-5 max-w-lg font-body text-base leading-relaxed text-white/90">It’s okay to come back after a long break. Start with a checkup. We’ll listen to your concerns, examine your teeth and talk through what needs attention first.</p>
+          <p className="mt-3 max-w-lg font-body text-sm leading-relaxed text-white/90">Nervous? Ask us to explain each step and agree on a signal to pause. Nitrous oxide (laughing gas) is available on site.</p>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
             <a className="inline-flex min-h-12 items-center gap-2 rounded-sm bg-moss px-5 font-body text-sm font-semibold text-navy" href={office.telephone}><Phone size={16}/>Call {office.phone} for an exam</a>
             <Link className="inline-flex min-h-11 items-center gap-2 text-sm underline underline-offset-4" to="/locations/hamilton/">Office &amp; directions <ArrowUpRight size={15}/></Link>
           </div>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-white/80">Want a cleaning too? Ask us to check the hygiene schedule when you call. A separate visit may be needed.</p>
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-white/80">Want a <Link className="underline underline-offset-4" to="/preventive-dental-care-hamilton-nj/">cleaning</Link> too? Ask us to check the hygiene schedule when you call. A separate visit may be needed.</p>
         </div>
         <img src={doctor} alt="Dr. Akshay Parmar, board-certified prosthodontist" width="460" height="480" className="mx-auto hidden max-h-[490px] w-full object-contain object-bottom md:block"/>
       </div>
@@ -29,7 +30,7 @@ export default function RoutineVisit({ guide }: { guide: CareGuide }) {
     <section className="mx-auto grid max-w-6xl items-start gap-10 px-5 py-10 sm:px-10 md:grid-cols-[1.4fr_1fr] lg:gap-20 lg:py-16">
       <div>
         <h2 className="mb-6 font-display text-4xl">Before your visit</h2>
-        {guide.questions.map(([q,a],i)=><details key={q} className="group border-t border-divider py-4" open={i===2}>
+        {guide.questions.map(([q,a])=><details key={q} className="group border-t border-divider py-4" open={q==="What will my visit cost?"}>
           <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 font-display text-2xl leading-tight">
             {q}<span aria-hidden="true" className="shrink-0 motion-safe:transition-transform group-open:rotate-45">+</span>
           </summary>
