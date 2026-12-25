@@ -2,6 +2,13 @@
 
 Patterns only, never copies. Newest first.
 
+## 2026-12-25
+- @theprosthoguy could not be read again (web search does not index the account, the Instagram page needs a sign-in, and Metricool still has no competitors set up). Suggest adding him and 2 or 3 local implant practices as Metricool competitors so next run gets real reel numbers.
+- Peer-reviewed look at aesthetic dentistry on Instagram (Clinical, Cosmetic and Investigational Dentistry, 2025): clinical case posts averaged the most likes and comments, patient-made posts drew the most interaction, but differences were mostly not significant. Direction only: real cases beat generic marketing.
+- Before-and-after guidance (EBIKO, 2026): tease the before and hold the reveal so people watch to the end; reveal-style reels with a wipe beat static posts on reach; saves signal patient interest, shares signal referrals. Matches our wipe format, so keep the before on screen for about 4 s before the wipe.
+- Our own data this week: shared posts (hiring) reached 260 to 320 accounts each, 4 to 5 times our reels, because people passed them on. Practical, list-style reels (soft food list) earn the most saves for their reach. Viewers leave our reels at 2 to 4 s, so the hook must be in the first frame and no step should run longer than about 4 s.
+- Changes for week 3: every caption ends with a "send this to someone who..." line plus one easy comment question; reel steps kept under 4 s; carousel built as a save-worthy comparison with one cited number.
+
 ## 2026-12-18
 - @theprosthoguy could not be opened this run (Instagram blocks automated page reads, and Metricool has no competitors set up yet: competitor reels came back empty). Pattern from last week still stands: one idea per reel, a diagram that builds, an easy question in the caption.
 - Agency roundups this week (newengen.com Instagram trends, studioclose.com implant marketing) agree on three things: carousels beat video on saves and shares; specific, question-shaped hooks beat generic ones ("Can I get implants with bone loss?" over "implant facts"); comparison posts (dentures vs implants, full arch vs single) get saved and shared. Their numbers are unsourced, so we treat them as direction only.

@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="/social/fonts.css">
+<style>
+  /* Meraki carousel template: 1080 x 1350 slides. Edit the SLIDES array at the bottom only. */
+  html,body{margin:0}
+  .slide{position:relative;width:1080px;height:1350px;overflow:hidden;display:none;flex-direction:column;justify-content:center;box-sizing:border-box;padding:110px 96px 170px;font-family:'Cormorant Garamond',serif}
+  .dark{background:radial-gradient(ellipse 85% 60% at 50% 40%,#1F3B2D 0%,#16291F 55%,#0E1C15 100%);color:#F4EEE2}
+  .light{background:#F4EEE2;color:#16291F}
+  .eyebrow{font-family:Inter,sans-serif;font-weight:600;font-size:24px;letter-spacing:.22em;text-transform:uppercase;color:#C9A57A}
+  .light .eyebrow{color:#9C7A4E}
+  .num{font-weight:300;font-size:220px;line-height:.9;color:#C9A57A}
+  .light .num{color:#9C7A4E}
+  .h{font-weight:400;font-size:104px;line-height:1.0;letter-spacing:-.01em;margin-top:28px}
+  .h i{color:#C9A57A}.light .h i{color:#9C7A4E}
+  .sub{font-style:italic;font-size:50px;line-height:1.2;margin-top:26px;color:#C9A57A}.light .sub{color:#9C7A4E}
+  .body{font-family:Inter,sans-serif;font-size:36px;line-height:1.5;margin-top:44px;max-width:860px;opacity:.9}
+  .list{margin-top:50px;font-size:58px;line-height:1.15}
+  .list div{padding:22px 0;border-top:1.5px solid rgba(156,122,78,.45)}
+  .list div:last-child{border-bottom:1.5px solid rgba(156,122,78,.45)}
+  .foot{position:absolute;left:96px;right:96px;bottom:64px;display:flex;justify-content:space-between;font-family:Inter,sans-serif;font-weight:600;font-size:22px;letter-spacing:.2em;opacity:.6}
+  .center{align-items:center;text-align:center;padding-bottom:110px}
+  .btn{margin-top:60px;background:#C7D36F;color:#16291F;font-family:Inter,sans-serif;font-weight:600;font-size:40px;padding:30px 60px;border-radius:8px}
+  .small{font-family:Inter,sans-serif;font-size:30px;margin-top:34px}
+  .sig{font-family:Inter,sans-serif;font-size:24px;letter-spacing:.06em;margin-top:56px;opacity:.7}
+</style></head>
+<body>
+<div id="deck"></div>
+<script>
+const MARK = (w) => `<svg viewBox="6 34 116 128" width="${w}" height="${Math.round(w*1.103)}"><path d="M20 120V66a21 21 0 0 1 42 0v54M62 66a21 21 0 0 1 42 0v38" stroke="currentColor" stroke-width="11" fill="none"/><g fill="#C9A57A"><path d="M93 104 H115 L113 111 H95 Z"/><path d="M94.0 117.6 L114.0 115.0 L114.0 119.0 L94.0 121.6 Z"/><path d="M95.6 125.0 L112.4 122.4 L112.4 126.4 L95.6 129.0 Z"/><path d="M97.2 132.4 L110.8 129.8 L110.8 133.8 L97.2 136.4 Z"/><path d="M98.8 139.8 L109.2 137.2 L109.2 141.2 L98.8 143.8 Z"/><path d="M100.4 147.2 L107.6 144.6 L107.6 148.6 L100.4 151.2 Z"/><path d="M100.5 152 L107.5 150.5 L104 156 Z"/></g></svg>`;
+
+// ---- Content: one object per slide. tone: "dark" or "light". ----
+const SERIES = "Meraki · Patient guide";
+const TOOTH = "M120 20 C80 60 70 160 80 230 L95 380 Q115 400 135 380 L170 230 C190 200 200 180 175 150 C150 110 140 60 120 20 Z";
+const CORE  = "M122 52 C96 88 92 160 96 228 L95 380 Q115 400 135 380 L154 228 C166 204 168 186 152 162 C138 124 134 88 122 52 Z";
+const BAND  = "M120 20 C80 60 70 160 80 230 L93 230 C86 160 94 72 124 34 Z";
+const LBL = (x,y,t,c)=>`<text x="${x}" y="${y}" font-family="Inter" font-weight="700" font-size="15" letter-spacing="2.5" fill="${c}">${t}</text>`;
+const DIAG = (kind)=>`<svg viewBox="-60 0 420 410" width="560" height="546" style="align-self:center;margin-top:10px">
+  <defs><pattern id="hatch${kind}" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#C9A57A"/><rect width="4" height="10" fill="#E2C48F"/></pattern></defs>
+  <line x1="-40" y1="230" x2="320" y2="230" stroke="#9C7A4E" stroke-width="1.5" stroke-dasharray="6 6" opacity=".6"/>
+  ${LBL(200,224,"GUMLINE","#9C7A4E")}
+  ${kind==="v"
+    ? `<path d="${TOOTH}" fill="#FBF7EE" stroke="#9C7A4E" stroke-width="3"/><path d="${BAND}" fill="url(#hatchv)"/>${LBL(-50,110,"REMOVED","#9C7A4E")}<path d="M28 116 L84 130" stroke="#9C7A4E" stroke-width="2"/>${LBL(190,110,"KEPT","#16291F")}<path d="M186 112 L140 130" stroke="#16291F" stroke-width="2"/>`
+    : `<path d="${TOOTH}" fill="url(#hatchc)" stroke="#9C7A4E" stroke-width="3"/><path d="${CORE}" fill="#FBF7EE" stroke="#9C7A4E" stroke-width="2"/>${LBL(-50,110,"REMOVED","#9C7A4E")}<path d="M28 116 L84 130" stroke="#9C7A4E" stroke-width="2"/>${LBL(200,96,"REMOVED","#9C7A4E")}<path d="M206 102 L166 150" stroke="#9C7A4E" stroke-width="2"/>${LBL(100,300,"KEPT","#16291F")}`}
+</svg>`;
+const BAR = (label, from, to, note) => `<div style="margin-top:46px;font-family:Inter,sans-serif">
+  <div style="display:flex;justify-content:space-between;font-size:34px;font-weight:600"><span>${label}</span><span style="color:#C9A57A">${note}</span></div>
+  <div style="position:relative;height:44px;margin-top:18px;border-radius:22px;background:rgba(244,238,226,.12)">
+    <div style="position:absolute;left:0;top:0;bottom:0;width:${from}%;border-radius:22px;background:#C9A57A"></div>
+    <div style="position:absolute;left:${from}%;top:0;bottom:0;width:${to-from}%;background:repeating-linear-gradient(45deg,rgba(201,165,122,.75) 0 8px,rgba(201,165,122,.3) 8px 16px);border-radius:0 22px 22px 0"></div>
+  </div></div>`;
+const SLIDE_DATA = [
+  { tone:"dark", html:`<div style="color:#F4EEE2">${MARK(110)}</div><div class="eyebrow" style="margin-top:70px">${SERIES}</div>
+     <div class="h" style="font-size:128px">Veneer or <i>crown?</i></div><div class="sub">How much of your own tooth each one takes.</div>
+     <div class="small" style="opacity:.7">Swipe, and save it for later.</div>` },
+  { tone:"light", html:`<div class="eyebrow">Option one</div>
+     <div class="h" style="font-size:96px">A veneer covers <i>the front.</i></div>
+     <div class="body" style="margin-top:28px">A thin shell bonded to the front of the tooth. Usually only the front surface is shaped, so most of your tooth stays.</div>
+     ${DIAG("v")}` },
+  { tone:"light", html:`<div class="eyebrow">Option two</div>
+     <div class="h" style="font-size:96px">A crown covers <i>all of it.</i></div>
+     <div class="body" style="margin-top:28px">A cap over the whole tooth. To make room, the tooth is shaped on every side.</div>
+     ${DIAG("c")}` },
+  { tone:"dark", html:`<div class="eyebrow">The numbers</div>
+     <div class="h" style="font-size:96px">How much is <i>removed?</i></div>
+     ${BAR("Veneer",3,30,"about 3 to 30%")}
+     ${BAR("Full crown",63,72,"about 63 to 72%")}
+     <div class="body" style="margin-top:50px">Measured on front teeth, by weight of the part above the gum. The range depends on the design.</div>
+     <div style="font-family:Inter,sans-serif;font-size:22px;margin-top:30px;opacity:.55">Edelhoff and Sorensen, J Prosthet Dent, 2002 (lab study)</div>` },
+  { tone:"light", html:`<div class="eyebrow">So why a crown?</div>
+     <div class="h" style="font-size:96px">Sometimes a crown <i>protects more.</i></div>
+     <div class="body">If a tooth is already broken or heavily filled, there may not be enough healthy tooth for a veneer to bond to. A crown can hold what's left together.</div>` },
+  { tone:"dark", html:`<div class="eyebrow">How we decide</div>
+     <div class="h" style="font-size:96px">Tooth by tooth, <i>not by trend.</i></div>
+     <div class="list"><div>How much healthy tooth is left</div><div>Your bite, and any grinding</div><div>The shape and shade you want</div></div>` },
+  { tone:"dark", cls:"center", html:`<div style="color:#F4EEE2">${MARK(170)}</div>
+     <div style="font-size:72px;letter-spacing:.34em;padding-left:.34em;margin-top:30px">MERAKI</div>
+     <div class="sub" style="font-size:46px">Keep as much of your tooth as we can.</div>
+     <div class="btn">Book a consultation</div><div class="small">Link in bio · (609) 585-1616</div>
+     <div class="sig">Dr. Akshay Parmar, Prosthodontist · Hamilton, NJ</div>` },
+];
+// ---------------------------------------------------------------
+
+const deck = document.getElementById("deck");
+deck.innerHTML = SLIDE_DATA.map((s, i) => `<div class="slide ${s.tone} ${s.cls || ""}" id="s${i}">${s.html}
+  ${s.cls === "center" ? "" : `<div class="foot"><span>MERAKI</span><span>${i + 1} / ${SLIDE_DATA.length}</span></div>`}</div>`).join("");
+window.SLIDES = SLIDE_DATA.length;
+window.show = (i) => document.querySelectorAll(".slide").forEach((el, j) => (el.style.display = j === i ? "flex" : "none"));
+show(0);
+</script></body></html>
