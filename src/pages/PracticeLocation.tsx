@@ -57,6 +57,7 @@ export default function PracticeLocation({ slug }: { slug: LocationSlug }) {
       <Link className="inline-flex min-h-11 items-center underline" to="/dental-exams-hamilton-nj/">Plan a dental exam</Link>
       <Link className="inline-flex min-h-11 items-center underline" to="/implant-restoration-hamilton-nj/">Have an implant bridge checked</Link>
       <Link className="inline-flex min-h-11 items-center underline" to="/maxillofacial-rehabilitation/">Maxillofacial prosthetics</Link>
+      <Link className="inline-flex min-h-11 items-center underline" to="/prosthodontist-mercer-county-nj/">Specialist care in Mercer County</Link>
       <Link className="inline-flex min-h-11 items-center underline" to="/refer-a-patient/">Refer a patient</Link>
     </div>
   </section>
