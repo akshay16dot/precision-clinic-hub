@@ -19,7 +19,11 @@ One row per post, filled in weekly from Astra's "Meraki IG weekly stats" email o
 | Dec 22 | Story 1 (IG) | Story | 73 | 73 | n/a | 0 replies | n/a | n/a | n/a | n/a | n/a | 51 taps forward, 11 exits. |
 | Dec 22 | Story 2 (IG) | Story | 64 | 64 | n/a | 0 replies | n/a | n/a | n/a | n/a | n/a | 40 taps forward, 13 exits. |
 | Dec 23 | Dry mouth at night checklist (IG) | Reel | 145 | 133 | 0 | 1 | 2 | 0 | n/a | not reported | n/a | Avg watch 2.2 s. Caption missing his name line. FB reel: 9 views. Not a planned calendar post. |
+| Dec 25 | Christmas dinner and a loose denture, story caption (IG) | Carousel | 270 | 146 | 3 | 0 | 1 | 1 | 0 | not reported | n/a | Not a planned calendar post. Caption mentions paid consultations (breaks rule 2) and has no "Dr. Akshay Parmar, Prosthodontist" line. No FB row in Metricool. |
+| Dec 29 | What food do you skip when you eat out? (IG) | Carousel | 105 | 42 | 2 | 0 | 2 | n/a | 0 | not reported | n/a | Not a planned calendar post. Caption mentions the consultation fee (breaks rule 2). No FB row in Metricool. |
 
 Week of Dec 11 to 17 (Metricool, brand 8788438): Instagram followers 209 to 217 (13 gained, 1 lost). Profile visits not reported by Metricool for this period. Facebook Page: no follower change reported, 0 Page views.
 
 Week of Dec 18 to 24 (Metricool, brand 8788438): Instagram followers 218 to 222 (5 gained, 1 lost). Profile visits not reported (Metricool metric deprecated). Facebook Page: 1 follower gained, 2 lost, 13 Page views. The planned week 2 posts (dentures vs All-on-X reel, myths carousel, week 2 stories) do not appear in Metricool for Dec 18 to 24; asked Astra to confirm.
+
+Week of Dec 25 to Jan 1 (Metricool, brand 8788438, pulled Jan 1 evening): Instagram followers 223 to 227 (3 gained, 0 lost; Jan 1 count not in yet). Profile visits not reported (0 on Jan 1, blank other days). No reels and no stories recorded on Instagram this week, so the week 3 plan (same-day implant reel, veneers vs crowns carousel, ear reel, two stories) did not go out as made. Facebook Page: no posts or reels recorded, followers no change, 6 Page views (2 on Dec 30, 4 on Dec 31). Metricool shows nothing scheduled for Jan 1 to 8. Windsor.ai reads are paused (free plan, two Instagram accounts connected).
